@@ -7,7 +7,7 @@
  "plan_version": "v2",
  "status": "draft (6:15 PM re-check pending for PIT, CAR, Zibanejad)",
  "note": "Steve asked for as many likely winners as possible (Nov 28), so tonight's card lists every game whose best favourite-side bet is about 65%+ to win, one bet per game (8 bets, above the usual 5-single cap). 5 are live now; Pittsburgh +1.5, Carolina ML and Zibanejad wait on goalie confirmation at 6:15. Tampa Bay +1.5 was switched to Florida +1.5 when Florida became the moneyline favourite. None of these is a lock: at 65-74% each, 8 bets usually produce 2-3 losses, and at these prices the expected result is a small loss (about -1% to -5% per bet).",
- "updatedAt": "2026-11-28T22:05:00Z",
+ "updatedAt": "2026-11-28T22:12:00Z",
  "bets": [
   {
    "rank": 1,
@@ -378,8 +378,71 @@
    }
   }
  ],
- "parlays": [],
- "parlay_note": "No parlay: legs must come from games not used by singles, and the remaining favourites priced 1.30-2.30 make parlays under ~45% to win.",
+ "parlays": [
+  {
+   "rank": 1,
+   "legs": [
+    {
+     "game": "SJS @ COL",
+     "start": "9:00 PM ET",
+     "bet": "Colorado +1.5 (OT incl)",
+     "price": "-629",
+     "est": 0.852,
+     "bet365": "n/a",
+     "track": {
+      "away": "SJS",
+      "home": "COL",
+      "line": 1.5,
+      "team": "COL",
+      "type": "spread"
+     }
+    },
+    {
+     "game": "OTT @ CAR",
+     "start": "7:00 PM ET",
+     "bet": "Carolina +1.5 (OT incl)",
+     "price": "-746",
+     "est": 0.869,
+     "bet365": "n/a",
+     "track": {
+      "away": "OTT",
+      "home": "CAR",
+      "line": 1.5,
+      "team": "CAR",
+      "type": "spread"
+     }
+    },
+    {
+     "game": "TBL @ FLA",
+     "start": "6:00 PM ET",
+     "bet": "Florida +1.5 (OT incl)",
+     "price": "-291",
+     "est": 0.725,
+     "bet365": "n/a",
+     "track": {
+      "away": "TBL",
+      "home": "FLA",
+      "line": 1.5,
+      "team": "FLA",
+      "type": "spread"
+     }
+    }
+   ],
+   "bet": "Parlay: Colorado +1.5 + Carolina +1.5 + Florida +1.5 (OT incl)",
+   "short": "COL +1.5, CAR +1.5, FLA +1.5",
+   "game": "SJS @ COL + OTT @ CAR + TBL @ FLA",
+   "price": "+77",
+   "decimal": 1.768,
+   "breakeven": 0.566,
+   "chance": 0.536,
+   "books": {
+    "slip": "+77 (CAD 5 to pay 8.84)"
+   },
+   "note": "Steve's own treble, added at his request. Market joint chance 53.6% (product of Pinnacle no-vig), our model 59.4%; break-even 56.6%. Book's cut about 5%.",
+   "why": "Three home teams that each only need to avoid a 2+ goal loss."
+  }
+ ],
+ "parlay_note": "Steve's treble (COL +1.5, CAR +1.5, FLA +1.5) is tracked separately from the singles record.",
  "track_shelf": "bet365 friends flags (bet365 price beats Pinnacle no-vig by 2.5%+, friends only): Joel Farabee o0.5 pts +100 (CGY@NYR, fair ~52%), Matvei Michkov o0.5 pts +105 (NYI@PHI, fair 50%), Thomas Harley o0.5 pts +132 (UTA@DAL, fair 45%), Evgeni Malkin o0.5 pts -170 (TOR@PIT, fair 65%). Notes: Makar is on COL's PP2 tonight; MacKinnon (IR) and Necas (OUT) are out for Colorado; Grubauer (IR) out for Seattle. Next tier, not carded (closer to coin flips): Alex DeBrincat o0.5 -185 (62%, DET goalies unconfirmed), Dylan Holloway o0.5 -180 (61%, Lindgren unconfirmed), Edmonton ML -164 (61%, both goalies unconfirmed), Matthew Schaefer o0.5 -165 (59%, 0 points in 4 of his last 5).",
  "dropped": [
   {
