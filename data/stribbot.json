@@ -128,5 +128,85 @@
   "stake": 5,
   "result": "Win",
   "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-25",
+  "game": "MTL @ COL",
+  "bet": "Colorado +1.5 (OT incl)",
+  "price": "-323",
+  "decimal": 1.31,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-25",
+  "game": "OTT @ FLA",
+  "bet": "Florida +1.5 (OT incl)",
+  "price": "-319",
+  "decimal": 1.313,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-25",
+  "game": "VAN @ DET",
+  "bet": "Lucas Raymond over 0.5 points",
+  "price": "-245",
+  "decimal": 1.408,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "MONEY"
+ },
+ {
+  "date": "2026-11-25",
+  "game": "NYR @ BUF",
+  "bet": "Tage Thompson over 0.5 points",
+  "price": "-235",
+  "decimal": 1.426,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "MONEY"
+ },
+ {
+  "date": "2026-11-25",
+  "game": "WPG @ BOS",
+  "bet": "Kyle Connor over 0.5 points",
+  "price": "-245",
+  "decimal": 1.408,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "MONEY"
+ },
+ {
+  "date": "2026-11-27",
+  "game": "WPG @ NYI",
+  "bet": "NY Islanders +1.5 (OT incl)",
+  "price": "-312",
+  "decimal": 1.321,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-27",
+  "game": "PIT @ BUF",
+  "bet": "Tage Thompson over 0.5 points",
+  "price": "-230",
+  "decimal": 1.435,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "MONEY"
+ },
+ {
+  "date": "2026-11-27",
+  "game": "SEA @ EDM",
+  "bet": "Edmonton moneyline",
+  "price": "-207",
+  "decimal": 1.483,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "WINS"
  }
 ]
