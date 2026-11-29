@@ -201,7 +201,7 @@ body.pip .tlegs { font-size: .76rem; }
 
 <section aria-labelledby="trk-h">
 <h2 id="trk-h">Live tracker</h2>
-<p class="note" id="trk-note">Your bets from tonight's card. Live from 7 PM to 1 AM ET, refreshed every minute.</p>
+<p class="note" id="trk-note">Your bets from tonight's card. Refreshed every minute while a game is on (and 7 PM to 1 AM ET).</p>
 <div class="trkbar"><button type="button" id="pip-btn">Pop out over games</button><span class="pipmsg" id="pip-msg" aria-live="polite"></span></div>
 <div class="slip" id="tracker"><div class="empty">No bets to track yet. Place a bet from the card below.</div></div>
 </section>
@@ -727,13 +727,15 @@ pl.append(lab);
 pl.append(ol, pays); box.append(pl, el('p', 'note', 'Tracked in the live tracker and settled automatically when every game ends (open the site after the games to settle it).')); upd();
 }
 
-// ---- Live tracker (ESPN public scoreboard; 7 PM - 1 AM ET) ----
+// ---- Live tracker (ESPN public scoreboard; whenever a game is on, plus 7 PM - 1 AM ET) ----
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/';
 const ESPN_AB = { NJD: 'NJ', TBL: 'TB', LAK: 'LA', SJS: 'SJ' };
 const eab = (x) => ESPN_AB[x] || x;
 const live = { events: [], box: {}, at: null, err: false };
 const etHour = () => Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Toronto', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
-const inWindow = () => { const h = etHour(); return h >= 19 || h < 1; };
+// A game is on: live now, or due to start within 10 minutes (so afternoon and 5 PM games refresh too)
+const gameOn = () => (live.events || []).some(e => { const st = e && e.status && e.status.type && e.status.type.state; return st === 'in' || (st === 'pre' && Date.parse(e.date) <= Date.now() + 10 * 60000); });
+const inWindow = () => { const h = etHour(); return h >= 19 || h < 1 || gameOn(); };
 const normName = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/gi, '').toLowerCase();
 function trackItems() {
 if (!card || !card.date) return [];
@@ -845,9 +847,9 @@ function renderTracker() {
 const box = trkBox(); if (!box) return;
 const items = trackItems();
 const when = live.at ? ' Last update ' + live.at.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + '.' : '';
-$('trk-note').textContent = (inWindow() ? 'Live now: your bets from tonight\'s card, refreshed every minute until 1 AM ET.' : 'Your bets from tonight\'s card. Live tracking runs 7 PM to 1 AM ET.') + when + (live.err ? ' Scores could not be loaded; retrying.' : '');
+$('trk-note').textContent = (inWindow() ? 'Live now: your bets from tonight\'s card, refreshed every minute while games are on.' : 'Your bets from tonight\'s card. Live tracking starts when the first game starts.') + when + (live.err ? ' Scores could not be loaded; retrying.' : '');
 if (!items.length) { box.replaceChildren(el('div', 'empty', 'No bets to track yet. Place a bet from the card below.')); return; }
-if (pipWin) { const pn = pipWin.document.getElementById('pip-note'); if (pn) pn.textContent = live.at ? 'Updated ' + live.at.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : (inWindow() ? 'Loading scores…' : 'Live 7 PM to 1 AM ET'); }
+if (pipWin) { const pn = pipWin.document.getElementById('pip-note'); if (pn) pn.textContent = live.at ? 'Updated ' + live.at.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : (inWindow() ? 'Loading scores…' : 'Live once games start'); }
 const lab = { win: 'Hit', lose: 'Missed', live: 'Live', pre: 'Not started', push: 'Push', void: 'Check' };
 const settle = [];
 box.replaceChildren(...items.map(it => {
