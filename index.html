@@ -453,12 +453,11 @@ renderNight();
     const tr = el('tr', user && r.uid === user.uid ? 'me' : '');
     const n = el('td', 'n', r.name); if (user && r.uid === user.uid) n.append(el('span', 'you', 'you')); if (r.bot) n.title = r.tip;
     const p = r.bot ? el('td', 'r nobet', '(No bet, fun only)') : el('td', 'r num ' + (r.pl > 0 ? 'pos' : r.pl < 0 ? 'neg' : ''), money(r.pl));
-    if (r.cs) { p.append(el('span', 'csmark', ' *')); p.title = `Custom stats: started $${r.cs.start.toFixed(2)}, $${r.cs.now.toFixed(2)} when saved, ${money(r.csx.add)} from ${r.csx.n} bet${r.csx.n === 1 ? '' : 's'} since`; }
+    if (r.cs) { p.title = `Custom stats: started $${r.cs.start.toFixed(2)}, $${r.cs.now.toFixed(2)} when saved, ${money(r.csx.add)} from ${r.csx.n} bet${r.csx.n === 1 ? '' : 's'} since`; }
     tr.append(el('td', 'num', r.bot ? '–' : String(i + 1 - botRow.length)), n, el('td', 'r num', String(r.wins)), el('td', 'r num', String(r.losses)), p);
     tb.append(tr);
   });
   table.append(thead, tb); box.replaceChildren(table);
-  if (rows.some(r => r.cs)) box.append(el('p', 'note', '* Profit from the player\'s custom stats (sportsbook balance when saved minus what they started with), plus every bet they placed after saving. Wins and losses are still from tracked bets.'));
 }
 
 async function startCloud() {
