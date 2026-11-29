@@ -208,5 +208,75 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-28",
+  "game": "TOR @ PIT",
+  "bet": "Pittsburgh +1.5 (OT incl)",
+  "price": "-306",
+  "decimal": 1.327,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-28",
+  "game": "TBL @ FLA",
+  "bet": "Florida +1.5 (OT incl)",
+  "price": "-287",
+  "decimal": 1.348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-28",
+  "game": "UTA @ DAL",
+  "bet": "Jason Robertson over 0.5 points",
+  "price": "-245",
+  "decimal": 1.408,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "MONEY"
+ },
+ {
+  "date": "2026-11-28",
+  "game": "SJS @ COL",
+  "bet": "Colorado moneyline",
+  "price": "-218",
+  "decimal": 1.459,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-28",
+  "game": "CGY @ NYR",
+  "bet": "Mika Zibanejad over 0.5 points",
+  "price": "-235",
+  "decimal": 1.426,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "MONEY"
+ },
+ {
+  "date": "2026-11-28",
+  "game": "WPG @ NJD",
+  "bet": "Mark Scheifele over 0.5 points",
+  "price": "-230",
+  "decimal": 1.435,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "MONEY"
+ },
+ {
+  "date": "2026-11-28",
+  "game": "ANA @ LAK",
+  "bet": "Cutter Gauthier over 0.5 points",
+  "price": "-220",
+  "decimal": 1.455,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "MONEY"
  }
 ]

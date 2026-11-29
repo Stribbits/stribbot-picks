@@ -878,5 +878,45 @@
   "date": "2026-11-27",
   "bet": "Edmonton moneyline",
   "result": "Loss"
+ },
+ {
+  "date": "2026-11-28",
+  "bet": "Pittsburgh +1.5 (OT incl)",
+  "result": "Win"
+ },
+ {
+  "date": "2026-11-28",
+  "bet": "Florida +1.5 (OT incl)",
+  "result": "Win"
+ },
+ {
+  "date": "2026-11-28",
+  "bet": "Jason Robertson over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-11-28",
+  "bet": "Colorado moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-11-28",
+  "bet": "Mika Zibanejad over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-11-28",
+  "bet": "Mark Scheifele over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-11-28",
+  "bet": "Cutter Gauthier over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-11-28",
+  "bet": "Parlay: COL +1.5, CAR +1.5, FLA +1.5",
+  "result": "Win"
  }
 ]
