@@ -341,6 +341,13 @@ function getCustom() {
   if (user && profile && 'customStats' in profile) return ok(profile.customStats) ? profile.customStats : null;
   try { const c = JSON.parse(localStorage.getItem(CS_KEY) || 'null'); return ok(c) ? c : null; } catch (e) { return null; }
 }
+// Custom stats are a starting point: profit = (balance when saved - started with) + bets placed after the save.
+function customPL(cs, list) {
+  const since = String(cs.updatedAt || '');
+  const after = list.filter(b => b.result !== 'Pending' && since && String(b.placedAt || '') > since);
+  const add = after.reduce((s, b) => s + profitOf(b), 0);
+  return { base: cs.now - cs.start, add, pl: cs.now - cs.start + add, n: after.length, balance: cs.now + add };
+}
 async function setCustom(c) {
   try { if (c) localStorage.setItem(CS_KEY, JSON.stringify(c)); else localStorage.removeItem(CS_KEY); } catch (e) {}
   if (user && db) {
@@ -370,7 +377,7 @@ function openCustom() {
   clear.addEventListener('click', async () => { await setCustom(null); start.value = ''; now.value = ''; msg.textContent = 'My profit is back to your tracked bets.'; renderMine(); renderStandings(); });
   close.addEventListener('click', () => { p.hidden = true; });
   const row = el('div', 'cs-row'); row.append(l1, l2, save, clear, close);
-  p.replaceChildren(el('b', '', 'Custom stats'), el('p', 'note', 'Enter what you started with on your sportsbook and what your balance is now. My profit will show the difference instead of the total from the bets tracked here. ' + (user ? 'Saved to your account.' : 'Saved on this device (sign in to keep it on any device).')), row, msg);
+  p.replaceChildren(el('b', '', 'Custom stats'), el('p', 'note', 'Enter what you started with on your sportsbook and what your balance is now. My profit starts from that difference, then adds or subtracts every bet you track here from now on. Best to save it when you have no open bets (open stakes are already out of your balance). ' + (user ? 'Saved to your account.' : 'Saved on this device (sign in to keep it on any device).')), row, msg);
   p.hidden = false; start.focus();
 }
 
@@ -427,7 +434,7 @@ renderNight();
     const okc = (c) => c && isFinite(c.start) && isFinite(c.now);
     const cs = user && uid === user.uid ? getCustom() : (players[uid] && okc(players[uid].customStats) ? players[uid].customStats : null);
     const row = { uid, name: (players[uid] && players[uid].name) || 'Player', ...t, roi: t.staked ? t.pl / t.staked : 0, wins: list.filter(b => b.result === 'Win').length, losses: list.filter(b => b.result === 'Loss').length };
-    if (cs) { row.tracked = t.pl; row.pl = cs.now - cs.start; row.roi = cs.start ? row.pl / cs.start : 0; row.cs = cs; }
+    if (cs) { const c = customPL(cs, list); row.tracked = t.pl; row.pl = c.pl; row.roi = cs.start ? row.pl / cs.start : 0; row.cs = cs; row.csx = c; }
     return row;
   });
   const sb = stribbotBets();
@@ -446,12 +453,12 @@ renderNight();
     const tr = el('tr', user && r.uid === user.uid ? 'me' : '');
     const n = el('td', 'n', r.name); if (user && r.uid === user.uid) n.append(el('span', 'you', 'you')); if (r.bot) n.title = r.tip;
     const p = r.bot ? el('td', 'r nobet', '(No bet, fun only)') : el('td', 'r num ' + (r.pl > 0 ? 'pos' : r.pl < 0 ? 'neg' : ''), money(r.pl));
-    if (r.cs) { p.append(el('span', 'csmark', ' *')); p.title = `Custom stats: started $${r.cs.start.toFixed(2)}, now $${r.cs.now.toFixed(2)} (tracked bets ${money(r.tracked)})`; }
+    if (r.cs) { p.append(el('span', 'csmark', ' *')); p.title = `Custom stats: started $${r.cs.start.toFixed(2)}, $${r.cs.now.toFixed(2)} when saved, ${money(r.csx.add)} from ${r.csx.n} bet${r.csx.n === 1 ? '' : 's'} since`; }
     tr.append(el('td', 'num', r.bot ? '–' : String(i + 1 - botRow.length)), n, el('td', 'r num', String(r.wins)), el('td', 'r num', String(r.losses)), p);
     tb.append(tr);
   });
   table.append(thead, tb); box.replaceChildren(table);
-  if (rows.some(r => r.cs)) box.append(el('p', 'note', '* Profit from the player\'s custom stats (sportsbook balance now minus what they started with). Wins and losses are still from tracked bets.'));
+  if (rows.some(r => r.cs)) box.append(el('p', 'note', '* Profit from the player\'s custom stats (sportsbook balance when saved minus what they started with), plus every bet they placed after saving. Wins and losses are still from tracked bets.'));
 }
 
 async function startCloud() {
@@ -509,7 +516,7 @@ function setPL(node, pl) { node.textContent = money(pl); node.className = 'num '
 function renderMine() {
   const t = tally(mine); $('m-rec').textContent = t.rec;
   const cs = getCustom(), hint = $('m-pl-hint');
-  if (cs) { setPL($('m-pl'), cs.now - cs.start); $('m-pl-lab').textContent = 'My profit (custom stats)'; hint.hidden = false; hint.textContent = `Started $${cs.start.toFixed(2)} · now $${cs.now.toFixed(2)} · tracked bets ${money(t.pl)}`; }
+  if (cs) { const c = customPL(cs, mine); setPL($('m-pl'), c.pl); $('m-pl-lab').textContent = 'My profit (custom stats)'; hint.hidden = false; hint.textContent = `Started $${cs.start.toFixed(2)} · $${cs.now.toFixed(2)} when saved · ${money(c.add)} from ${c.n} bet${c.n === 1 ? '' : 's'} since · balance about $${c.balance.toFixed(2)}`; }
   else { setPL($('m-pl'), t.pl); $('m-pl-lab').textContent = 'My profit'; hint.hidden = true; }
   const box = $('slip');
   const tog = $('past-toggle');
