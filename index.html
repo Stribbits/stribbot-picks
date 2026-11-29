@@ -131,6 +131,15 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 .hdr .acct .who { font-size: .85rem; }
 .hdr .acct button { padding: 5px 10px; font-size: .82rem; }
 .hdr .acct input { width: 130px; }
+.acctcol { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; flex: 0 1 auto; min-width: 0; }
+.acctcol .acct { width: 100%; box-sizing: border-box; }
+.cstats { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; display: flex; flex-direction: column; gap: 10px; max-width: 420px; width: 100%; box-sizing: border-box; }
+.cstats[hidden] { display: none; }
+.cstats .cs-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; }
+.cstats label { display: flex; flex-direction: column; gap: 4px; font-size: .8rem; color: var(--muted); }
+.cstats input { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); width: 130px; max-width: 100%; }
+.cstats .note { margin: 0; font-size: .8rem; }
+.stat .hint { font-size: .75rem; color: var(--muted); }
 /* Book buttons */
 .place .bookbtn { display: inline-flex; gap: 6px; align-items: center; }
 .place .bookbtn b { font-family: var(--f-num); font-weight: 600; }
@@ -183,7 +192,10 @@ body.pip .tlegs { font-size: .76rem; }
 <h1>Strib<span>bet</span></h1>
 <p class="sub" id="takeaway">Loading tonight's board…</p>
 </div>
+<div class="acctcol">
 <div class="acct" id="acct"><div class="who">Loading sign-in…</div></div>
+<div class="cstats" id="cstats" hidden></div>
+</div>
 </header>
 
 <section aria-labelledby="trk-h">
@@ -199,7 +211,7 @@ body.pip .tlegs { font-size: .76rem; }
 <div class="migrate" id="migrate" hidden></div>
 <div class="strip" id="mystrip">
 <div class="stat"><span class="label">My W-L-P</span><b class="num" id="m-rec">0-0-0</b></div>
-<div class="stat"><span class="label">My profit</span><b class="num" id="m-pl">$0.00</b></div>
+<div class="stat"><span class="label" id="m-pl-lab">My profit</span><b class="num" id="m-pl">$0.00</b><span class="hint" id="m-pl-hint" hidden></span></div>
 </div>
 <details class="addbet" id="addbet">
 <summary>Add a custom bet</summary>
@@ -296,12 +308,12 @@ function flash(text) { const m = document.querySelector('#acct .msg') || $('acct
 
 function renderAcct() {
   const box = $('acct');
-  if (!auth) { box.replaceChildren(el('div', 'who', 'Sign-in is unavailable right now. Your bets are saved on this device.')); return; }
+  if (!auth) { box.replaceChildren(el('div', 'who', 'Sign-in is unavailable right now. Your bets are saved on this device.'), el('div', 'acts')); box.lastChild.append(csBtn()); return; }
   if (!user) {
     const who = el('div', 'who', 'Sign in with Google to keep your bets on any device and appear in the standings.');
     const btn = el('button', 'primary', 'Sign in with Google');
     btn.addEventListener('click', signIn);
-    box.replaceChildren(who, el('div', 'acts')); box.lastChild.append(btn);
+    box.replaceChildren(who, el('div', 'acts')); box.lastChild.append(csBtn(), btn);
     return;
   }
   const name = (profile && profile.name) || '…';
@@ -317,8 +329,48 @@ function renderAcct() {
     acts.replaceChildren(inp, ok, cancel); inp.focus(); inp.select();
   });
   const out = el('button', 'x', 'Sign out'); out.addEventListener('click', () => fa.signOut(auth));
-  acts.append(ren, out);
+  acts.append(csBtn(), ren, out);
   box.replaceChildren(who, acts);
+}
+
+// ---- Custom stats: the player's real bankroll (started with / now at) drives My profit ----
+const CS_KEY = 'stribbot-custom-stats';
+function getCustom() {
+  const ok = (c) => c && isFinite(c.start) && isFinite(c.now);
+  if (user && profile && 'customStats' in profile) return ok(profile.customStats) ? profile.customStats : null;
+  try { const c = JSON.parse(localStorage.getItem(CS_KEY) || 'null'); return ok(c) ? c : null; } catch (e) { return null; }
+}
+async function setCustom(c) {
+  try { if (c) localStorage.setItem(CS_KEY, JSON.stringify(c)); else localStorage.removeItem(CS_KEY); } catch (e) {}
+  if (user && db) {
+    profile = { ...(profile || {}), customStats: c || null };
+    try { await fs.setDoc(fs.doc(db, 'players', user.uid), { customStats: c || null, updatedAt: new Date().toISOString() }, { merge: true }); }
+    catch (e) { flash('Saved on this device only (' + e.code + ')'); }
+  }
+}
+function csBtn() {
+  const b = el('button', '', 'Custom stats');
+  b.title = 'Enter what you started with and what you have now, to set My profit';
+  b.addEventListener('click', () => { const p = $('cstats'); if (p.hidden) openCustom(); else p.hidden = true; });
+  return b;
+}
+function openCustom() {
+  const p = $('cstats'), cs = getCustom();
+  const mk = (lab, v) => { const l = el('label', '', lab); const i = el('input'); i.type = 'number'; i.step = '0.01'; i.min = '0'; i.inputMode = 'decimal'; i.placeholder = '0.00'; if (v != null) i.value = v.toFixed(2); l.append(i); return [l, i]; };
+  const [l1, start] = mk('Started with ($)', cs && cs.start), [l2, now] = mk('Now at ($)', cs && cs.now);
+  const save = el('button', 'primary', 'Save'), clear = el('button', '', 'Use tracked bets'), close = el('button', 'x', 'Close');
+  const msg = el('span', 'note');
+  save.addEventListener('click', async () => {
+    const a = parseFloat(start.value), b = parseFloat(now.value);
+    if (!isFinite(a) || !isFinite(b) || a < 0 || b < 0) { msg.textContent = 'Enter both amounts.'; return; }
+    await setCustom({ start: Math.round(a * 100) / 100, now: Math.round(b * 100) / 100, updatedAt: new Date().toISOString() });
+    msg.textContent = 'Saved. My profit now shows ' + money(b - a) + '.'; renderMine();
+  });
+  clear.addEventListener('click', async () => { await setCustom(null); start.value = ''; now.value = ''; msg.textContent = 'My profit is back to your tracked bets.'; renderMine(); });
+  close.addEventListener('click', () => { p.hidden = true; });
+  const row = el('div', 'cs-row'); row.append(l1, l2, save, clear, close);
+  p.replaceChildren(el('b', '', 'Custom stats'), el('p', 'note', 'Enter what you started with on your sportsbook and what your balance is now. My profit will show the difference instead of the total from the bets tracked here. ' + (user ? 'Saved to your account.' : 'Saved on this device (sign in to keep it on any device).')), row, msg);
+  p.hidden = false; start.focus();
 }
 
 async function signIn() {
@@ -403,7 +455,7 @@ async function startCloud() {
     auth = A.getAuth(fbApp); db = F.getFirestore(fbApp);
   } catch (e) { auth = null; db = null; minesReady = true; renderAcct(); renderStandings(); renderTracker(); return; }
   renderAcct();
-  fs.onSnapshot(fs.collection(db, 'players'), s => { players = {}; s.forEach(d => { players[d.id] = d.data(); }); if (user) profile = players[user.uid] || profile; renderStandings(); renderAcct(); }, () => renderStandings());
+  fs.onSnapshot(fs.collection(db, 'players'), s => { players = {}; s.forEach(d => { players[d.id] = d.data(); }); if (user) profile = players[user.uid] || profile; renderStandings(); renderAcct(); renderMine(); }, () => renderStandings());
   fs.onSnapshot(fs.collectionGroup(db, 'bets'), s => { allBets = []; s.forEach(d => { const uid = d.ref.parent.parent && d.ref.parent.parent.id; if (uid) allBets.push({ ...d.data(), uid }); }); renderStandings(); }, () => renderStandings());
   fa.getRedirectResult(auth).catch(e => flash('Sign-in failed: ' + e.code));
   fa.onAuthStateChanged(auth, async (u) => {
@@ -448,7 +500,10 @@ function tally(list) {
 function setPL(node, pl) { node.textContent = money(pl); node.className = 'num ' + (pl > 0 ? 'pos' : pl < 0 ? 'neg' : ''); }
 
 function renderMine() {
-  const t = tally(mine); $('m-rec').textContent = t.rec; setPL($('m-pl'), t.pl);
+  const t = tally(mine); $('m-rec').textContent = t.rec;
+  const cs = getCustom(), hint = $('m-pl-hint');
+  if (cs) { setPL($('m-pl'), cs.now - cs.start); $('m-pl-lab').textContent = 'My profit (custom stats)'; hint.hidden = false; hint.textContent = `Started $${cs.start.toFixed(2)} · now $${cs.now.toFixed(2)} · tracked bets ${money(t.pl)}`; }
+  else { setPL($('m-pl'), t.pl); $('m-pl-lab').textContent = 'My profit'; hint.hidden = true; }
   const box = $('slip');
   const tog = $('past-toggle');
   if (!mine.length) { box.replaceChildren(el('div', 'empty', 'No bets yet.')); tog.hidden = true; return; }
