@@ -140,6 +140,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 .cstats input { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); width: 130px; max-width: 100%; }
 .cstats .note { margin: 0; font-size: .8rem; }
 .stat .hint { font-size: .75rem; color: var(--muted); }
+.csmark { color: var(--muted); }
 /* Book buttons */
 .place .bookbtn { display: inline-flex; gap: 6px; align-items: center; }
 .place .bookbtn b { font-family: var(--f-num); font-weight: 600; }
@@ -229,7 +230,7 @@ body.pip .tlegs { font-size: .76rem; }
 
 <section aria-labelledby="stand-h">
 <h2 id="stand-h">Standings</h2>
-<p class="note">Everyone who signs in, ranked by profit on settled bets. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card's MONEY singles, and on all card singles (MONEY + WINS), since the new plan started on Nov 15.</p>
+<p class="note">Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card's MONEY singles, and on all card singles (MONEY + WINS), since the new plan started on Nov 15.</p>
 <div class="stand" id="stand"><div class="empty">Loading standings…</div></div>
 </section>
 
@@ -364,9 +365,9 @@ function openCustom() {
     const a = parseFloat(start.value), b = parseFloat(now.value);
     if (!isFinite(a) || !isFinite(b) || a < 0 || b < 0) { msg.textContent = 'Enter both amounts.'; return; }
     await setCustom({ start: Math.round(a * 100) / 100, now: Math.round(b * 100) / 100, updatedAt: new Date().toISOString() });
-    msg.textContent = 'Saved. My profit now shows ' + money(b - a) + '.'; renderMine();
+    msg.textContent = 'Saved. My profit now shows ' + money(b - a) + '.'; renderMine(); renderStandings();
   });
-  clear.addEventListener('click', async () => { await setCustom(null); start.value = ''; now.value = ''; msg.textContent = 'My profit is back to your tracked bets.'; renderMine(); });
+  clear.addEventListener('click', async () => { await setCustom(null); start.value = ''; now.value = ''; msg.textContent = 'My profit is back to your tracked bets.'; renderMine(); renderStandings(); });
   close.addEventListener('click', () => { p.hidden = true; });
   const row = el('div', 'cs-row'); row.append(l1, l2, save, clear, close);
   p.replaceChildren(el('b', '', 'Custom stats'), el('p', 'note', 'Enter what you started with on your sportsbook and what your balance is now. My profit will show the difference instead of the total from the bets tracked here. ' + (user ? 'Saved to your account.' : 'Saved on this device (sign in to keep it on any device).')), row, msg);
@@ -423,7 +424,11 @@ renderNight();
   allBets.forEach(b0 => { const b = { ...b0, result: resOf(b0) }; (by[b.uid] = by[b.uid] || []).push(b); });
   let rows = Object.keys({ ...by, ...players }).filter(uid => (by[uid] || []).length).map(uid => {
     const list = by[uid] || []; const t = tally(list);
-    return { uid, name: (players[uid] && players[uid].name) || 'Player', ...t, roi: t.staked ? t.pl / t.staked : 0, wins: list.filter(b => b.result === 'Win').length, losses: list.filter(b => b.result === 'Loss').length };
+    const okc = (c) => c && isFinite(c.start) && isFinite(c.now);
+    const cs = user && uid === user.uid ? getCustom() : (players[uid] && okc(players[uid].customStats) ? players[uid].customStats : null);
+    const row = { uid, name: (players[uid] && players[uid].name) || 'Player', ...t, roi: t.staked ? t.pl / t.staked : 0, wins: list.filter(b => b.result === 'Win').length, losses: list.filter(b => b.result === 'Loss').length };
+    if (cs) { row.tracked = t.pl; row.pl = cs.now - cs.start; row.roi = cs.start ? row.pl / cs.start : 0; row.cs = cs; }
+    return row;
   });
   const sb = stribbotBets();
   const botRowOf = (uid, name, list, tip) => { const t = tally(list); return { uid, bot: true, name, tip, ...t, roi: t.staked ? t.pl / t.staked : 0, wins: list.filter(b => b.result === 'Win').length, losses: list.filter(b => b.result === 'Loss').length }; };
@@ -441,10 +446,12 @@ renderNight();
     const tr = el('tr', user && r.uid === user.uid ? 'me' : '');
     const n = el('td', 'n', r.name); if (user && r.uid === user.uid) n.append(el('span', 'you', 'you')); if (r.bot) n.title = r.tip;
     const p = r.bot ? el('td', 'r nobet', '(No bet, fun only)') : el('td', 'r num ' + (r.pl > 0 ? 'pos' : r.pl < 0 ? 'neg' : ''), money(r.pl));
+    if (r.cs) { p.append(el('span', 'csmark', ' *')); p.title = `Custom stats: started $${r.cs.start.toFixed(2)}, now $${r.cs.now.toFixed(2)} (tracked bets ${money(r.tracked)})`; }
     tr.append(el('td', 'num', r.bot ? '–' : String(i + 1 - botRow.length)), n, el('td', 'r num', String(r.wins)), el('td', 'r num', String(r.losses)), p);
     tb.append(tr);
   });
   table.append(thead, tb); box.replaceChildren(table);
+  if (rows.some(r => r.cs)) box.append(el('p', 'note', '* Profit from the player\'s custom stats (sportsbook balance now minus what they started with). Wins and losses are still from tracked bets.'));
 }
 
 async function startCloud() {
