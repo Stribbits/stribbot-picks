@@ -918,5 +918,25 @@
   "date": "2026-11-28",
   "bet": "Parlay: COL +1.5, CAR +1.5, FLA +1.5",
   "result": "Win"
+ },
+ {
+  "date": "2026-11-29",
+  "bet": "Boston moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-11-29",
+  "bet": "Pavel Zacha over 1.5 shots",
+  "result": "Win"
+ },
+ {
+  "date": "2026-11-29",
+  "bet": "Brock Boeser over 1.5 shots",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-11-29",
+  "bet": "Charlie McAvoy over 0.5 assists",
+  "result": "Win"
  }
 ]

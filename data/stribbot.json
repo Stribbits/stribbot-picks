@@ -278,5 +278,15 @@
   "stake": 5,
   "result": "Win",
   "verdict": "MONEY"
+ },
+ {
+  "date": "2026-11-29",
+  "game": "VAN @ BOS",
+  "bet": "Boston moneyline",
+  "price": "-300",
+  "decimal": 1.333,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "WINS"
  }
 ]
