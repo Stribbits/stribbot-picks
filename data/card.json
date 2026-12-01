@@ -1,91 +1,101 @@
 {
- "date": "2026-12-01",
- "scanned": "9 games: Pinnacle moneylines, puck lines incl. alternates (+/-1.5, +/-2.5), main totals and points 0.5 props (both sides) for every game; bet365, shots/assists/goals/saves props not read (fast 6 PM run)",
- "ledger_rows": 287,
- "format": "wins mode: only bets with Pinnacle no-vig win chance >= 70%, one per game, nothing shorter than about -330; $0 track shelf",
- "ranking": "By Pinnacle no-vig win chance, highest first (Steve, Dec 1 wins mode)",
- "plan_version": "v2 + wins mode",
- "status": "draft (6:45 PM re-check pending)",
- "note": "1 bet tonight: Colorado +1.5 at -306 (73.7%). Wins mode only allows bets with a 70%+ chance at -330 or longer, and on this slate only one bet passes. Near misses: Vegas +1.5 -335 (75.4%, just past the -330 cap) and New Jersey moneyline -243 (69.8%, just under 70%). The safest-looking prices tonight (Detroit +1.5 -405, Edmonton +1.5 -364, Washington ML -368, Florida +1.5 -353, Dallas +1.5 -515) are all shorter than your -330 cap. Model and agent fact-check not run (6 PM start); goalies and lineups checked on Daily Faceoff and RotoWire.",
- "updatedAt": "2026-12-01T23:25:00Z",
  "bets": [
   {
-   "rank": 1,
-   "date": "2026-12-01",
-   "game": "COL @ BOS",
-   "start": "2026-12-02T01:00:00Z",
+   "agent1": "Win chance 73.7% (Pinnacle no-vig), the only bet on the slate at 70%+ within the -330 cap; model 70.0%",
+   "agent2": "Blind pick: n/a (blind round starts with the Dec 2 card) | Match: n/a | Fact check (two replies tonight): one reply found no problem and added that MacKinnon is out long term (~12 weeks); the other said Pastrnak is day-to-day/questionable rather than IR. Verified by Agent 1: Daily Faceoff Boston lines (11:41 AM) and RotoWire both leave Pastrnak out, so no change; if he is a surprise return at warmups, take another look before betting.",
+   "agent3": "Blind pick: n/a | Match: n/a | Fact check: not received (the Agent 3 chat is full and would need a new chat; not started without Steve's OK)",
+   "analysts": "",
    "bet": "Colorado +1.5 (OT incl)",
    "bet_type": "puck_line_plus1.5",
-   "lane": "WINS",
-   "price": "-306",
-   "decimal": 1.327,
-   "breakeven": 0.7536,
-   "est": 0.7371,
-   "est_raw": 0.7371,
-   "est_model": null,
-   "est_market": 0.7371,
-   "est_low": 0.7371,
-   "est_high": 0.7371,
-   "ev": -0.022,
-   "hold": 0.0165,
-   "method": "wins mode (Steve, Dec 1): Pinnacle no-vig (power method, pulled ~6:10 PM ET) >= 0.70; model not run on this fast 6 PM run, so est = market",
-   "verdict": "WINS",
-   "agent1": "Win chance 73.7% (Pinnacle no-vig), the only bet on the slate at 70%+ within the -330 cap",
-   "agent2": "Fact check: not run (no time before puck drop on the 6 PM run)",
-   "agent3": "Fact check: not run (no time before puck drop on the 6 PM run)",
-   "analysts": "",
-   "objection": "At -306 one loss wipes out about three wins (expected cost ~2%). Colorado is without MacKinnon (IR) and Necas (OUT); Boston has won 12 of 26 by 2+ goals.",
-   "why": "Colorado (16-7-3) has lost by 2+ goals only 4 times in 26 games, and Boston is missing Pastrnak and Lindholm.",
-   "goalies": "Mackenzie Blackwood (Confirmed, DF 12:23 PM) vs Jeremy Swayman (Confirmed, DF 11:00 AM)",
-   "lineup_check": "RotoWire ~6:15 PM: COL without MacKinnon (IR), Necas (OUT), Manson (IR-LT); BOS without Pastrnak (IR), Lindholm (IR). Neither team played Nov 30 (no back-to-back).",
-   "stats_url": "https://www.nhl.com/gamecenter/col-vs-bos/2026/12/01/2026020440",
-   "status": "active",
    "books": {
     "pinnacle": "-306",
-    "bet365": "n/a",
+    "bet365": "-320",
     "best": "Pinnacle -306",
-    "bet365_note": "bet365 not read on this fast run"
+    "bet365_note": "bet365 alternate puck lines read 6:10 PM ET: COL +1.5 -320"
    },
+   "breakeven": 0.7536,
+   "date": "2026-12-01",
+   "decimal": 1.327,
+   "est": 0.7278,
+   "est_high": 0.7371,
+   "est_low": 0.6997,
+   "est_market": 0.7371,
+   "est_model": 0.6997,
+   "est_raw": 0.7278,
+   "ev": -0.0219,
+   "game": "COL @ BOS",
+   "goalies": "Mackenzie Blackwood (Confirmed, DF 12:23 PM) vs Jeremy Swayman (Confirmed, DF 11:00 AM)",
+   "hold": 0.0165,
+   "lane": "WINS",
+   "lineup_check": "RotoWire ~6:15 PM: COL without MacKinnon (IR), Necas (OUT), Manson (IR-LT); BOS without Pastrnak (IR), Lindholm (IR). Neither team played Nov 30 (no back-to-back). | 6:19 PM ET re-check: Blackwood and Swayman still Confirmed (DF); Pinnacle unchanged (-306); Boston DF lines (11:41 AM) without Pastrnak.",
+   "method": "wins mode (Steve, Dec 1): Pinnacle no-vig (power method) >= 0.70; re-pulled 6:19 PM ET unchanged at -306; Poisson goal model 0.700 (gap -0.037, note only, no DATA CHECK)",
+   "objection": "At -306 one loss wipes out about three wins (expected cost ~2%). Colorado is without MacKinnon (IR) and Necas (OUT); Boston has won 12 of 26 by 2+ goals.",
+   "price": "-306",
+   "rank": 1,
+   "start": "2026-12-02T01:00:00Z",
+   "stats_url": "https://www.nhl.com/gamecenter/col-vs-bos/2026/12/01/2026020440",
+   "status": "active (6:15 re-check passed)",
    "track": {
-    "type": "spread",
     "away": "COL",
     "home": "BOS",
+    "line": 1.5,
     "team": "COL",
-    "line": 1.5
-   }
+    "type": "spread"
+   },
+   "verdict": "WINS",
+   "why": "Colorado (16-7-3) has lost by 2+ goals only 4 times in 26 games, and Boston is missing Pastrnak and Lindholm."
   }
  ],
- "parlays": [],
- "parlay_note": "none (wins mode, 1 qualifying bet)",
- "track_shelf": "Not carded: Vegas +1.5 -335 (75.4%, past cap), New Jersey ML -243 (69.8%), Boston +1.5 -237 (69.0%), LA +1.5 -236 (68.9%), NY Islanders +1.5 -231 (68.5%), Marner o0.5 pts -245 (68.3%), Raymond o0.5 pts -240 (67.7%). bet365 not read tonight.",
+ "date": "2026-12-01",
  "dropped": [
   {
    "bet": "Vegas +1.5 (OT incl)",
+   "est": 0.754,
    "game": "VGK @ LAK",
    "price": "-335",
-   "est": 0.754,
    "reason": "Priced shorter than about -330 (decimal 1.299)"
   },
   {
    "bet": "New Jersey moneyline",
+   "est": 0.698,
    "game": "SJS @ NJD",
    "price": "-243",
-   "est": 0.698,
    "reason": "Win chance 69.8%, just under the 70% wins-mode floor"
   },
   {
    "bet": "Detroit +1.5 / Edmonton +1.5 / Washington ML / Florida +1.5 / Minnesota +1.5 / Dallas +1.5",
+   "est": 0.77,
    "game": "various",
    "price": "-353 to -515",
-   "est": 0.77,
    "reason": "All priced shorter than about -330"
   },
   {
    "bet": "Mitchell Marner over 0.5 points",
+   "est": 0.683,
    "game": "VGK @ LAK",
    "price": "-245",
-   "est": 0.683,
    "reason": "Win chance under 70%"
   }
- ]
+ ],
+ "format": "wins mode: only bets with Pinnacle no-vig win chance >= 70%, one per game, nothing shorter than about -330; $0 track shelf",
+ "ledger_rows": 287,
+ "note": "Final after the 6:19 PM ET re-check: 1 bet, Colorado +1.5 at Boston (8 PM) at -306, 73.7% win chance. Wins mode only allows 70%+ at -330 or longer, and only this one passes tonight. Near misses: Vegas +1.5 -335 (75.4%, just past the -330 cap) and New Jersey ML -243 (69.8%, just under 70%). Goalies Blackwood and Swayman Confirmed; price unchanged. Agent 2 says Pastrnak is questionable, not IR; Daily Faceoff and RotoWire still have him out, so the bet stands, but check warmups before betting. Agent 3's chat is full, so no reply tonight.",
+ "parlay_note": "none (wins mode, 1 qualifying bet)",
+ "parlays": [],
+ "plan_version": "v2 + wins mode",
+ "ranking": "By Pinnacle no-vig win chance, highest first (Steve, Dec 1 wins mode)",
+ "scanned": "9 games: Pinnacle moneylines, puck lines incl. alternates (+/-1.5, +/-2.5), main totals and points 0.5 props (both sides) for every game; bet365, shots/assists/goals/saves props not read (fast 6 PM run)",
+ "status": "final (6:15 PM re-check done)",
+ "track_shelf": "Not carded: Vegas +1.5 -335 (75.4%, past cap), New Jersey ML -243 (69.8%), Boston +1.5 -237 (69.0%), LA +1.5 -236 (68.9%), NY Islanders +1.5 -231 (68.5%), Marner o0.5 pts -245 (68.3%), Raymond o0.5 pts -240 (67.7%). bet365 not read tonight.",
+ "updatedAt": "2026-12-01T23:22:00Z",
+ "agent_picks": {
+  "agent2": [],
+  "agent3": [],
+  "matches": [],
+  "original_picks": [
+   "Colorado +1.5 (OT incl) -306"
+  ],
+  "swaps": [],
+  "note": "Fact-check-only round (blind picks start with the 2026-12-02 card). Agent 2 flagged Pastrnak as questionable (verified: still out of DF/RotoWire lines). Agent 3 chat full, no reply."
+ }
 }
