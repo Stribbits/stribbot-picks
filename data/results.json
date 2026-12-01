@@ -938,5 +938,30 @@
   "date": "2026-11-29",
   "bet": "Charlie McAvoy over 0.5 assists",
   "result": "Win"
+ },
+ {
+  "date": "2026-11-30",
+  "bet": "Pittsburgh +1.5 (OT incl)",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-11-30",
+  "bet": "Montreal +1.5 (OT incl)",
+  "result": "Win"
+ },
+ {
+  "date": "2026-11-30",
+  "bet": "Winnipeg moneyline",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-11-30",
+  "bet": "Carolina moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-11-30",
+  "bet": "Kirill Marchenko over 0.5 points",
+  "result": "Loss"
  }
 ]

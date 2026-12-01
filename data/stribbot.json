@@ -288,5 +288,55 @@
   "stake": 5,
   "result": "Win",
   "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-30",
+  "game": "CBJ @ PIT",
+  "bet": "Pittsburgh +1.5 (OT incl)",
+  "price": "-305",
+  "decimal": 1.328,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-30",
+  "game": "MTL @ UTA",
+  "bet": "Montreal +1.5 (OT incl)",
+  "price": "-302",
+  "decimal": 1.331,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-30",
+  "game": "CHI @ WPG",
+  "bet": "Winnipeg moneyline",
+  "price": "-272",
+  "decimal": 1.368,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-30",
+  "game": "CAR @ NYR",
+  "bet": "Carolina moneyline",
+  "price": "-186",
+  "decimal": 1.538,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "WINS"
+ },
+ {
+  "date": "2026-11-30",
+  "game": "PHI @ TOR",
+  "bet": "Kirill Marchenko over 0.5 points",
+  "price": "-159",
+  "decimal": 1.629,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "MONEY"
  }
 ]
