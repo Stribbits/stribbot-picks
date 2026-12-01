@@ -1,6 +1,6 @@
 {
-  "version": "1.1.3",
-  "file": "StribHub-1.1.3.zip",
-  "sha256": "4f7d6b638077e920aa38954492d584b7175d9aef8c2b605d32242ad234946356",
-  "notes": "Chat box now stays visible in small windows, and trims the white edge around embedded pages."
+  "version": "1.1.4",
+  "file": "StribHub-1.1.4.zip",
+  "sha256": "7d39b13123f28f79e6d1cda38ebedae521404001da47f91ce73b32e0efc9e6ed",
+  "notes": ""
 }
