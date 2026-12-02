@@ -338,5 +338,95 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "MONEY"
+ },
+ {
+  "date": "2026-12-01",
+  "game": "COL @ BOS",
+  "bet": "Colorado +1.5 (OT incl)",
+  "price": "-314",
+  "decimal": 1.318,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-01",
+  "game": "SJS @ NJD",
+  "bet": "New Jersey moneyline",
+  "price": "-240",
+  "decimal": 1.417,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-01",
+  "game": "VGK @ LAK",
+  "bet": "LA Kings +1.5 (OT incl)",
+  "price": "-236",
+  "decimal": 1.424,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-01",
+  "game": "FLA @ NYI",
+  "bet": "NY Islanders +1.5 (OT incl)",
+  "price": "-228",
+  "decimal": 1.439,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-01",
+  "game": "CGY @ DET",
+  "bet": "Lucas Raymond over 0.5 points",
+  "price": "-239",
+  "decimal": 1.418,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-01",
+  "game": "BUF @ EDM",
+  "bet": "Buffalo +1.5 (OT incl)",
+  "price": "-202",
+  "decimal": 1.495,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-01",
+  "game": "DAL @ SEA",
+  "bet": "Wyatt Johnston over 0.5 points",
+  "price": "-215",
+  "decimal": 1.465,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-01",
+  "game": "MIN @ ANA",
+  "bet": "Joel Eriksson Ek over 0.5 points",
+  "price": "-215",
+  "decimal": 1.465,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-01",
+  "game": "VAN @ WSH",
+  "bet": "Cole Hutson over 0.5 points",
+  "price": "-185",
+  "decimal": 1.541,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
  }
 ]
