@@ -428,5 +428,65 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-02",
+  "game": "WPG @ UTA",
+  "bet": "Winnipeg +1.5 (OT incl)",
+  "price": "-224",
+  "decimal": 1.446,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-02",
+  "game": "TBL @ MTL",
+  "bet": "Tampa Bay +1.5 (OT incl)",
+  "price": "-223",
+  "decimal": 1.448,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-02",
+  "game": "TBL @ MTL",
+  "bet": "Nick Suzuki over 0.5 points",
+  "price": "-232",
+  "decimal": 1.431,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-02",
+  "game": "PIT @ STL",
+  "bet": "Pittsburgh +1.5 (OT incl)",
+  "price": "-212",
+  "decimal": 1.472,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-02",
+  "game": "WPG @ UTA",
+  "bet": "Dylan Guenther over 0.5 points",
+  "price": "-209",
+  "decimal": 1.478,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-02",
+  "game": "PIT @ STL",
+  "bet": "Jimmy Snuggerud over 0.5 points",
+  "price": "-175",
+  "decimal": 1.571,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
  }
 ]

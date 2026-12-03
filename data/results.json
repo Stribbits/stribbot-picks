@@ -1008,5 +1008,35 @@
   "date": "2026-12-01",
   "bet": "Cole Hutson over 0.5 points",
   "result": "Win"
+ },
+ {
+  "date": "2026-12-02",
+  "bet": "Winnipeg +1.5 (OT incl)",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-02",
+  "bet": "Tampa Bay +1.5 (OT incl)",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-02",
+  "bet": "Nick Suzuki over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-02",
+  "bet": "Pittsburgh +1.5 (OT incl)",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-02",
+  "bet": "Dylan Guenther over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-02",
+  "bet": "Jimmy Snuggerud over 0.5 points",
+  "result": "Win"
  }
 ]
