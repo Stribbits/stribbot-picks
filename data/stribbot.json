@@ -488,5 +488,315 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "CBJ @ CAR",
+  "bet": "Carolina Hurricanes moneyline",
+  "price": "-285",
+  "decimal": 1.351,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "NYI @ PHI",
+  "bet": "Philadelphia Flyers +1.5 (OT incl)",
+  "price": "-272",
+  "decimal": 1.368,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "WSH @ EDM",
+  "bet": "Evan Bouchard over 0.5 points",
+  "price": "-235",
+  "decimal": 1.426,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "COL @ DET",
+  "bet": "Detroit Red Wings +1.5 (OT incl)",
+  "price": "-217",
+  "decimal": 1.461,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "NJD @ OTT",
+  "bet": "New Jersey Devils +1.5 (OT incl)",
+  "price": "-212",
+  "decimal": 1.472,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "BUF @ CGY",
+  "bet": "Tage Thompson over 0.5 points",
+  "price": "-225",
+  "decimal": 1.444,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "MIN @ LAK",
+  "bet": "Matt Boldy over 0.5 points",
+  "price": "-225",
+  "decimal": 1.444,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "MIN @ LAK",
+  "bet": "Los Angeles Kings +1.5 (OT incl)",
+  "price": "-207",
+  "decimal": 1.483,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "CHI @ NSH",
+  "bet": "Ryan O'Reilly over 0.5 points",
+  "price": "-217",
+  "decimal": 1.461,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "FLA @ TOR",
+  "bet": "Matthew Tkachuk over 0.5 points",
+  "price": "-217",
+  "decimal": 1.461,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "CHI @ NSH",
+  "bet": "Filip Forsberg over 0.5 points",
+  "price": "-215",
+  "decimal": 1.465,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "BUF @ CGY",
+  "bet": "Calgary Flames +1.5 (OT incl)",
+  "price": "-192",
+  "decimal": 1.521,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "SJS @ NYR",
+  "bet": "Mika Zibanejad over 0.5 points",
+  "price": "-205",
+  "decimal": 1.488,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "FLA @ TOR",
+  "bet": "Toronto Maple Leafs +1.5 (OT incl)",
+  "price": "-187",
+  "decimal": 1.535,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "CHI @ NSH",
+  "bet": "Nashville Predators moneyline",
+  "price": "-185",
+  "decimal": 1.541,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "FLA @ TOR",
+  "bet": "Auston Matthews over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "CHI @ NSH",
+  "bet": "Roman Josi over 0.5 points",
+  "price": "-195",
+  "decimal": 1.513,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "CHI @ NSH",
+  "bet": "Steven Stamkos over 0.5 points",
+  "price": "-195",
+  "decimal": 1.513,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "MIN @ LAK",
+  "bet": "Artemi Panarin over 0.5 points",
+  "price": "-195",
+  "decimal": 1.513,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "COL @ DET",
+  "bet": "Lucas Raymond over 0.5 points",
+  "price": "-187",
+  "decimal": 1.535,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "BUF @ CGY",
+  "bet": "Jack Quinn over 0.5 points",
+  "price": "-185",
+  "decimal": 1.541,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "BUF @ CGY",
+  "bet": "Rasmus Dahlin over 0.5 points",
+  "price": "-185",
+  "decimal": 1.541,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "COL @ DET",
+  "bet": "Cale Makar over 0.5 points",
+  "price": "-185",
+  "decimal": 1.541,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "SJS @ NYR",
+  "bet": "San Jose Sharks +1.5 (OT incl)",
+  "price": "-169",
+  "decimal": 1.592,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "COL @ DET",
+  "bet": "Alex DeBrincat over 0.5 points",
+  "price": "-180",
+  "decimal": 1.556,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "SJS @ NYR",
+  "bet": "J.T. Miller over 0.5 points",
+  "price": "-180",
+  "decimal": 1.556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "SJS @ NYR",
+  "bet": "New York Rangers moneyline",
+  "price": "-161",
+  "decimal": 1.621,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "FLA @ TOR",
+  "bet": "Brady Tkachuk over 0.5 points",
+  "price": "-175",
+  "decimal": 1.571,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "FLA @ TOR",
+  "bet": "Sam Reinhart over 0.5 points",
+  "price": "-175",
+  "decimal": 1.571,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "NYI @ PHI",
+  "bet": "Bo Horvat over 0.5 points",
+  "price": "-175",
+  "decimal": 1.571,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-03",
+  "game": "DAL @ SEA",
+  "bet": "Miro Heiskanen over 0.5 points",
+  "price": "-165",
+  "decimal": 1.606,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Risky"
  }
 ]
