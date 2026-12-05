@@ -109,6 +109,21 @@
     "agent": "Agent 2",
     "check": "Verified (NHL API game log)",
     "claim": "No factual problems; Hughes back and in lineup"
+   },
+   {
+    "agent": "Agent 2",
+    "claim": "Cale Makar is not on Colorado PP1 (second pair with Kulak)",
+    "check": "False: Daily Faceoff (5:12 PM) and RotoWire both list Makar on PP1 (Kadri-Landeskog-Roy-Beckman-Makar). Bet kept."
+   },
+   {
+    "agent": "Agent 2",
+    "claim": "J.T. Miller PP1 unverified",
+    "check": "Verified PP1 on Daily Faceoff and RotoWire. Bet kept."
+   },
+   {
+    "agent": "Agent 3",
+    "claim": "No problems; Makar and Miller PP1; Fox DTD; cannot see DF goalie confirmation",
+    "check": "Consistent with our checks; Korpisalo Confirmed on DF (4:49 PM) and RotoWire."
    }
   ],
   "joint_picks": [
@@ -169,13 +184,13 @@
    "Shayne Gostisbehere over 0.5 points -175"
   ],
   "swaps": [],
-  "round_note": "Blind round and reveal round were run at 2 PM ET (this card's first draft). The 5 PM deep dive did not re-run a blind round because both agents had already seen our picks; their 2 PM blind picks are used for matching. COL @ NYR bets released at 5:10 PM after both goalies were Confirmed."
+  "round_note": "Blind round and reveal round were run at 2 PM ET (this card's first draft). The 5 PM deep dive did not re-run a blind round because both agents had already seen our picks; their 2 PM blind picks are used for matching. COL @ NYR bets released at 5:10 PM after both goalies were Confirmed. 5 PM reveal/fact-check round sent to both agents with the updated card; one flag (Makar PP1) checked and found false; no bets changed."
  },
  "bets": [
   {
    "agent1": "Agent 1 original pick (locked 2026-12-05T19:24:03Z)",
    "agent2": "Blind pick: Carolina ML (Agree, 77%) | Match: yes | Fact check: no problems",
-   "agent3": "Blind pick: Carolina ML -285 ref (Agree, 73%) | Match: yes | Fact check: Bussi starts per Carolina; Ehlers, Svechnikov out; McKenna (TOR) game-time decision - verified vs RotoWire (McKenna DTD), no change",
+   "agent3": "Blind pick: Carolina ML -285 ref (Agree, 73%) | Match: yes | Fact check: Bussi starts per Carolina; Ehlers, Svechnikov out; McKenna (TOR) game-time decision - verified vs RotoWire (McKenna DTD), no change | 5 PM fact check: Agent 3 (5 PM): Ehlers and Svechnikov out; Bussi expected (DF Likely, RotoWire Confirmed)",
    "analysts": "Dustin Saracini (Covers): Carolina moneyline",
    "bet": "Carolina Hurricanes moneyline",
    "bet_type": "moneyline",
@@ -232,8 +247,8 @@
    "bet_type": "puck_line_plus1.5",
    "joint_pick": true,
    "agent1": "Pick (held at 2 PM for goalies; released 5:10 PM when both starters were Confirmed)",
-   "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised on this game",
-   "agent3": "Blind pick (2 PM): New York Rangers +1.5, -205 ref, 68% (Iffy) | Match: yes | Fact check: said Wedgewood vs Korpisalo per NHL.com - now verified (Daily Faceoff and RotoWire both Confirmed)",
+   "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised on this game | 5 PM fact check: Agent 2 (5 PM): Korpisalo starts, Fox DTD not ruled out, no back-to-backs - consistent with our checks",
+   "agent3": "Blind pick (2 PM): New York Rangers +1.5, -205 ref, 68% (Iffy) | Match: yes | Fact check: said Wedgewood vs Korpisalo per NHL.com - now verified (Daily Faceoff and RotoWire both Confirmed) | 5 PM fact check: Agent 3 (5 PM): no problem; Fox DTD; could not see the newer DF goalie confirmation (we verified Korpisalo Confirmed on DF 4:49 PM and RotoWire)",
    "analysts": "Dustin Saracini (Covers): New York Rangers (partial - same side, moneyline)",
    "objection": "Colorado (18-7-3) is the better team even without MacKinnon, and Korpisalo is a backup (6 GP) starting because Shesterkin is out.",
    "why": "The Rangers cash on a win or any one-goal loss; Colorado is without Nathan MacKinnon (IR), and Korpisalo has a .916 save% in 6 starts against Wedgewood (.900).",
@@ -328,8 +343,8 @@
    "bet_type": "points_over",
    "joint_pick": false,
    "agent1": "Pick (held at 2 PM for goalies; released 5:10 PM)",
-   "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised",
-   "agent3": "Blind pick (2 PM): Rangers +1.5 in this game | Match: no | Fact check: none raised on Makar",
+   "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised | 5 PM fact check: Agent 2 (5 PM) said Makar is NOT on PP1 - checked and false: Daily Faceoff (updated 5:12 PM) and RotoWire both list Makar on Colorado PP1; no change",
+   "agent3": "Blind pick (2 PM): Rangers +1.5 in this game | Match: no | Fact check: none raised on Makar | 5 PM fact check: Agent 3 (5 PM): active, projected PP1, no injury flag",
    "analysts": "none",
    "objection": "Point in only 14 of 24 games this season; our model has him near 59%, under the market 63%; Korpisalo (.916) has been sharp.",
    "why": "Makar plays 24-27 minutes, quarterbacks Colorado's first power play (9 PP points) and has points in 3 of his last 5 (0-3, 0-1, 0-0, 2-0, 0-0).",
@@ -417,7 +432,7 @@
   {
    "agent1": "Agent 1 original pick (locked 2026-12-05T19:24:03Z)",
    "agent2": "Blind pick: none (picked Carolina ML in this game) | Match: no | Fact check: no problems",
-   "agent3": "Blind pick: none (picked Carolina ML) | Match: no | Fact check: confirmed CAR PP1 - matches RotoWire",
+   "agent3": "Blind pick: none (picked Carolina ML) | Match: no | Fact check: confirmed CAR PP1 - matches RotoWire | 5 PM fact check: Agent 3 (5 PM): still on PP1",
    "analysts": "none",
    "bet": "Shayne Gostisbehere over 0.5 points",
    "bet_type": "points_over",
@@ -476,8 +491,8 @@
    "bet_type": "points_over",
    "joint_pick": false,
    "agent1": "Pick (held at 2 PM for goalies; released 5:10 PM)",
-   "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised",
-   "agent3": "Blind pick (2 PM): Rangers +1.5 in this game | Match: no | Fact check: none raised on Miller",
+   "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised | 5 PM fact check: Agent 2 (5 PM): in top six, PP1 unverified by them - verified PP1 on Daily Faceoff and RotoWire",
+   "agent3": "Blind pick (2 PM): Rangers +1.5 in this game | Match: no | Fact check: none raised on Miller | 5 PM fact check: Agent 3 (5 PM): active, top line with Kartye and Lafreniere, projected PP1",
    "analysts": "none",
    "objection": "Point in 16 of 28 games and only 2 of his last 5; model has him near 55%, under the market 60%; played just 14:45 on Dec 3.",
    "why": "Miller centres the Rangers' first power play (8 PP points), had 5 points last game, and faces Wedgewood (.900) with MacKinnon out of Colorado's lineup.",
