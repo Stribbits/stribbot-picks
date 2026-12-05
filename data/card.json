@@ -112,18 +112,18 @@
    },
    {
     "agent": "Agent 2",
-    "claim": "Cale Makar is not on Colorado PP1 (second pair with Kulak)",
-    "check": "False: Daily Faceoff (5:12 PM) and RotoWire both list Makar on PP1 (Kadri-Landeskog-Roy-Beckman-Makar). Bet kept."
+    "check": "False: Daily Faceoff (5:12 PM) and RotoWire both list Makar on PP1 (Kadri-Landeskog-Roy-Beckman-Makar). Bet kept.",
+    "claim": "Cale Makar is not on Colorado PP1 (second pair with Kulak)"
    },
    {
     "agent": "Agent 2",
-    "claim": "J.T. Miller PP1 unverified",
-    "check": "Verified PP1 on Daily Faceoff and RotoWire. Bet kept."
+    "check": "Verified PP1 on Daily Faceoff and RotoWire. Bet kept.",
+    "claim": "J.T. Miller PP1 unverified"
    },
    {
     "agent": "Agent 3",
-    "claim": "No problems; Makar and Miller PP1; Fox DTD; cannot see DF goalie confirmation",
-    "check": "Consistent with our checks; Korpisalo Confirmed on DF (4:49 PM) and RotoWire."
+    "check": "Consistent with our checks; Korpisalo Confirmed on DF (4:49 PM) and RotoWire.",
+    "claim": "No problems; Makar and Miller PP1; Fox DTD; cannot see DF goalie confirmation"
    }
   ],
   "joint_picks": [
@@ -183,8 +183,8 @@
    "Auston Matthews over 0.5 points -180",
    "Shayne Gostisbehere over 0.5 points -175"
   ],
-  "swaps": [],
-  "round_note": "Blind round and reveal round were run at 2 PM ET (this card's first draft). The 5 PM deep dive did not re-run a blind round because both agents had already seen our picks; their 2 PM blind picks are used for matching. COL @ NYR bets released at 5:10 PM after both goalies were Confirmed. 5 PM reveal/fact-check round sent to both agents with the updated card; one flag (Makar PP1) checked and found false; no bets changed."
+  "round_note": "Blind round and reveal round were run at 2 PM ET (this card's first draft). The 5 PM deep dive did not re-run a blind round because both agents had already seen our picks; their 2 PM blind picks are used for matching. COL @ NYR bets released at 5:10 PM after both goalies were Confirmed. 5 PM reveal/fact-check round sent to both agents with the updated card; one flag (Makar PP1) checked and found false; no bets changed.",
+  "swaps": []
  },
  "bets": [
   {
@@ -236,50 +236,50 @@
    "why": "Carolina (21-4-3, +52 goal difference, allows a league-low 2.2 goals a game) is at home against a Toronto team that is 11-15-4 and gives up 3.3 a game; Carolina wins most nights it controls play like this."
   },
   {
-   "date": "2026-12-05",
-   "game": "COL @ NYR",
-   "start": "Sat Dec 5, 7:00 PM ET",
-   "start_utc": "2026-12-06T00:00:00Z",
-   "goalies": "Scott Wedgewood (Confirmed) vs Joonas Korpisalo (Confirmed)",
-   "status": "draft",
-   "method": "Pinnacle power no-vig; Plan V2 est",
-   "bet": "New York Rangers +1.5 (OT incl)",
-   "bet_type": "puck_line_plus1.5",
-   "joint_pick": true,
    "agent1": "Pick (held at 2 PM for goalies; released 5:10 PM when both starters were Confirmed)",
    "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised on this game | 5 PM fact check: Agent 2 (5 PM): Korpisalo starts, Fox DTD not ruled out, no back-to-backs - consistent with our checks",
    "agent3": "Blind pick (2 PM): New York Rangers +1.5, -205 ref, 68% (Iffy) | Match: yes | Fact check: said Wedgewood vs Korpisalo per NHL.com - now verified (Daily Faceoff and RotoWire both Confirmed) | 5 PM fact check: Agent 3 (5 PM): no problem; Fox DTD; could not see the newer DF goalie confirmation (we verified Korpisalo Confirmed on DF 4:49 PM and RotoWire)",
    "analysts": "Dustin Saracini (Covers): New York Rangers (partial - same side, moneyline)",
-   "objection": "Colorado (18-7-3) is the better team even without MacKinnon, and Korpisalo is a backup (6 GP) starting because Shesterkin is out.",
-   "why": "The Rangers cash on a win or any one-goal loss; Colorado is without Nathan MacKinnon (IR), and Korpisalo has a .916 save% in 6 starts against Wedgewood (.900).",
-   "lineup_check": "Goalies: Wedgewood Confirmed (DF 5:06 PM, RotoWire), Korpisalo Confirmed (DF 4:49 PM, RotoWire). COL out: MacKinnon (IR), Blackwood (OUT), Manson (IR). NYR out: Shesterkin (IR), Fox DTD.",
-   "stats_url": "https://www.nhl.com/gamecenter/col-vs-nyr/2026/12/05/2026020470",
-   "track": {
-    "type": "spread",
-    "away": "COL",
-    "home": "NYR",
-    "team": "NYR",
-    "line": 1.5
-   },
+   "bet": "New York Rangers +1.5 (OT incl)",
+   "bet_type": "puck_line_plus1.5",
    "books": {
-    "bet365": null,
     "best": "pinnacle",
+    "bet365": null,
     "pinnacle": "-195"
    },
-   "price": "-195",
-   "decimal": 1.5128,
    "breakeven": 0.661,
-   "est_market": 0.6475,
+   "date": "2026-12-05",
+   "decimal": 1.5128,
    "est": 0.6508,
-   "est_raw": 0.6508,
-   "est_model": 0.6606,
-   "ev": -0.0155,
-   "hold": 0.0135,
-   "verdict": "Iffy",
-   "lane": "Iffy",
-   "rank": 2,
+   "est_high": 0.6808,
    "est_low": 0.6208,
-   "est_high": 0.6808
+   "est_market": 0.6475,
+   "est_model": 0.6606,
+   "est_raw": 0.6508,
+   "ev": -0.0155,
+   "game": "COL @ NYR",
+   "goalies": "Scott Wedgewood (Confirmed) vs Joonas Korpisalo (Confirmed)",
+   "hold": 0.0135,
+   "joint_pick": true,
+   "lane": "Iffy",
+   "lineup_check": "Goalies: Wedgewood Confirmed (DF 5:06 PM, RotoWire), Korpisalo Confirmed (DF 4:49 PM, RotoWire). COL out: MacKinnon (IR), Blackwood (OUT), Manson (IR). NYR out: Shesterkin (IR), Fox DTD.",
+   "method": "Pinnacle power no-vig; Plan V2 est",
+   "objection": "Colorado (18-7-3) is the better team even without MacKinnon, and Korpisalo is a backup (6 GP) starting because Shesterkin is out.",
+   "price": "-195",
+   "rank": 2,
+   "start": "Sat Dec 5, 7:00 PM ET",
+   "start_utc": "2026-12-06T00:00:00Z",
+   "stats_url": "https://www.nhl.com/gamecenter/col-vs-nyr/2026/12/05/2026020470",
+   "status": "draft",
+   "track": {
+    "away": "COL",
+    "home": "NYR",
+    "line": 1.5,
+    "team": "NYR",
+    "type": "spread"
+   },
+   "verdict": "Iffy",
+   "why": "The Rangers cash on a win or any one-goal loss; Colorado is without Nathan MacKinnon (IR), and Korpisalo has a .916 save% in 6 starts against Wedgewood (.900)."
   },
   {
    "agent1": "Agent 1 original pick (locked 2026-12-05T19:24:03Z)",
@@ -332,52 +332,52 @@
    "why": "Hughes has a point in 23 of his 25 games, plays about 28 minutes and runs Minnesota's first power play, and the Flyers allow 3.4 goals a game."
   },
   {
-   "date": "2026-12-05",
-   "game": "COL @ NYR",
-   "start": "Sat Dec 5, 7:00 PM ET",
-   "start_utc": "2026-12-06T00:00:00Z",
-   "goalies": "Scott Wedgewood (Confirmed) vs Joonas Korpisalo (Confirmed)",
-   "status": "draft",
-   "method": "Pinnacle power no-vig; Plan V2 est",
-   "bet": "Cale Makar over 0.5 points",
-   "bet_type": "points_over",
-   "joint_pick": false,
    "agent1": "Pick (held at 2 PM for goalies; released 5:10 PM)",
    "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised | 5 PM fact check: Agent 2 (5 PM) said Makar is NOT on PP1 - checked and false: Daily Faceoff (updated 5:12 PM) and RotoWire both list Makar on Colorado PP1; no change",
    "agent3": "Blind pick (2 PM): Rangers +1.5 in this game | Match: no | Fact check: none raised on Makar | 5 PM fact check: Agent 3 (5 PM): active, projected PP1, no injury flag",
    "analysts": "none",
-   "objection": "Point in only 14 of 24 games this season; our model has him near 59%, under the market 63%; Korpisalo (.916) has been sharp.",
-   "why": "Makar plays 24-27 minutes, quarterbacks Colorado's first power play (9 PP points) and has points in 3 of his last 5 (0-3, 0-1, 0-0, 2-0, 0-0).",
-   "lineup_check": "RotoWire PP1 RD (Kadri-Landeskog-Roy-Beckman-Makar). NHL API last 5 (newest last): Nov 25 MTL 0-3, Nov 27 MIN 0-1, Nov 28 SJS 0-0, Dec 1 BOS 2-0, Dec 3 DET 0-0; TOI 23:42-27:26.",
-   "stats_url": "https://www.nhl.com/player/8480069",
-   "track": {
-    "type": "player",
-    "away": "COL",
-    "home": "NYR",
-    "player": "Cale Makar",
-    "stat": "P",
-    "line": 0.5,
-    "side": "over"
-   },
+   "bet": "Cale Makar over 0.5 points",
+   "bet_type": "points_over",
    "books": {
-    "bet365": null,
     "best": "pinnacle",
+    "bet365": null,
     "pinnacle": "-200"
    },
-   "price": "-200",
-   "decimal": 1.5,
    "breakeven": 0.6667,
-   "est_market": 0.6343,
+   "date": "2026-12-05",
+   "decimal": 1.5,
    "est": 0.5928,
-   "est_raw": 0.5928,
-   "est_model": 0.5928,
-   "ev": -0.1108,
-   "hold": 0.0323,
-   "verdict": "Iffy",
-   "lane": "Iffy",
-   "rank": 4,
+   "est_high": 0.6228,
    "est_low": 0.5628,
-   "est_high": 0.6228
+   "est_market": 0.6343,
+   "est_model": 0.5928,
+   "est_raw": 0.5928,
+   "ev": -0.1108,
+   "game": "COL @ NYR",
+   "goalies": "Scott Wedgewood (Confirmed) vs Joonas Korpisalo (Confirmed)",
+   "hold": 0.0323,
+   "joint_pick": false,
+   "lane": "Iffy",
+   "lineup_check": "RotoWire PP1 RD (Kadri-Landeskog-Roy-Beckman-Makar). NHL API last 5 (newest last): Nov 25 MTL 0-3, Nov 27 MIN 0-1, Nov 28 SJS 0-0, Dec 1 BOS 2-0, Dec 3 DET 0-0; TOI 23:42-27:26.",
+   "method": "Pinnacle power no-vig; Plan V2 est",
+   "objection": "Point in only 14 of 24 games this season; our model has him near 59%, under the market 63%; Korpisalo (.916) has been sharp.",
+   "price": "-200",
+   "rank": 4,
+   "start": "Sat Dec 5, 7:00 PM ET",
+   "start_utc": "2026-12-06T00:00:00Z",
+   "stats_url": "https://www.nhl.com/player/8480069",
+   "status": "draft",
+   "track": {
+    "away": "COL",
+    "home": "NYR",
+    "line": 0.5,
+    "player": "Cale Makar",
+    "side": "over",
+    "stat": "P",
+    "type": "player"
+   },
+   "verdict": "Iffy",
+   "why": "Makar plays 24-27 minutes, quarterbacks Colorado's first power play (9 PP points) and has points in 3 of his last 5 (0-3, 0-1, 0-0, 2-0, 0-0)."
   },
   {
    "agent1": "Agent 1 original pick (locked 2026-12-05T19:24:03Z)",
@@ -480,52 +480,52 @@
    "why": "Gostisbehere quarterbacks Carolina's first power play (about 5-6 PP minutes lately) and Carolina should score plenty against a Toronto team allowing 3.3 a game."
   },
   {
-   "date": "2026-12-05",
-   "game": "COL @ NYR",
-   "start": "Sat Dec 5, 7:00 PM ET",
-   "start_utc": "2026-12-06T00:00:00Z",
-   "goalies": "Scott Wedgewood (Confirmed) vs Joonas Korpisalo (Confirmed)",
-   "status": "draft",
-   "method": "Pinnacle power no-vig; Plan V2 est",
-   "bet": "J.T. Miller over 0.5 points",
-   "bet_type": "points_over",
-   "joint_pick": false,
    "agent1": "Pick (held at 2 PM for goalies; released 5:10 PM)",
    "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised | 5 PM fact check: Agent 2 (5 PM): in top six, PP1 unverified by them - verified PP1 on Daily Faceoff and RotoWire",
    "agent3": "Blind pick (2 PM): Rangers +1.5 in this game | Match: no | Fact check: none raised on Miller | 5 PM fact check: Agent 3 (5 PM): active, top line with Kartye and Lafreniere, projected PP1",
    "analysts": "none",
-   "objection": "Point in 16 of 28 games and only 2 of his last 5; model has him near 55%, under the market 60%; played just 14:45 on Dec 3.",
-   "why": "Miller centres the Rangers' first power play (8 PP points), had 5 points last game, and faces Wedgewood (.900) with MacKinnon out of Colorado's lineup.",
-   "lineup_check": "RotoWire PP1 C (Miller-Cuylle-Lafreniere-Zibanejad-Durzi). NHL API last 5 (newest last): Nov 25 BUF 0-0, Nov 27 CHI 0-1, Nov 28 CGY 0-0, Nov 30 CAR 0-0, Dec 3 SJS 2-3 (14:45 TOI - flag).",
-   "stats_url": "https://www.nhl.com/player/8476468",
-   "track": {
-    "type": "player",
-    "away": "COL",
-    "home": "NYR",
-    "player": "J.T. Miller",
-    "stat": "P",
-    "line": 0.5,
-    "side": "over"
-   },
+   "bet": "J.T. Miller over 0.5 points",
+   "bet_type": "points_over",
    "books": {
-    "bet365": null,
     "best": "pinnacle",
+    "bet365": null,
     "pinnacle": "-175"
    },
-   "price": "-175",
-   "decimal": 1.5714,
    "breakeven": 0.6364,
-   "est_market": 0.6045,
+   "date": "2026-12-05",
+   "decimal": 1.5714,
    "est": 0.5525,
-   "est_raw": 0.5525,
-   "est_model": 0.5525,
-   "ev": -0.1318,
-   "hold": 0.0319,
-   "verdict": "Iffy",
-   "lane": "Iffy",
-   "rank": 7,
+   "est_high": 0.5825,
    "est_low": 0.5225,
-   "est_high": 0.5825
+   "est_market": 0.6045,
+   "est_model": 0.5525,
+   "est_raw": 0.5525,
+   "ev": -0.1318,
+   "game": "COL @ NYR",
+   "goalies": "Scott Wedgewood (Confirmed) vs Joonas Korpisalo (Confirmed)",
+   "hold": 0.0319,
+   "joint_pick": false,
+   "lane": "Iffy",
+   "lineup_check": "RotoWire PP1 C (Miller-Cuylle-Lafreniere-Zibanejad-Durzi). NHL API last 5 (newest last): Nov 25 BUF 0-0, Nov 27 CHI 0-1, Nov 28 CGY 0-0, Nov 30 CAR 0-0, Dec 3 SJS 2-3 (14:45 TOI - flag).",
+   "method": "Pinnacle power no-vig; Plan V2 est",
+   "objection": "Point in 16 of 28 games and only 2 of his last 5; model has him near 55%, under the market 60%; played just 14:45 on Dec 3.",
+   "price": "-175",
+   "rank": 7,
+   "start": "Sat Dec 5, 7:00 PM ET",
+   "start_utc": "2026-12-06T00:00:00Z",
+   "stats_url": "https://www.nhl.com/player/8476468",
+   "status": "draft",
+   "track": {
+    "away": "COL",
+    "home": "NYR",
+    "line": 0.5,
+    "player": "J.T. Miller",
+    "side": "over",
+    "stat": "P",
+    "type": "player"
+   },
+   "verdict": "Iffy",
+   "why": "Miller centres the Rangers' first power play (8 PP points), had 5 points last game, and faces Wedgewood (.900) with MacKinnon out of Colorado's lineup."
   }
  ],
  "date": "2026-12-05",
@@ -935,6 +935,7 @@
    "url": "-"
   }
  ],
+ "pros_note": "Pros checked at 2 PM (list below); re-searched 5:12 PM ET, nothing new found for Dec 5. Neil Parker, Gary Pearson, Michael Leboff: no public Dec 5 picks found.",
  "ranking": "Tier, then Joint pick first, then Pinnacle no-vig win chance (highest first)",
  "scanned": "7 evening games; Pinnacle read 2:10 PM and again 5:05-5:10 PM ET (power de-vig); bet365 read 2:20-2:35 PM ET (not re-read at 5 PM); goalies Daily Faceoff ~5:08 PM + RotoWire ~5:10 PM",
  "status": "draft (6:30 PM re-check pending)",
@@ -974,5 +975,30 @@
   ]
  },
  "updatedAt": "2026-12-05T22:12:40Z",
- "pros_note": "Pros checked at 2 PM (list below); re-searched 5:12 PM ET, nothing new found for Dec 5. Neil Parker, Gary Pearson, Michael Leboff: no public Dec 5 picks found."
+ "watch": [
+  {
+   "bet": "New York Rangers moneyline",
+   "name": "Rangers ML (Steve add, not carded)",
+   "game": "COL @ NYR",
+   "start": "Sat Dec 5, 7:00 PM ET",
+   "start_utc": "2026-12-06T00:00:00Z",
+   "price": "+133",
+   "decimal": 2.33,
+   "pinnacle_novig": 0.416,
+   "note": "Added by Steve in chat; not a card bet (Pinnacle no-vig ~41.6% < 50%). Goalies: Wedgewood vs Korpisalo, both Confirmed per the 5 PM update.",
+   "legs": [
+    {
+     "bet": "New York Rangers moneyline",
+     "game": "COL @ NYR",
+     "track": {
+      "type": "spread",
+      "away": "COL",
+      "home": "NYR",
+      "team": "NYR",
+      "line": -0.5
+     }
+    }
+   ]
+  }
+ ]
 }
