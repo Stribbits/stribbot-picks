@@ -68,5 +68,15 @@
   "stake": 5,
   "result": "Win",
   "placedAt": "2026-11-28T22:10:00Z"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "COL @ NYR",
+  "bet": "New York Rangers moneyline",
+  "price": "+133",
+  "decimal": 2.33,
+  "stake": 5,
+  "result": "Pending",
+  "placedAt": "2026-12-05T19:55:00Z"
  }
 ]
