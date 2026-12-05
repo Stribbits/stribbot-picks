@@ -198,33 +198,33 @@
     "best": "Pinnacle",
     "bet365": "-280",
     "bet365_note": "bet365 -280",
-    "pinnacle": "-257"
+    "pinnacle": "-255"
    },
-   "breakeven": 0.7199,
+   "breakeven": 0.7183,
    "date": "2026-12-05",
-   "decimal": 1.3891,
-   "est": 0.7204,
+   "decimal": 1.3922,
+   "est": 0.7194,
    "est_high": 0.7419,
    "est_low": 0.6819,
-   "est_market": 0.7089,
+   "est_market": 0.7075,
    "est_model": 0.7549,
-   "est_raw": 0.7204,
-   "ev": 0.0007,
+   "est_raw": 0.7194,
+   "ev": 0.0014,
    "game": "TOR @ CAR",
-   "goalies": "Anthony Stolarz (Confirmed) vs Brandon Bussi (Likely)",
+   "goalies": "Anthony Stolarz (Confirmed, DF 11:52 AM) vs Brandon Bussi (Likely on DF 10:36 AM; Confirmed on RotoWire)",
    "hold": 0.011,
    "joint_pick": true,
    "lane": "Agree",
    "ledger_id": "2026-12-05_0148",
-   "lineup_check": "Starters: Stolarz Confirmed (DF 11:52 AM), Bussi Likely (DF 10:36 AM; RotoWire Expected). CAR without Ehlers, Svechnikov (OUT).",
+   "lineup_check": "6:30 re-check: Stolarz Confirmed, Bussi Likely (DF) / Confirmed (RotoWire). CAR without Ehlers, Svechnikov (OUT); TOR McKenna DTD but listed on PP1.",
    "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
    "objection": "Carolina starts Brandon Bussi (.903), not Kochetkov; Toronto has enough top-end scoring to steal one.",
-   "price": "-257",
+   "price": "-255",
    "rank": 1,
    "start": "Sat Dec 5, 7:00 PM ET",
    "start_utc": "2026-12-06T00:00:00Z",
    "stats_url": "https://www.nhl.com/gamecenter/tor-vs-car/2026/12/05/2026020471",
-   "status": "draft",
+   "status": "active (6:30 PM re-check passed); Pinnacle moved -257 to -255",
    "track": {
     "away": "TOR",
     "home": "CAR",
@@ -236,6 +236,49 @@
    "why": "Carolina (21-4-3, +52 goal difference, allows a league-low 2.2 goals a game) is at home against a Toronto team that is 11-15-4 and gives up 3.3 a game; Carolina wins most nights it controls play like this."
   },
   {
+   "agent1": "Agent 1 original pick (held for goalie at 5 PM; released at 6:30 re-check)",
+   "agent2": "not picked",
+   "agent3": "Agent 3 picked the other side (Utah +1.5)",
+   "analysts": "none found",
+   "bet": "Los Angeles Kings +1.5 (OT incl)",
+   "bet_type": "puck_line_plus1.5",
+   "books": {
+    "best": "Pinnacle",
+    "pinnacle": "-288"
+   },
+   "breakeven": 0.7423,
+   "date": "2026-12-05",
+   "decimal": 1.3472,
+   "est": 0.7396,
+   "est_raw": 0.7396,
+   "est_market": 0.7254,
+   "est_model": 0.7822,
+   "ev": -0.0036,
+   "game": "UTA @ LAK",
+   "goalies": "Karel Vejmelka (Confirmed, DF 6:02 PM) vs Anton Forsberg (Confirmed, DF 2:06 PM)",
+   "joint_pick": false,
+   "lane": "Agree",
+   "verdict": "Agree",
+   "ledger_id": "2026-12-05_0106",
+   "lineup_check": "6:30 re-check: Vejmelka now Confirmed (DF 6:02 PM). Kings now the slight ML favourite (-107 vs -103). UTA out: Yamamoto; LAK: Dvorak, Gustafsson IR.",
+   "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
+   "objection": "Utah is the better team by record (16-12-3 vs 11-13-2); a 2+ goal Utah win loses it.",
+   "why": "Kings get the extra goal at home with Forsberg confirmed; Pinnacle prices this about 73%.",
+   "price": "-288",
+   "start": "Sat Dec 5, 10:00 PM ET",
+   "start_utc": "2026-12-06T03:00:00Z",
+   "stats_url": "",
+   "status": "active (re-added at 6:30 PM: starter now Confirmed)",
+   "track": {
+    "away": "UTA",
+    "home": "LAK",
+    "line": 1.5,
+    "team": "LAK",
+    "type": "spread"
+   },
+   "rank": 2
+  },
+  {
    "agent1": "Pick (held at 2 PM for goalies; released 5:10 PM when both starters were Confirmed)",
    "agent2": "Blind pick (2 PM): none in COL @ NYR | Match: no | Fact check: none raised on this game | 5 PM fact check: Agent 2 (5 PM): Korpisalo starts, Fox DTD not ruled out, no back-to-backs - consistent with our checks",
    "agent3": "Blind pick (2 PM): New York Rangers +1.5, -205 ref, 68% (Iffy) | Match: yes | Fact check: said Wedgewood vs Korpisalo per NHL.com - now verified (Daily Faceoff and RotoWire both Confirmed) | 5 PM fact check: Agent 3 (5 PM): no problem; Fox DTD; could not see the newer DF goalie confirmation (we verified Korpisalo Confirmed on DF 4:49 PM and RotoWire)",
@@ -245,32 +288,32 @@
    "books": {
     "best": "pinnacle",
     "bet365": null,
-    "pinnacle": "-195"
+    "pinnacle": "-193"
    },
-   "breakeven": 0.661,
+   "breakeven": 0.6587,
    "date": "2026-12-05",
-   "decimal": 1.5128,
-   "est": 0.6508,
+   "decimal": 1.5181,
+   "est": 0.6493,
    "est_high": 0.6808,
    "est_low": 0.6208,
-   "est_market": 0.6475,
+   "est_market": 0.6456,
    "est_model": 0.6606,
-   "est_raw": 0.6508,
-   "ev": -0.0155,
+   "est_raw": 0.6493,
+   "ev": -0.0142,
    "game": "COL @ NYR",
-   "goalies": "Scott Wedgewood (Confirmed) vs Joonas Korpisalo (Confirmed)",
+   "goalies": "Scott Wedgewood (Confirmed, DF 5:06 PM) vs Joonas Korpisalo (Confirmed, DF 4:49 PM)",
    "hold": 0.0135,
    "joint_pick": true,
    "lane": "Iffy",
-   "lineup_check": "Goalies: Wedgewood Confirmed (DF 5:06 PM, RotoWire), Korpisalo Confirmed (DF 4:49 PM, RotoWire). COL out: MacKinnon (IR), Blackwood (OUT), Manson (IR). NYR out: Shesterkin (IR), Fox DTD.",
+   "lineup_check": "6:30 re-check: both goalies Confirmed. COL out: MacKinnon (IR), Blackwood (OUT), Manson (IR). NYR: Fox OUT, Shesterkin IR.",
    "method": "Pinnacle power no-vig; Plan V2 est",
    "objection": "Colorado (18-7-3) is the better team even without MacKinnon, and Korpisalo is a backup (6 GP) starting because Shesterkin is out.",
-   "price": "-195",
-   "rank": 2,
+   "price": "-193",
+   "rank": 3,
    "start": "Sat Dec 5, 7:00 PM ET",
    "start_utc": "2026-12-06T00:00:00Z",
    "stats_url": "https://www.nhl.com/gamecenter/col-vs-nyr/2026/12/05/2026020470",
-   "status": "draft",
+   "status": "active (6:30 PM re-check passed); Pinnacle moved -195 to -193",
    "track": {
     "away": "COL",
     "home": "NYR",
@@ -279,7 +322,8 @@
     "type": "spread"
    },
    "verdict": "Iffy",
-   "why": "The Rangers cash on a win or any one-goal loss; Colorado is without Nathan MacKinnon (IR), and Korpisalo has a .916 save% in 6 starts against Wedgewood (.900)."
+   "why": "The Rangers cash on a win or any one-goal loss; Colorado is without Nathan MacKinnon (IR), and Korpisalo has a .916 save% in 6 starts against Wedgewood (.900).",
+   "ledger_id": "2026-12-05_0006"
   },
   {
    "agent1": "Agent 1 original pick (locked 2026-12-05T19:24:03Z)",
@@ -305,20 +349,20 @@
    "est_raw": 0.7024,
    "ev": -0.0109,
    "game": "PHI @ MIN",
-   "goalies": "Joseph Woll (Confirmed) vs Filip Gustavsson (Likely)",
+   "goalies": "Joseph Woll (Confirmed) vs Filip Gustavsson (Likely on DF; Confirmed on RotoWire)",
    "hold": 0.0285,
    "joint_pick": false,
    "lane": "Iffy",
    "ledger_id": "2026-12-05_0467",
-   "lineup_check": "RotoWire PP1 (Eriksson Ek-Kaprizov-Boldy-Q.Hughes-Shabanov); NHL.com last 5 matches API (8 pts in last 5). PP TOI 3.2-5.8 min/game, steady.",
+   "lineup_check": "6:30 re-check: in lineup, RotoWire PP1 LD (Eriksson Ek-Kaprizov-Boldy-Q.Hughes-Shabanov).",
    "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
    "objection": "Just back from a two-week absence (returned Dec 3, played 28:35); Joseph Woll (.888) is beatable but Minnesota could win without him on the sheet.",
    "price": "-245",
-   "rank": 3,
+   "rank": 4,
    "start": "Sat Dec 5, 8:00 PM ET",
    "start_utc": "2026-12-06T01:00:00Z",
    "stats_url": "https://www.nhl.com/player/8480800",
-   "status": "draft",
+   "status": "active (6:30 PM re-check passed)",
    "track": {
     "away": "PHI",
     "home": "MIN",
@@ -330,6 +374,78 @@
    },
    "verdict": "Iffy",
    "why": "Hughes has a point in 23 of his 25 games, plays about 28 minutes and runs Minnesota's first power play, and the Flyers allow 3.4 goals a game."
+  },
+  {
+   "agent1": "Agent 1 original pick (held for goalie at 5 PM; released at 6:30 re-check)",
+   "agent2": "not picked",
+   "agent3": "not picked",
+   "analysts": "none found",
+   "bet": "Artemi Panarin over 0.5 points",
+   "bet_type": "points_over",
+   "books": {
+    "best": "Pinnacle",
+    "pinnacle": "-215"
+   },
+   "breakeven": 0.6825,
+   "date": "2026-12-05",
+   "decimal": 1.4651,
+   "est": 0.7042,
+   "est_raw": 0.7042,
+   "est_market": 0.6542,
+   "est_model": 0.7133,
+   "ev": 0.0317,
+   "game": "UTA @ LAK",
+   "goalies": "Karel Vejmelka (Confirmed, DF 6:02 PM) vs Anton Forsberg (Confirmed, DF 2:06 PM)",
+   "joint_pick": false,
+   "lane": "Iffy",
+   "verdict": "Iffy",
+   "ledger_id": "2026-12-05_0771",
+   "lineup_check": "6:30 re-check: Vejmelka now Confirmed. In lineup, RotoWire PP1 LW (Byfield-Panarin-Kempe-Laferriere-Clarke).",
+   "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
+   "objection": "Kings score few goals (11-13-2); a 1-goal night can miss him.",
+   "why": "Top-line, PP1 scorer at home; Pinnacle about 65% to record a point.",
+   "price": "-215",
+   "start": "Sat Dec 5, 10:00 PM ET",
+   "start_utc": "2026-12-06T03:00:00Z",
+   "stats_url": "",
+   "status": "active (re-added at 6:30 PM: starter now Confirmed)",
+   "rank": 5
+  },
+  {
+   "agent1": "Agent 1 original pick (held for goalie at 5 PM; released at 6:30 re-check)",
+   "agent2": "not picked",
+   "agent3": "not picked",
+   "analysts": "none found",
+   "bet": "Logan Cooley over 0.5 points",
+   "bet_type": "points_over",
+   "books": {
+    "best": "Pinnacle",
+    "pinnacle": "-215"
+   },
+   "breakeven": 0.6825,
+   "date": "2026-12-05",
+   "decimal": 1.4651,
+   "est": 0.6184,
+   "est_raw": 0.6184,
+   "est_market": 0.6509,
+   "est_model": 0.6184,
+   "ev": -0.094,
+   "game": "UTA @ LAK",
+   "goalies": "Karel Vejmelka (Confirmed, DF 6:02 PM) vs Anton Forsberg (Confirmed, DF 2:06 PM)",
+   "joint_pick": false,
+   "lane": "Iffy",
+   "verdict": "Iffy",
+   "ledger_id": "2026-12-05_0825",
+   "lineup_check": "6:30 re-check: Vejmelka now Confirmed. In lineup, RotoWire PP1 C (Cooley-Keller-Guenther-Simashev-Trocheck).",
+   "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
+   "objection": "Our model is lower than the market (62%); held for goalie until 6:02 PM.",
+   "why": "Utah PP1 centre vs a Kings team with a backup-level goalie; Pinnacle about 65%.",
+   "price": "-215",
+   "start": "Sat Dec 5, 10:00 PM ET",
+   "start_utc": "2026-12-06T03:00:00Z",
+   "stats_url": "",
+   "status": "active (re-added at 6:30 PM: starter now Confirmed)",
+   "rank": 6
   },
   {
    "agent1": "Pick (held at 2 PM for goalies; released 5:10 PM)",
@@ -354,19 +470,19 @@
    "est_raw": 0.5928,
    "ev": -0.1108,
    "game": "COL @ NYR",
-   "goalies": "Scott Wedgewood (Confirmed) vs Joonas Korpisalo (Confirmed)",
+   "goalies": "Scott Wedgewood (Confirmed, DF 5:06 PM) vs Joonas Korpisalo (Confirmed, DF 4:49 PM)",
    "hold": 0.0323,
    "joint_pick": false,
    "lane": "Iffy",
-   "lineup_check": "RotoWire PP1 RD (Kadri-Landeskog-Roy-Beckman-Makar). NHL API last 5 (newest last): Nov 25 MTL 0-3, Nov 27 MIN 0-1, Nov 28 SJS 0-0, Dec 1 BOS 2-0, Dec 3 DET 0-0; TOI 23:42-27:26.",
+   "lineup_check": "6:30 re-check: in lineup, RotoWire PP1 RD (Kadri-Landeskog-Roy-Necas-Makar).",
    "method": "Pinnacle power no-vig; Plan V2 est",
    "objection": "Point in only 14 of 24 games this season; our model has him near 59%, under the market 63%; Korpisalo (.916) has been sharp.",
    "price": "-200",
-   "rank": 4,
+   "rank": 7,
    "start": "Sat Dec 5, 7:00 PM ET",
    "start_utc": "2026-12-06T00:00:00Z",
    "stats_url": "https://www.nhl.com/player/8480069",
-   "status": "draft",
+   "status": "active (6:30 PM re-check passed)",
    "track": {
     "away": "COL",
     "home": "NYR",
@@ -377,7 +493,8 @@
     "type": "player"
    },
    "verdict": "Iffy",
-   "why": "Makar plays 24-27 minutes, quarterbacks Colorado's first power play (9 PP points) and has points in 3 of his last 5 (0-3, 0-1, 0-0, 2-0, 0-0)."
+   "why": "Makar plays 24-27 minutes, quarterbacks Colorado's first power play (9 PP points) and has points in 3 of his last 5 (0-3, 0-1, 0-0, 2-0, 0-0).",
+   "ledger_id": "2026-12-05_0195"
   },
   {
    "agent1": "Agent 1 original pick (locked 2026-12-05T19:24:03Z)",
@@ -403,20 +520,20 @@
    "est_raw": 0.608,
    "ev": -0.0542,
    "game": "TOR @ CAR",
-   "goalies": "Anthony Stolarz (Confirmed) vs Brandon Bussi (Likely)",
+   "goalies": "Anthony Stolarz (Confirmed, DF 11:52 AM) vs Brandon Bussi (Likely on DF 10:36 AM; Confirmed on RotoWire)",
    "hold": 0.0312,
    "joint_pick": false,
    "lane": "Iffy",
    "ledger_id": "2026-12-05_0599",
-   "lineup_check": "RotoWire PP1 C (Matthews-McKenna-Marchenko-Tavares-Raddysh); NHL.com last 5: 1-3-4. PP TOI 1.0-4.7 min/game (season 3.3).",
+   "lineup_check": "6:30 re-check: in lineup, RotoWire PP1 C (Matthews-McKenna-Marchenko-Tavares-Raddysh).",
    "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
    "objection": "Carolina allows the fewest goals in the NHL (2.2 a game), so Toronto may not get many chances; Bussi has allowed 4 goals in his last 4 starts.",
    "price": "-180",
-   "rank": 5,
+   "rank": 8,
    "start": "Sat Dec 5, 7:00 PM ET",
    "start_utc": "2026-12-06T00:00:00Z",
    "stats_url": "https://www.nhl.com/player/8479318",
-   "status": "draft",
+   "status": "active (6:30 PM re-check passed)",
    "track": {
     "away": "TOR",
     "home": "CAR",
@@ -453,20 +570,20 @@
    "est_raw": 0.5405,
    "ev": -0.1506,
    "game": "TOR @ CAR",
-   "goalies": "Anthony Stolarz (Confirmed) vs Brandon Bussi (Likely)",
+   "goalies": "Anthony Stolarz (Confirmed, DF 11:52 AM) vs Brandon Bussi (Likely on DF 10:36 AM; Confirmed on RotoWire)",
    "hold": 0.0319,
    "joint_pick": false,
    "lane": "Iffy",
    "ledger_id": "2026-12-05_0717",
-   "lineup_check": "RotoWire PP1 D (Aho-Hall-Blake-Gostisbehere-Jarvis); NHL.com last 5: 0-3-3. PP TOI 5.0-6.4 in 4 of last 5.",
+   "lineup_check": "6:30 re-check: in lineup, RotoWire PP1 D (Aho-Hall-Blake-Gostisbehere-Jarvis).",
    "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
    "objection": "Point in only 14 of 28 games; our model has him near 54%, under the market's 60%; no point in his last game.",
    "price": "-175",
-   "rank": 6,
+   "rank": 9,
    "start": "Sat Dec 5, 7:00 PM ET",
    "start_utc": "2026-12-06T00:00:00Z",
    "stats_url": "https://www.nhl.com/player/8476906",
-   "status": "draft",
+   "status": "active (6:30 PM re-check passed)",
    "track": {
     "away": "TOR",
     "home": "CAR",
@@ -502,19 +619,19 @@
    "est_raw": 0.5525,
    "ev": -0.1318,
    "game": "COL @ NYR",
-   "goalies": "Scott Wedgewood (Confirmed) vs Joonas Korpisalo (Confirmed)",
+   "goalies": "Scott Wedgewood (Confirmed, DF 5:06 PM) vs Joonas Korpisalo (Confirmed, DF 4:49 PM)",
    "hold": 0.0319,
    "joint_pick": false,
    "lane": "Iffy",
-   "lineup_check": "RotoWire PP1 C (Miller-Cuylle-Lafreniere-Zibanejad-Durzi). NHL API last 5 (newest last): Nov 25 BUF 0-0, Nov 27 CHI 0-1, Nov 28 CGY 0-0, Nov 30 CAR 0-0, Dec 3 SJS 2-3 (14:45 TOI - flag).",
+   "lineup_check": "6:30 re-check: in lineup, RotoWire PP1 C (Miller-Cuylle-Lafreniere-Zibanejad-Durzi).",
    "method": "Pinnacle power no-vig; Plan V2 est",
    "objection": "Point in 16 of 28 games and only 2 of his last 5; model has him near 55%, under the market 60%; played just 14:45 on Dec 3.",
    "price": "-175",
-   "rank": 7,
+   "rank": 10,
    "start": "Sat Dec 5, 7:00 PM ET",
    "start_utc": "2026-12-06T00:00:00Z",
    "stats_url": "https://www.nhl.com/player/8476468",
-   "status": "draft",
+   "status": "active (6:30 PM re-check passed)",
    "track": {
     "away": "COL",
     "home": "NYR",
@@ -525,7 +642,8 @@
     "type": "player"
    },
    "verdict": "Iffy",
-   "why": "Miller centres the Rangers' first power play (8 PP points), had 5 points last game, and faces Wedgewood (.900) with MacKinnon out of Colorado's lineup."
+   "why": "Miller centres the Rangers' first power play (8 PP points), had 5 points last game, and faces Wedgewood (.900) with MacKinnon out of Colorado's lineup.",
+   "ledger_id": "2026-12-05_0217"
   }
  ],
  "date": "2026-12-05",
@@ -536,7 +654,7 @@
    "game": "TBL @ OTT",
    "nv": 0.661,
    "price": "-207",
-   "reason": "held for goalie (Andrei Vasilevskiy (Unconfirmed (DF) / Expected (RotoWire)) vs Linus Ullmark (Confirmed))"
+   "reason": "held for goalie (Andrei Vasilevskiy (Unconfirmed (DF) / Expected (RotoWire)) vs Linus Ullmark (Confirmed)); still held at 6:30 PM re-check (starter still Unconfirmed on Daily Faceoff)"
   },
   {
    "bet": "Winnipeg Jets +1.5 (OT incl)",
@@ -544,7 +662,7 @@
    "game": "WPG @ VGK",
    "nv": 0.634,
    "price": "-184",
-   "reason": "held for goalie (Stuart Skinner (Unconfirmed (DF) / Expected (RotoWire)) vs Carter Hart (Unconfirmed (DF) / Expected (RotoWire)))"
+   "reason": "held for goalie (Stuart Skinner (Unconfirmed (DF) / Expected (RotoWire)) vs Carter Hart (Unconfirmed (DF) / Expected (RotoWire))); still held at 6:30 PM re-check (starter still Unconfirmed on Daily Faceoff)"
   },
   {
    "bet": "WPG @ VGK under 6.5",
@@ -571,14 +689,6 @@
    "reason": "DATA CHECK (|gap| >= 0.08) (model 0.480 vs no-vig 0.574)"
   },
   {
-   "bet": "Los Angeles Kings +1.5 (OT incl)",
-   "est": 0.742,
-   "game": "UTA @ LAK",
-   "nv": 0.728,
-   "price": "-292",
-   "reason": "held for goalie (Karel Vejmelka (Unconfirmed (DF) / Expected (RotoWire)) vs Anton Forsberg (Confirmed))"
-  },
-  {
    "bet": "UTA @ LAK under 6.5",
    "est": 0.499,
    "game": "UTA @ LAK",
@@ -600,7 +710,7 @@
    "game": "DAL @ VAN",
    "nv": 0.624,
    "price": "-190",
-   "reason": "held for goalie (Jake Oettinger (Unconfirmed (DF) / Expected (RotoWire)) vs Kevin Lankinen (Unconfirmed (DF) / Expected (RotoWire)))"
+   "reason": "held for goalie (Jake Oettinger (Unconfirmed (DF) / Expected (RotoWire)) vs Kevin Lankinen (Unconfirmed (DF) / Expected (RotoWire))); still held at 6:30 PM re-check (starter still Unconfirmed on Daily Faceoff)"
   },
   {
    "bet": "Roope Hintz over 0.5 points",
@@ -608,7 +718,7 @@
    "game": "DAL @ VAN",
    "nv": 0.616,
    "price": "-185",
-   "reason": "held for goalie (Jake Oettinger (Unconfirmed (DF) / Expected (RotoWire)) vs Kevin Lankinen (Unconfirmed (DF) / Expected (RotoWire)))"
+   "reason": "held for goalie (Jake Oettinger (Unconfirmed (DF) / Expected (RotoWire)) vs Kevin Lankinen (Unconfirmed (DF) / Expected (RotoWire))); still held at 6:30 PM re-check (starter still Unconfirmed on Daily Faceoff)"
   },
   {
    "bet": "Joel Eriksson Ek over 0.5 points",
@@ -632,7 +742,7 @@
    "game": "TBL @ OTT",
    "nv": 0.604,
    "price": "-175",
-   "reason": "held for goalie (Andrei Vasilevskiy (Unconfirmed (DF) / Expected (RotoWire)) vs Linus Ullmark (Confirmed))"
+   "reason": "held for goalie (Andrei Vasilevskiy (Unconfirmed (DF) / Expected (RotoWire)) vs Linus Ullmark (Confirmed)); still held at 6:30 PM re-check (starter still Unconfirmed on Daily Faceoff)"
   },
   {
    "bet": "Jackson Blake over 0.5 points",
@@ -651,28 +761,12 @@
    "reason": "DATA CHECK (|gap| >= 0.08) (model 0.582 vs no-vig 0.669)"
   },
   {
-   "bet": "Artemi Panarin over 0.5 points",
-   "est": 0.704,
-   "game": "UTA @ LAK",
-   "nv": 0.654,
-   "price": "-215",
-   "reason": "held for goalie (Karel Vejmelka (Unconfirmed (DF) / Expected (RotoWire)) vs Anton Forsberg (Confirmed))"
-  },
-  {
    "bet": "Dylan Guenther over 0.5 points",
    "est": 0.531,
    "game": "UTA @ LAK",
    "nv": 0.612,
    "price": "-180",
    "reason": "DATA CHECK (|gap| >= 0.08) (model 0.531 vs no-vig 0.612)"
-  },
-  {
-   "bet": "Logan Cooley over 0.5 points",
-   "est": 0.618,
-   "game": "UTA @ LAK",
-   "nv": 0.651,
-   "price": "-215",
-   "reason": "held for goalie (Karel Vejmelka (Unconfirmed (DF) / Expected (RotoWire)) vs Anton Forsberg (Confirmed))"
   },
   {
    "bet": "Quinton Byfield over 0.5 points",
@@ -688,7 +782,7 @@
    "game": "WPG @ VGK",
    "nv": 0.68,
    "price": "-245",
-   "reason": "held for goalie (Stuart Skinner (Unconfirmed (DF) / Expected (RotoWire)) vs Carter Hart (Unconfirmed (DF) / Expected (RotoWire)))"
+   "reason": "held for goalie (Stuart Skinner (Unconfirmed (DF) / Expected (RotoWire)) vs Carter Hart (Unconfirmed (DF) / Expected (RotoWire))); still held at 6:30 PM re-check (starter still Unconfirmed on Daily Faceoff)"
   },
   {
    "bet": "Utah Mammoth +1.5 (OT incl)",
@@ -696,7 +790,7 @@
    "game": "UTA @ LAK",
    "nv": 0.708,
    "price": "-258",
-   "reason": "opposite side of Kings +1.5 in the same game (bet the side we think wins; model 0.647 also leans Kings); and held for goalie"
+   "reason": "opposite side of Kings +1.5 in the same game (bet the side we think wins; model 0.647 also leans Kings); and held for goalie; still held at 6:30 PM re-check (starter still Unconfirmed on Daily Faceoff)"
   },
   {
    "bet": "Logan Stankoven over 0.5 points (pro pick: Cordell)",
@@ -709,7 +803,7 @@
  ],
  "format": "Confidence tiers by Pinnacle no-vig win chance: Agree (70%+, good to bet), Iffy (60-70%, ok to bet), Risky (50-60%, only as the best bet in a game with nothing at 60%+). Bets picked by Agent 1 and at least one other agent are marked Joint pick and listed first in their tier. Pro picks (Covers, SBR, Action Network, Dimers) are checked every run and shown on matching bets.",
  "ledger_rows": 976,
- "note": "DRAFT, 5 PM deep dive (refreshed from the 2 PM draft). Pinnacle re-read 5:05-5:10 PM ET (COL@NYR was briefly off the board, back by 5:10). COL @ NYR released: Wedgewood and Korpisalo both Confirmed (Daily Faceoff + RotoWire), adding Rangers +1.5 (joint pick with Agent 3), Makar and J.T. Miller 1+ point. Still held for goalies on Daily Faceoff at 5:10 PM: TBL @ OTT (Vasilevskiy unconfirmed), WPG @ VGK (Skinner/Hart unconfirmed), UTA @ LAK (Vejmelka unconfirmed on DF, Confirmed on RotoWire), DAL @ VAN (Lankinen unconfirmed). Lightning: Kucherov and Cirelli OUT. Final lineup/goalie re-check at 6:30 PM.",
+ "note": "FINAL, 6:30 PM re-check (Daily Faceoff ~6:36 PM, RotoWire ~6:37 PM, Pinnacle 6:38-6:45 PM ET). UTA @ LAK released: Vejmelka Confirmed at 6:02 PM, adding Kings +1.5, Panarin and Cooley 1+ point. All other carded starters unchanged (Bussi and Gustavsson Likely on DF, Confirmed on RotoWire); every carded player in lineup and on PP1. Still held (starter Unconfirmed on DF at 6:36 PM): TBL @ OTT (Vasilevskiy), WPG @ VGK (Skinner and Hart), DAL @ VAN (Lankinen). Lightning: Kucherov and Cirelli OUT. Prices: Carolina -257 to -255, Rangers +1.5 -195 to -193; everything else unchanged. No tier changes.",
  "parlay_note": "none tonight: best pair (Carolina ML + Quinn Hughes 1+ point) has a market joint chance of about 48%, under 50%, so it is not a likely winner. Parlays are tracked separately.",
  "parlays": [],
  "plan_version": "v2 + confidence tiers",
@@ -937,8 +1031,8 @@
  ],
  "pros_note": "Pros checked at 2 PM (list below); re-searched 5:12 PM ET, nothing new found for Dec 5. Neil Parker, Gary Pearson, Michael Leboff: no public Dec 5 picks found.",
  "ranking": "Tier, then Joint pick first, then Pinnacle no-vig win chance (highest first)",
- "scanned": "7 evening games; Pinnacle read 2:10 PM and again 5:05-5:10 PM ET (power de-vig); bet365 read 2:20-2:35 PM ET (not re-read at 5 PM); goalies Daily Faceoff ~5:08 PM + RotoWire ~5:10 PM",
- "status": "draft (6:30 PM re-check pending)",
+ "scanned": "7 evening games; Pinnacle read 2:10 PM and again 5:05-5:10 PM ET (power de-vig); bet365 read 2:20-2:35 PM ET (not re-read at 5 PM); goalies Daily Faceoff ~5:08 PM + RotoWire ~5:10 PM; 6:30 re-check: Daily Faceoff 6:36 PM, RotoWire 6:37 PM, Pinnacle 6:38-6:45 PM ET",
+ "status": "final (6:30 PM re-check done)",
  "track_shelf": {
   "bet365_friends_flags": [
    {
@@ -974,31 +1068,31 @@
    "Kucherov/Cirelli props listed at Pinnacle but both OUT per RotoWire: not usable"
   ]
  },
- "updatedAt": "2026-12-05T22:12:40Z",
+ "updatedAt": "2026-12-05T23:36:29Z",
  "watch": [
   {
    "bet": "New York Rangers moneyline",
-   "name": "Rangers ML (Steve add, not carded)",
-   "game": "COL @ NYR",
-   "start": "Sat Dec 5, 7:00 PM ET",
-   "start_utc": "2026-12-06T00:00:00Z",
-   "price": "+133",
    "decimal": 2.33,
-   "pinnacle_novig": 0.416,
-   "note": "Added by Steve in chat; not a card bet (Pinnacle no-vig ~41.6% < 50%). Goalies: Wedgewood vs Korpisalo, both Confirmed per the 5 PM update.",
+   "game": "COL @ NYR",
    "legs": [
     {
      "bet": "New York Rangers moneyline",
      "game": "COL @ NYR",
      "track": {
-      "type": "spread",
       "away": "COL",
       "home": "NYR",
+      "line": -0.5,
       "team": "NYR",
-      "line": -0.5
+      "type": "spread"
      }
     }
-   ]
+   ],
+   "name": "Rangers ML (Steve add, not carded)",
+   "note": "Added by Steve in chat; not a card bet (Pinnacle no-vig ~41.6% < 50%). Goalies: Wedgewood vs Korpisalo, both Confirmed per the 5 PM update.",
+   "pinnacle_novig": 0.416,
+   "price": "+133",
+   "start": "Sat Dec 5, 7:00 PM ET",
+   "start_utc": "2026-12-06T00:00:00Z"
   }
  ]
 }
