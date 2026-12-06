@@ -938,5 +938,105 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "TOR @ CAR",
+  "bet": "Carolina Hurricanes moneyline",
+  "price": "-255",
+  "decimal": 1.3922,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "UTA @ LAK",
+  "bet": "Los Angeles Kings +1.5 (OT incl)",
+  "price": "-288",
+  "decimal": 1.3472,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "COL @ NYR",
+  "bet": "New York Rangers +1.5 (OT incl)",
+  "price": "-193",
+  "decimal": 1.5181,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "PHI @ MIN",
+  "bet": "Quinn Hughes over 0.5 points",
+  "price": "-245",
+  "decimal": 1.4082,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "UTA @ LAK",
+  "bet": "Artemi Panarin over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "UTA @ LAK",
+  "bet": "Logan Cooley over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "COL @ NYR",
+  "bet": "Cale Makar over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "TOR @ CAR",
+  "bet": "Auston Matthews over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "TOR @ CAR",
+  "bet": "Shayne Gostisbehere over 0.5 points",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-05",
+  "game": "COL @ NYR",
+  "bet": "J.T. Miller over 0.5 points",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
  }
 ]

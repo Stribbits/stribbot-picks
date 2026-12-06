@@ -76,7 +76,7 @@
   "price": "+133",
   "decimal": 2.33,
   "stake": 5,
-  "result": "Pending",
+  "result": "Loss",
   "placedAt": "2026-12-05T19:55:00Z"
  }
 ]
