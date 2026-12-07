@@ -341,6 +341,57 @@
    "rank": 3
   },
   {
+   "agent1": "Agent 1 original pick (held for goalie at 5 PM; released at re-check 7:38 PM)",
+   "agent2": "Not asked: held for goalie during agent rounds (Agent 2 picked Seattle +1.5 in this game)",
+   "agent3": "Not asked: held for goalie during agent rounds",
+   "analysts": "none",
+   "bet": "Tage Thompson over 0.5 points",
+   "bet_type": "points_over",
+   "books": {
+    "best": "Pinnacle",
+    "bet365": null,
+    "bet365_note": "bet365 None",
+    "pinnacle": "-230"
+   },
+   "breakeven": 0.697,
+   "date": "2026-12-06",
+   "decimal": 1.435,
+   "est": 0.7036,
+   "est_high": 0.7036,
+   "est_low": 0.669,
+   "est_market": 0.669,
+   "est_model": 0.7036,
+   "est_raw": 0.7036,
+   "ev": 0.0097,
+   "game": "BUF @ SEA",
+   "goalies": "Ukko-Pekka Luukkonen (Confirmed, DF 7:34 PM) vs Nikke Kokko (Confirmed, DF 7:34 PM)",
+   "hold": 0.0279,
+   "joint_pick": false,
+   "lane": "Iffy",
+   "ledger_id": "2026-12-06_0547",
+   "lineup_check": "Re-check 7:38 PM: DF L1 RW (Benson-Kulich-Thompson); PP1 on DF and RotoWire; Buffalo out: Grzelcyk IR, Samuelsson, Kozak out, Ostlund DTD. Pinnacle price unchanged -230 after the goalie news.",
+   "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
+   "objection": "Released late after both starters were confirmed, so the other agents did not review it. Buffalo is the road team, and Kokko can steal a game.",
+   "price": "-230",
+   "start": "Sun Dec 6, 8:00 PM ET",
+   "start_utc": "2026-12-07T01:00:00Z",
+   "stats_url": "",
+   "status": "active (released at re-check: starters Confirmed 7:34 PM)",
+   "track": {
+    "away": "BUF",
+    "home": "SEA",
+    "line": 0.5,
+    "player": "Tage Thompson",
+    "side": "over",
+    "stat": "P",
+    "type": "player"
+   },
+   "verdict": "Iffy",
+   "why": "Tage Thompson is on Buffalo's first power play, and Seattle starts backup Nikke Kokko instead of Joey Daccord.",
+   "win_chance": "66.9%",
+   "rank": 4
+  },
+  {
    "agent1": "Agent 1 original pick (held for goalie at 5 PM; released at re-check 7:34 PM)",
    "agent2": "Not asked: held for goalie during agent rounds (Agent 2 picked Anaheim +1.5 in this game)",
    "agent3": "Not asked: held for goalie during agent rounds",
@@ -389,7 +440,7 @@
    "verdict": "Iffy",
    "why": "Leo Carlsson is on Anaheim's first power play at home; Winnipeg is on the second night of a back-to-back (opp GA/game 3.26).",
    "win_chance": "65.7%",
-   "rank": 4
+   "rank": 5
   },
   {
    "agent1": "Agent 1 original pick (locked 2026-12-06T22:12:49Z)",
@@ -424,7 +475,7 @@
    "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
    "objection": "Montreal is on the second night of a back-to-back and Suzuki had points in only 3 of his 8 games before Saturday's 2-point night.",
    "price": "-215",
-   "rank": 5,
+   "rank": 6,
    "start": "Sun Dec 6, 7:00 PM ET",
    "start_utc": "2026-12-07T00:00:00Z",
    "stats_url": "https://www.nhl.com/player/8480018",
@@ -441,6 +492,57 @@
    "verdict": "Iffy",
    "why": "Suzuki centers Montreal's top line (Caufield-Suzuki-Slafkovsky) and the first power play, had 101 points last season, and faces Ottawa backup Samuel Ersson (.876).",
    "win_chance": "65.1%"
+  },
+  {
+   "agent1": "Agent 1 original pick (held for goalie at 5 PM; released at re-check 7:38 PM)",
+   "agent2": "Not asked: held for goalie during agent rounds (Agent 2 picked Seattle +1.5 in this game)",
+   "agent3": "Not asked: held for goalie during agent rounds",
+   "analysts": "none",
+   "bet": "Rasmus Dahlin over 0.5 points",
+   "bet_type": "points_over",
+   "books": {
+    "best": "Pinnacle",
+    "bet365": null,
+    "bet365_note": "bet365 None",
+    "pinnacle": "-200"
+   },
+   "breakeven": 0.6667,
+   "date": "2026-12-06",
+   "decimal": 1.5,
+   "est": 0.6259,
+   "est_high": 0.6343,
+   "est_low": 0.6259,
+   "est_market": 0.6343,
+   "est_model": 0.6259,
+   "est_raw": 0.6259,
+   "ev": -0.0612,
+   "game": "BUF @ SEA",
+   "goalies": "Ukko-Pekka Luukkonen (Confirmed, DF 7:34 PM) vs Nikke Kokko (Confirmed, DF 7:34 PM)",
+   "hold": 0.0323,
+   "joint_pick": false,
+   "lane": "Iffy",
+   "ledger_id": "2026-12-06_0539",
+   "lineup_check": "Re-check 7:38 PM: DF D1 (with Metsa); PP1 on DF and RotoWire; Buffalo out: Grzelcyk IR, Samuelsson, Kozak out, Ostlund DTD. Pinnacle price unchanged -200 after the goalie news.",
+   "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
+   "objection": "Released late after both starters were confirmed, so the other agents did not review it. Buffalo is the road team, and Kokko can steal a game.",
+   "price": "-200",
+   "start": "Sun Dec 6, 8:00 PM ET",
+   "start_utc": "2026-12-07T01:00:00Z",
+   "stats_url": "",
+   "status": "active (released at re-check: starters Confirmed 7:34 PM)",
+   "track": {
+    "away": "BUF",
+    "home": "SEA",
+    "line": 0.5,
+    "player": "Rasmus Dahlin",
+    "side": "over",
+    "stat": "P",
+    "type": "player"
+   },
+   "verdict": "Iffy",
+   "why": "Rasmus Dahlin is on Buffalo's first power play, and Seattle starts backup Nikke Kokko instead of Joey Daccord.",
+   "win_chance": "63.4%",
+   "rank": 7
   },
   {
    "agent1": "Agent 1 original pick (held for goalie at 5 PM; released at re-check 7:34 PM)",
@@ -491,7 +593,7 @@
    "verdict": "Iffy",
    "why": "Beckett Sennecke is on Anaheim's first power play at home; Winnipeg is on the second night of a back-to-back (opp GA/game 3.26).",
    "win_chance": "63.1%",
-   "rank": 6
+   "rank": 8
   },
   {
    "agent1": "Agent 1 original pick (held for goalie at 5 PM; released at re-check 7:34 PM)",
@@ -542,7 +644,7 @@
    "verdict": "Iffy",
    "why": "Mikael Granlund is on Anaheim's first power play at home; Winnipeg is on the second night of a back-to-back (opp GA/game 3.26).",
    "win_chance": "62.4%",
-   "rank": 7
+   "rank": 9
   },
   {
    "agent1": "Agent 1 original pick (locked 2026-12-06T22:12:49Z)",
@@ -577,7 +679,7 @@
    "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
    "objection": "Caufield is cold: one point in his last 8 games (Nov 18 to Dec 5) and points in 14 of 30 games this season; the price leans on his 88-point season last year.",
    "price": "-190",
-   "rank": 8,
+   "rank": 10,
    "start": "Sun Dec 6, 7:00 PM ET",
    "start_utc": "2026-12-07T00:00:00Z",
    "stats_url": "https://www.nhl.com/player/8481540",
@@ -594,40 +696,61 @@
    "verdict": "Iffy",
    "why": "Caufield plays on Suzuki's line and the first power play, takes about 3 shots a game, and faces Ottawa backup Samuel Ersson (.876) on a back-to-back.",
    "win_chance": "62.4%"
+  },
+  {
+   "agent1": "Agent 1 original pick (held for goalie at 5 PM; released at re-check 7:38 PM)",
+   "agent2": "Not asked: held for goalie during agent rounds (Agent 2 picked Seattle +1.5 in this game)",
+   "agent3": "Not asked: held for goalie during agent rounds",
+   "analysts": "none",
+   "bet": "Zach Benson over 0.5 points",
+   "bet_type": "points_over",
+   "books": {
+    "best": "Pinnacle",
+    "bet365": null,
+    "bet365_note": "bet365 None",
+    "pinnacle": "-180"
+   },
+   "breakeven": 0.6429,
+   "date": "2026-12-06",
+   "decimal": 1.556,
+   "est": 0.6422,
+   "est_high": 0.6422,
+   "est_low": 0.6117,
+   "est_market": 0.6117,
+   "est_model": 0.6422,
+   "est_raw": 0.6422,
+   "ev": -0.0007,
+   "game": "BUF @ SEA",
+   "goalies": "Ukko-Pekka Luukkonen (Confirmed, DF 7:34 PM) vs Nikke Kokko (Confirmed, DF 7:34 PM)",
+   "hold": 0.0312,
+   "joint_pick": false,
+   "lane": "Iffy",
+   "ledger_id": "2026-12-06_0561",
+   "lineup_check": "Re-check 7:38 PM: DF L1 LW (Benson-Kulich-Thompson); PP1 on DF and RotoWire; Buffalo out: Grzelcyk IR, Samuelsson, Kozak out, Ostlund DTD. Pinnacle price unchanged -180 after the goalie news.",
+   "method": "Pinnacle power no-vig; Plan V2 est (points 0.5: p_mkt+min(gap,0.05); game lines: p_mkt+clip(0.25*gap,\u00b10.02))",
+   "objection": "Released late after both starters were confirmed, so the other agents did not review it. Buffalo is the road team, and Kokko can steal a game.",
+   "price": "-180",
+   "start": "Sun Dec 6, 8:00 PM ET",
+   "start_utc": "2026-12-07T01:00:00Z",
+   "stats_url": "",
+   "status": "active (released at re-check: starters Confirmed 7:34 PM)",
+   "track": {
+    "away": "BUF",
+    "home": "SEA",
+    "line": 0.5,
+    "player": "Zach Benson",
+    "side": "over",
+    "stat": "P",
+    "type": "player"
+   },
+   "verdict": "Iffy",
+   "why": "Zach Benson is on Buffalo's first power play, and Seattle starts backup Nikke Kokko instead of Joey Daccord.",
+   "win_chance": "61.2%",
+   "rank": 11
   }
  ],
  "date": "2026-12-06",
  "dropped": [
-  {
-   "bet": "Tage Thompson over 0.5 points",
-   "est": 0.7036,
-   "game": "BUF @ SEA",
-   "ledger_id": "2026-12-06_0547",
-   "novig": 0.669,
-   "price": "-230",
-   "reason": "held for goalie: still Unconfirmed on Daily Faceoff at the 7:34 PM re-check (BUF @ SEA: Luukkonen and Daccord); Pinnacle price unchanged -230 (66.9% no-vig, would be Iffy). Not carded.",
-   "tier_if_released": "Iffy"
-  },
-  {
-   "bet": "Rasmus Dahlin over 0.5 points",
-   "est": 0.6259,
-   "game": "BUF @ SEA",
-   "ledger_id": "2026-12-06_0539",
-   "novig": 0.6343,
-   "price": "-200",
-   "reason": "held for goalie: still Unconfirmed on Daily Faceoff at the 7:34 PM re-check (BUF @ SEA: Luukkonen and Daccord); Pinnacle price unchanged -200 (63.4% no-vig, would be Iffy). Not carded.",
-   "tier_if_released": "Iffy"
-  },
-  {
-   "bet": "Zach Benson over 0.5 points",
-   "est": 0.6422,
-   "game": "BUF @ SEA",
-   "ledger_id": "2026-12-06_0561",
-   "novig": 0.6117,
-   "price": "-180",
-   "reason": "held for goalie: still Unconfirmed on Daily Faceoff at the 7:34 PM re-check (BUF @ SEA: Luukkonen and Daccord); Pinnacle price unchanged -180 (61.2% no-vig, would be Iffy). Not carded.",
-   "tier_if_released": "Iffy"
-  },
   {
    "bet": "Ottawa Senators +1.5 (OT incl)",
    "est": 0.6945,
@@ -703,7 +826,7 @@
  ],
  "format": "Confidence tiers by Pinnacle no-vig win chance: Agree (70%+, good to bet), Iffy (60-70%, ok to bet), Risky (50-60%, only as the best bet in a game with nothing at 60%+). Bets picked by Agent 1 and at least one other agent are marked Joint pick and listed first in their tier. Pro picks (Covers, SBR, Action Network, Dimers) are checked every run and shown on matching bets.",
  "ledger_rows": 564,
- "note": "Draft at 5 PM. WPG @ ANA and BUF @ SEA goalies are Unconfirmed on Daily Faceoff, so their bets are held for the 6:30 PM re-check. Main totals in OTT @ MTL and EDM @ CHI are whole numbers (6), so no totals there. Stake $5 flat per bet. Agent rounds done at about 5:20 PM: Agent 3 matched Edmonton ML (Joint pick). Both agents picked Ottawa +1.5, the opposite side of our Montreal +1.5 - not added (see agent_picks.agents_not_added). 6:30 PM re-check (Stribbot Agent 1, 6:28 PM ET): all 4 bets passed - Ersson now Confirmed, Suzuki and Caufield on PP1 with no injury flag, Montreal +1.5 -330 to -319 and Edmonton ML -210 to -208, no tier changes. WPG @ ANA and BUF @ SEA starters still Unconfirmed on Daily Faceoff, so their 7 held points overs stay off the card. 7:34 PM: Skinner and Dostal Confirmed (DF), so the 4 held WPG @ ANA points overs (Gauthier, Carlsson, Sennecke, Granlund) are added back as Iffy at unchanged Pinnacle prices. BUF @ SEA goalies still Unconfirmed.",
+ "note": "Draft at 5 PM. WPG @ ANA and BUF @ SEA goalies are Unconfirmed on Daily Faceoff, so their bets are held for the 6:30 PM re-check. Main totals in OTT @ MTL and EDM @ CHI are whole numbers (6), so no totals there. Stake $5 flat per bet. Agent rounds done at about 5:20 PM: Agent 3 matched Edmonton ML (Joint pick). Both agents picked Ottawa +1.5, the opposite side of our Montreal +1.5 - not added (see agent_picks.agents_not_added). 6:30 PM re-check (Stribbot Agent 1, 6:28 PM ET): all 4 bets passed - Ersson now Confirmed, Suzuki and Caufield on PP1 with no injury flag, Montreal +1.5 -330 to -319 and Edmonton ML -210 to -208, no tier changes. WPG @ ANA and BUF @ SEA starters still Unconfirmed on Daily Faceoff, so their 7 held points overs stay off the card. 7:34 PM: Skinner and Dostal Confirmed (DF), so the 4 held WPG @ ANA points overs (Gauthier, Carlsson, Sennecke, Granlund) are added back as Iffy at unchanged Pinnacle prices. 7:38 PM: Luukkonen and Nikke Kokko Confirmed (DF), so the 3 held BUF @ SEA points overs (Thompson, Dahlin, Benson) are added back as Iffy at unchanged Pinnacle prices. All held bets released.",
  "parlay_note": "none tonight: a parlay leg cannot also be a single, and every 1.30-2.30 qualifier is already carded as a single. Parlays are tracked separately.",
  "parlays": [],
  "plan_version": "v2 + confidence tiers",
@@ -842,7 +965,7 @@
  "pros_note": "Checked Covers, Sportsbook Review, Action Network, Dimers and TheSpread. Todd Cordell, Neil Parker (Covers), Gary Pearson (SBR) and Michael Leboff (Action) had no public Dec 6 NHL picks I could find; Covers picks today are by Faria, LeBlanc and LaRusic, SBR's by Matt MacKay. Action Network's Sabres-Kraken preview would not load. Dimers and TheSpread had no Dec 6 2026 NHL page in search.",
  "ranking": "Tier, then Joint pick first, then Pinnacle no-vig win chance (highest first)",
  "scanned": "4 games not started (OTT @ MTL, EDM @ CHI, WPG @ ANA, BUF @ SEA); SJS @ PIT live and NSH @ STL starting at 5:00 PM ET were not scanned",
- "status": "final (6:30 PM re-check done; WPG @ ANA released 7:34 PM)",
+ "status": "final (6:30 PM re-check done; held games released 7:34 PM)",
  "track_shelf": {
   "bet365_friends_flags": [],
   "notable": [
@@ -851,5 +974,5 @@
    "Noah Dobson over 1.5 shots -135 (53.9%) logged as track (pro pick: LeBlanc)"
   ]
  },
- "updatedAt": "2026-12-07T00:34:30Z"
+ "updatedAt": "2026-12-07T00:35:18Z"
 }
