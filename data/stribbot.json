@@ -1038,5 +1038,115 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "OTT @ MTL",
+  "bet": "Montreal Canadiens +1.5 (OT incl)",
+  "price": "-319",
+  "decimal": 1.313,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "EDM @ CHI",
+  "bet": "Edmonton Oilers moneyline",
+  "price": "-208",
+  "decimal": 1.481,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "WPG @ ANA",
+  "bet": "Cutter Gauthier over 0.5 points",
+  "price": "-235",
+  "decimal": 1.426,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "BUF @ SEA",
+  "bet": "Tage Thompson over 0.5 points",
+  "price": "-230",
+  "decimal": 1.435,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "WPG @ ANA",
+  "bet": "Leo Carlsson over 0.5 points",
+  "price": "-220",
+  "decimal": 1.455,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "OTT @ MTL",
+  "bet": "Nick Suzuki over 0.5 points",
+  "price": "-215",
+  "decimal": 1.465,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "BUF @ SEA",
+  "bet": "Rasmus Dahlin over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "WPG @ ANA",
+  "bet": "Beckett Sennecke over 0.5 points",
+  "price": "-195",
+  "decimal": 1.513,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "WPG @ ANA",
+  "bet": "Mikael Granlund over 0.5 points",
+  "price": "-190",
+  "decimal": 1.526,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "OTT @ MTL",
+  "bet": "Cole Caufield over 0.5 points",
+  "price": "-190",
+  "decimal": 1.526,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-06",
+  "game": "BUF @ SEA",
+  "bet": "Zach Benson over 0.5 points",
+  "price": "-180",
+  "decimal": 1.556,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
  }
 ]

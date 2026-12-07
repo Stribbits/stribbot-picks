@@ -1318,5 +1318,60 @@
   "date": "2026-12-05",
   "bet": "New York Rangers moneyline",
   "result": "Loss"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Montreal Canadiens +1.5 (OT incl)",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Edmonton Oilers moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Cutter Gauthier over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Tage Thompson over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Leo Carlsson over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Nick Suzuki over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Rasmus Dahlin over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Beckett Sennecke over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Mikael Granlund over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Cole Caufield over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-06",
+  "bet": "Zach Benson over 0.5 points",
+  "result": "Loss"
  }
 ]
