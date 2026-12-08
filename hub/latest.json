@@ -1,6 +1,6 @@
 {
-  "version": "1.1.7",
-  "file": "StribHub-1.1.7.zip",
-  "sha256": "2c83808d9e8a1e85981a14866f6166812a6d202dc358bcfb58fbb6205ed2fe62",
-  "notes": "Tabs moved to a scrollable menu on the left. StribTrade balance no longer cut off."
+  "version": "1.1.9",
+  "file": "StribHub-1.1.9.zip",
+  "sha256": "77f1bf4fd91f49956469e31a4f133e26807a3b14a8443e959c5d5113478dcc6b",
+  "notes": "StribCook: Never use (allergy) list. StribMeme: friends can now download StribMeme and get its updates."
 }
