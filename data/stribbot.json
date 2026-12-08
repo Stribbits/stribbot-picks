@@ -1148,5 +1148,45 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-07",
+  "game": "WSH @ VAN",
+  "bet": "Alex Tuch over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-07",
+  "game": "WSH @ VAN",
+  "bet": "Cole Hutson over 0.5 points",
+  "price": "-196",
+  "decimal": 1.5102,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-07",
+  "game": "NJD @ NYR",
+  "bet": "Mika Zibanejad over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-07",
+  "game": "CBJ @ TBL",
+  "bet": "Zach Werenski over 0.5 points",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
  }
 ]
