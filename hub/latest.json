@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
-  "file": "StribHub-1.1.5.zip",
-  "sha256": "7d86f5b8a7d3dc12d0435962b4a849a748890e4d6ed46a19af72fdf9723ee136",
-  "notes": ""
+  "version": "1.1.6",
+  "file": "StribHub-1.1.6.zip",
+  "sha256": "4dd63884a2545b1a2bb633647fdbd2b01b399b21ea9cde2837104d08913aa5e0",
+  "notes": "New tabs: StribTrade (AI day-trade picks, paper trading, auto scans at market open and 1 hour before close) and StribCook (healthy, cheap, simple recipes). No AI key needed."
 }
