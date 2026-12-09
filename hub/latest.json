@@ -1,6 +1,6 @@
 {
-  "version": "1.1.9",
-  "file": "StribHub-1.1.9.zip",
-  "sha256": "77f1bf4fd91f49956469e31a4f133e26807a3b14a8443e959c5d5113478dcc6b",
-  "notes": "StribCook: Never use (allergy) list. StribMeme: friends can now download StribMeme and get its updates."
+  "version": "1.1.10",
+  "file": "StribHub-1.1.10.zip",
+  "sha256": "8d4be690c7fcbda1c544cb3aa28e9a143a8b063733e83319d9dd5572f7d11f13",
+  "notes": "New StribLette tab (roulette pattern picker). All tabs now scale with the window size."
 }
