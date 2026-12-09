@@ -1,6 +1,6 @@
 {
-  "version": "1.1.11",
-  "file": "StribHub-1.1.11.zip",
-  "sha256": "b0ebd9117089bb938514428a7e62af398dbfdf43ef701b58a93ee464894f883f",
-  "notes": "StribLette: added 1-18 / 19-36 picks and stats, fixed dozen pick."
+  "version": "1.1.12",
+  "file": "StribHub-1.1.12.zip",
+  "sha256": "da128995b242d1d3da95aa74bc32987fb15c0d9443e29a45b7932f2d3bdc8bb3",
+  "notes": "StribLette: dozen and 1-18/19-36 picks no longer contradict each other."
 }
