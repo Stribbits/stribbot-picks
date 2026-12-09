@@ -1,6 +1,6 @@
 {
-  "version": "1.1.13",
-  "file": "StribHub-1.1.13.zip",
-  "sha256": "f3f14f8d63b0b6c70844904ef8bff7550aebd759d112da8290ac1ee3b4509b38",
-  "notes": "StribLette: Auto watch reads the result number from your game screen and logs it for you (Pick area, then Auto watch)."
+  "version": "1.1.14",
+  "file": "StribHub-1.1.14.zip",
+  "sha256": "038b176a117a9f4543621ad4b4c2e98a75df0b28852fdd053f0d03658d6ffd29",
+  "notes": "Setup: Install.bat installs Python if missing; StribHub.bat finds Python even when it's not on PATH."
 }
