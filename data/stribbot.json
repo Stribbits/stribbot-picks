@@ -1188,5 +1188,315 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "VGK @ MTL",
+  "bet": "VGK +1.5 puck line",
+  "price": "-286",
+  "decimal": 1.3497,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "CHI @ PIT",
+  "bet": "Under 7.5 goals (CHI @ PIT)",
+  "price": "-285",
+  "decimal": 1.3509,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "COL @ STL",
+  "bet": "COL +1.5 puck line",
+  "price": "-285",
+  "decimal": 1.3509,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "NYR @ CAR",
+  "bet": "Under 7.5 goals (NYR @ CAR)",
+  "price": "-278",
+  "decimal": 1.3597,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "COL @ STL",
+  "bet": "STL +1.5 puck line",
+  "price": "-258",
+  "decimal": 1.3876,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "SEA @ SJS",
+  "bet": "Under 7.5 goals (SEA @ SJS)",
+  "price": "-256",
+  "decimal": 1.3906,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "CHI @ PIT",
+  "bet": "PIT moneyline",
+  "price": "-240",
+  "decimal": 1.4167,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "NYR @ CAR",
+  "bet": "Andrei Svechnikov over 0.5 points",
+  "price": "-240",
+  "decimal": 1.4167,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "NSH @ CGY",
+  "bet": "Filip Forsberg over 0.5 points",
+  "price": "-235",
+  "decimal": 1.4255,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "CHI @ PIT",
+  "bet": "Evgeni Malkin over 0.5 points",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "COL @ STL",
+  "bet": "Robert Thomas over 0.5 points",
+  "price": "-220",
+  "decimal": 1.4545,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "VGK @ MTL",
+  "bet": "Nick Suzuki over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "CHI @ PIT",
+  "bet": "Sidney Crosby over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "COL @ STL",
+  "bet": "Cale Makar over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "BOS @ FLA",
+  "bet": "Matthew Tkachuk over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "VGK @ MTL",
+  "bet": "Cole Caufield over 0.5 points",
+  "price": "-197",
+  "decimal": 1.5076,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "NSH @ CGY",
+  "bet": "Roman Josi over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "COL @ STL",
+  "bet": "Martin Necas over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "NSH @ CGY",
+  "bet": "Steven Stamkos over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "SEA @ SJS",
+  "bet": "Over 5.5 goals (SEA @ SJS)",
+  "price": "-177",
+  "decimal": 1.565,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "NYR @ CAR",
+  "bet": "Over 5.5 goals (NYR @ CAR)",
+  "price": "-173",
+  "decimal": 1.578,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "NYR @ CAR",
+  "bet": "Jackson Blake over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "BOS @ FLA",
+  "bet": "Sam Reinhart over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "CHI @ PIT",
+  "bet": "Erik Karlsson over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "NSH @ CGY",
+  "bet": "Ryan O'Reilly over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "CHI @ PIT",
+  "bet": "Rickard Rakell over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "COL @ STL",
+  "bet": "Jimmy Snuggerud over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "NYR @ CAR",
+  "bet": "Seth Jarvis over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "CHI @ PIT",
+  "bet": "Bryan Rust over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "EDM @ MIN",
+  "bet": "Evan Bouchard over 0.5 points",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-08",
+  "game": "PHI @ WPG",
+  "bet": "Under 6.5 goals (PHI @ WPG)",
+  "price": "-149",
+  "decimal": 1.6711,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Risky"
  }
 ]
