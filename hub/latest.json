@@ -1,6 +1,6 @@
 {
-  "version": "1.1.14",
-  "file": "StribHub-1.1.14.zip",
-  "sha256": "038b176a117a9f4543621ad4b4c2e98a75df0b28852fdd053f0d03658d6ffd29",
+  "version": "1.1.15",
+  "file": "StribHub-1.1.15.zip",
+  "sha256": "5e00a9e6c2cf36bcc100761cdd549aab9f4bfbe768cb1b15477c8d277e0f91c0",
   "notes": "Setup: Install.bat installs Python if missing; StribHub.bat finds Python even when it's not on PATH."
 }
