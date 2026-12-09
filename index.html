@@ -92,6 +92,8 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 .acct .msg { font-size: .8rem; color: var(--warn); width: 100%; }
 .migrate { background: var(--chip); border: 1px dashed var(--warn); border-radius: 10px; padding: 12px 16px; display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; font-size: .9rem; }
 .migrate[hidden] { display: none; }
+.stand-tools { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; font-size: .85rem; color: var(--muted); }
+.stand-tools:empty { display: none; }
 .stand { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow-x: auto; }
 .stand table { width: 100%; border-collapse: collapse; font-size: .9rem; }
 .stand th { text-align: left; font-weight: 500; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
@@ -230,8 +232,9 @@ body.pip .tlegs { font-size: .76rem; }
 
 <section aria-labelledby="stand-h">
 <h2 id="stand-h">Standings</h2>
-<p class="note">Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card's MONEY singles, and on all card singles (MONEY + WINS), since the new plan started on Nov 15.</p>
+<p class="note" id="stand-note">Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card's MONEY singles, and on all card singles (MONEY + WINS), since the new plan started on Nov 15.</p>
 <div class="stand" id="stand"><div class="empty">Loading standings…</div></div>
+<div class="stand-tools" id="stand-tools"></div>
 </section>
 
 <section aria-labelledby="night-h">
@@ -423,28 +426,74 @@ const list = stribbotHist.slice(); const seen = new Set(list.map(b => okey(b.dat
 if (card && card.date >= '2026-11-15') (card.bets || []).forEach(r => { if (!['MONEY', 'WINS'].includes(r.verdict) || seen.has(okey(card.date, r.bet))) return; list.push({ date: card.date, game: r.game, bet: r.bet, price: r.price, decimal: r.decimal, stake: 5, result: official.get(okey(card.date, r.bet)) || 'Pending', verdict: r.verdict }); });
 return list;
 }
+const STAND_ADMINS = ['wKsiZV8WjeZ0KV24li4RssO76Zr1', 'YLcurkv4diYhygymGGDYcp1meEs2'];
+const STAND_NOTE = 'Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card\'s MONEY singles, and on all card singles (MONEY + WINS)';
+function standingsSince() {
+  let since = '';
+  STAND_ADMINS.forEach(a => { const v = players[a] && players[a].standingsResetAt; if (typeof v === 'string' && v > since) since = v; });
+  return since;
+}
+const sinceLabel = (iso) => new Date(iso).toLocaleString(undefined, { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+async function setStandingsReset(value) {
+  if (!user || !db) return;
+  try {
+    await fs.setDoc(fs.doc(db, 'players', user.uid), { standingsResetAt: value, updatedAt: new Date().toISOString() }, { merge: true });
+  } catch (e) { $('stand-tools').append(el('span', '', 'Could not save the reset (' + e.code + ').')); }
+}
+function renderStandTools(since) {
+  const box = $('stand-tools');
+  const kids = [];
+  if (since) kids.push(el('span', '', 'Standings reset ' + sinceLabel(since) + '. Only bets placed after that count.'));
+  if (user && STAND_ADMINS.includes(user.uid)) {
+    const reset = el('button', '', 'Reset standings');
+    reset.addEventListener('click', () => {
+      if (!confirm('Reset the standings for everyone? Wins, losses and profit start again from now. No bets are deleted, and you can undo this.')) return;
+      setStandingsReset(new Date().toISOString());
+    });
+    kids.push(reset);
+    if (since) {
+      const undo = el('button', 'x', 'Undo reset');
+      undo.addEventListener('click', () => {
+        STAND_ADMINS.forEach(a => { if (players[a]) players[a].standingsResetAt = null; });
+        setStandingsReset(null); renderStandings();
+      });
+      kids.push(undo);
+    }
+  }
+  box.replaceChildren(...kids);
+}
 function renderStandings() {
 renderNight();
   const box = $('stand');
+  const since = standingsSince();
+  $('stand-note').textContent = STAND_NOTE + (since ? ', since the standings were reset on ' + sinceLabel(since) + '.' : ', since the new plan started on Nov 15.');
+  renderStandTools(since);
   if (!db) { box.replaceChildren(el('div', 'empty', 'Standings are unavailable right now.')); return; }
   const by = {};
-  allBets.forEach(b0 => { const b = { ...b0, result: resOf(b0) }; (by[b.uid] = by[b.uid] || []).push(b); });
+  allBets.filter(b0 => !since || String(b0.placedAt || '') > since).forEach(b0 => { const b = { ...b0, result: resOf(b0) }; (by[b.uid] = by[b.uid] || []).push(b); });
   let rows = Object.keys({ ...by, ...players }).filter(uid => (by[uid] || []).length).map(uid => {
     const list = by[uid] || []; const t = tally(list);
     const okc = (c) => c && isFinite(c.start) && isFinite(c.now);
-    const cs = user && uid === user.uid ? getCustom() : (players[uid] && okc(players[uid].customStats) ? players[uid].customStats : null);
+    let cs = user && uid === user.uid ? getCustom() : (players[uid] && okc(players[uid].customStats) ? players[uid].customStats : null);
+    if (cs && since && !(String(cs.updatedAt || '') > since)) cs = null;
     const row = { uid, name: (players[uid] && players[uid].name) || 'Player', ...t, roi: t.staked ? t.pl / t.staked : 0, wins: list.filter(b => b.result === 'Win').length, losses: list.filter(b => b.result === 'Loss').length };
     if (cs) { const c = customPL(cs, list); row.tracked = t.pl; row.pl = c.pl; row.roi = cs.start ? row.pl / cs.start : 0; row.cs = cs; row.csx = c; }
     return row;
   });
-  const sb = stribbotBets();
+  let sinceDay = '', sameDay = false;
+  if (since) {
+    const d = new Date(since);
+    sinceDay = d.toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+    sameDay = Number(d.toLocaleString('en-US', { timeZone: 'America/New_York', hour: 'numeric', hour12: false })) < 12;
+  }
+  const sb = stribbotBets().filter(b => !sinceDay || (sameDay ? String(b.date || '') >= sinceDay : String(b.date || '') > sinceDay));
   const botRowOf = (uid, name, list, tip) => { const t = tally(list); return { uid, bot: true, name, tip, ...t, roi: t.staked ? t.pl / t.staked : 0, wins: list.filter(b => b.result === 'Win').length, losses: list.filter(b => b.result === 'Loss').length }; };
   if (sb.length) {
-    rows.push(botRowOf('stribbot-agreed', 'Stribbot (Money lane)', sb.filter(b => b.verdict === 'MONEY'), 'Every MONEY single on the card since Nov 15 (no money bet)'));
-    rows.push(botRowOf('stribbot-all', 'Stribbot (All singles)', sb, 'Every MONEY and WINS single on the card since Nov 15 (no money bet)'));
+    rows.push(botRowOf('stribbot-agreed', 'Stribbot (Money lane)', sb.filter(b => b.verdict === 'MONEY'), 'Every MONEY single on the card since ' + (since ? 'the reset' : 'Nov 15') + ' (no money bet)'));
+    rows.push(botRowOf('stribbot-all', 'Stribbot (All singles)', sb, 'Every MONEY and WINS single on the card since ' + (since ? 'the reset' : 'Nov 15') + ' (no money bet)'));
   }
   rows.sort((a, b) => (b.pl - a.pl) || (b.roi - a.roi) || a.name.localeCompare(b.name));
-  if (!rows.length) { box.replaceChildren(el('div', 'empty', 'No one has logged a bet yet. Sign in and place one to start the table.')); return; }
+  if (!rows.length) { box.replaceChildren(el('div', 'empty', since ? 'The standings were just reset. Settled bets placed from now on will show here.' : 'No one has logged a bet yet. Sign in and place one to start the table.')); return; }
   const table = el('table'); const head = el('tr');
   [['#', ''], ['Player', ''], ['Wins', 'r'], ['Losses', 'r'], ['Profit', 'r']].forEach(([h, c]) => head.append(el('th', c, h)));
   const thead = el('thead'); thead.append(head); const tb = el('tbody');
@@ -943,7 +992,7 @@ tb.append(tr);
 table.append(thead, tb); box.replaceChildren(table);
 }
 
-const renderAll = () => { renderMine(); renderBoard(); renderPBuild(); renderParlays(); renderNight(); renderTracker(); };
+const renderAll = () => { renderMine(); renderBoard(); renderPBuild(); renderParlays(); renderNight(); renderTracker(); renderStandTools(standingsSince()); };
 renderAll();
 fetch('data/card.json?t=' + Date.now()).then(r => r.json()).catch(() => null).then(c => { card = c; psel = loadSel(); renderAll(); pollLive(); });
 setInterval(() => { if (inWindow()) pollLive(); }, 60000);
