@@ -1,6 +1,6 @@
 {
-  "version": "1.1.15",
-  "file": "StribHub-1.1.15.zip",
-  "sha256": "5e00a9e6c2cf36bcc100761cdd549aab9f4bfbe768cb1b15477c8d277e0f91c0",
-  "notes": "Setup: Install.bat installs Python if missing; StribHub.bat finds Python even when it's not on PATH."
+  "version": "1.1.16",
+  "file": "StribHub-1.1.16.zip",
+  "sha256": "44ea5f752019daa9be9a1dbc18ea62c23a340387cd81c490a9f8431834d0dcdc",
+  "notes": "StribLette Auto watch now reads black and green results."
 }
