@@ -1,6 +1,6 @@
 {
-  "version": "1.1.10",
-  "file": "StribHub-1.1.10.zip",
-  "sha256": "8d4be690c7fcbda1c544cb3aa28e9a143a8b063733e83319d9dd5572f7d11f13",
-  "notes": "New StribLette tab (roulette pattern picker). All tabs now scale with the window size."
+  "version": "1.1.11",
+  "file": "StribHub-1.1.11.zip",
+  "sha256": "b0ebd9117089bb938514428a7e62af398dbfdf43ef701b58a93ee464894f883f",
+  "notes": "StribLette: added 1-18 / 19-36 picks and stats, fixed dozen pick."
 }
