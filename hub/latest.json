@@ -1,6 +1,6 @@
 {
-  "version": "1.1.21",
-  "file": "StribHub-1.1.21.zip",
-  "sha256": "3cdb17b2ea519553421c4214a0688ba39fc28630ae81349d9e7705d3202a9a26",
-  "notes": "Scaling fixes itself on every tab; Settings colour cards resize with the window."
+  "version": "1.1.22",
+  "file": "StribHub-1.1.22.zip",
+  "sha256": "eca1597e70cf475fcc5c1052a204f3ace492fc70c280742b70766da7e620d4b7",
+  "notes": "Docked apps stay docked when changing colours; StribMeme no longer floats outside the hub."
 }
