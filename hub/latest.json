@@ -1,6 +1,6 @@
 {
-  "version": "1.1.20",
-  "file": "StribHub-1.1.20.zip",
-  "sha256": "aeb345176eda29c9a60f840d468332436946308e612707b5702d6b3d8ea03515",
-  "notes": "New Settings tab: hide/show tabs, 6 colour themes, fonts and tab sizes."
+  "version": "1.1.21",
+  "file": "StribHub-1.1.21.zip",
+  "sha256": "3cdb17b2ea519553421c4214a0688ba39fc28630ae81349d9e7705d3202a9a26",
+  "notes": "Scaling fixes itself on every tab; Settings colour cards resize with the window."
 }
