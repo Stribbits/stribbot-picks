@@ -1,6 +1,6 @@
 {
-  "version": "1.1.19",
-  "file": "StribHub-1.1.19.zip",
-  "sha256": "681f2b1e81903e5e22b2213ac83e6079875963ef1b42fb3cf792d79874d115c1",
-  "notes": "StribLette Auto watch reads 3s correctly (23, 30-36); no crash on solid-colour areas; saves popups for checking."
+  "version": "1.1.20",
+  "file": "StribHub-1.1.20.zip",
+  "sha256": "aeb345176eda29c9a60f840d468332436946308e612707b5702d6b3d8ea03515",
+  "notes": "New Settings tab: hide/show tabs, 6 colour themes, fonts and tab sizes."
 }
