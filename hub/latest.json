@@ -1,6 +1,6 @@
 {
-  "version": "1.1.17",
-  "file": "StribHub-1.1.17.zip",
-  "sha256": "c89a06c556656f27c25166f0046b536cdfd52ffda69cf359f4f118b3d81469ba",
-  "notes": "StribLette: Strategy calculator shows your best chance to reach a goal and what to bet next."
+  "version": "1.1.18",
+  "file": "StribHub-1.1.18.zip",
+  "sha256": "adcdf357b8aef47940f15d8968e0d5c83ff18c33200e6c0433a271c6f2cf9673",
+  "notes": "StribLette cards wrap on narrow windows; better scaling on short windows."
 }
