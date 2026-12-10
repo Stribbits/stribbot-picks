@@ -1,6 +1,6 @@
 {
-  "version": "1.1.18",
-  "file": "StribHub-1.1.18.zip",
-  "sha256": "adcdf357b8aef47940f15d8968e0d5c83ff18c33200e6c0433a271c6f2cf9673",
-  "notes": "StribLette cards wrap on narrow windows; better scaling on short windows."
+  "version": "1.1.19",
+  "file": "StribHub-1.1.19.zip",
+  "sha256": "681f2b1e81903e5e22b2213ac83e6079875963ef1b42fb3cf792d79874d115c1",
+  "notes": "StribLette Auto watch reads 3s correctly (23, 30-36); no crash on solid-colour areas; saves popups for checking."
 }
