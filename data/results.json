@@ -1553,5 +1553,40 @@
   "date": "2026-12-08",
   "bet": "Parlay: CHI/PIT u7.5 + VGK +1.5",
   "result": "Loss"
+ },
+ {
+  "date": "2026-12-09",
+  "bet": "LAK moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-09",
+  "bet": "NJD moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-09",
+  "bet": "DAL moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-09",
+  "bet": "Auston Matthews over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-09",
+  "bet": "Adrian Kempe over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-09",
+  "bet": "Alex Laferriere over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-09",
+  "bet": "Parlay: NJD ML + DAL ML",
+  "result": "Win"
  }
 ]

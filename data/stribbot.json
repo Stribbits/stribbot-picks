@@ -1498,5 +1498,65 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "Risky"
+ },
+ {
+  "date": "2026-12-09",
+  "game": "SJS @ LAK",
+  "bet": "LAK moneyline",
+  "price": "-207",
+  "decimal": 1.4831,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-09",
+  "game": "DET @ NJD",
+  "bet": "NJD moneyline",
+  "price": "-181",
+  "decimal": 1.5525,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-09",
+  "game": "TOR @ DAL",
+  "bet": "DAL moneyline",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-09",
+  "game": "TOR @ DAL",
+  "bet": "Auston Matthews over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-09",
+  "game": "SJS @ LAK",
+  "bet": "Adrian Kempe over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-09",
+  "game": "SJS @ LAK",
+  "bet": "Alex Laferriere over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
  }
 ]
