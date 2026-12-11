@@ -1,480 +1,99 @@
 {
- "date": "2026-12-11",
- "scanned": "4 games (NYR@DET, CGY@PHI, NYI@CAR at 7:00 PM ET; LAK@SJS 10:00 PM ET). Pinnacle snapshot 5:06 PM ET from the pinnacle.ca data feed (guest.api.arcadia, league 1456): moneylines, all puck lines, all totals, team totals and all player props (points, assists, shots, goals, saves) both sides. 574 priced options logged; period markets not logged (excluded as stakes).",
- "ledger_rows": 574,
- "format": "Confidence tiers by Pinnacle no-vig win chance: Agree >= 70% (good to bet), Iffy 60-70% (ok to bet), Risky 50-60% (only as the best bet in a game with nothing at 60%+). Every allowed bet at 60%+ is carded. Joint picks (Agent 1 + another agent) listed first in their tier. Agent and pro picks that pass every hard rule at 50%+ go on the card in their tier.",
- "ranking": "Pinnacle no-vig win chance, highest first (joint picks first within a tier)",
- "plan_version": "v2 + confidence tiers",
- "status": "draft (6:30 PM re-check pending)",
- "note": "DRAFT (6:30 PM re-check pending): 5 bets (1 Agree, 3 Iffy, 1 Risky) in 4 games. Joint pick: DET +1.5 (Agents 1 and 2). Jarvis o0.5 pts removed after the Hurricanes' own projection showed him on PP2 (PP1 only when Staal is off). PHI ML -197 (65.2%) dropped as DATA CHECK. CGY and NYI are on the 2nd night of back-to-backs. Parlay: DET +1.5 + Blake o0.5 pts.",
- "updatedAt": "2026-12-11T22:18:49Z",
- "lockedAt": "2026-12-11T22:25:00Z",
- "bets": [
-  {
-   "rank": 1,
-   "date": "2026-12-11",
-   "game": "NYR @ DET",
-   "start": "Fri Dec 11, 7:00 PM ET",
-   "start_utc": "2026-12-12T00:00:00Z",
-   "bet": "DET +1.5",
-   "bet_type": "puck_line_plus1.5",
-   "lane": "Agree",
-   "price": "-314",
-   "decimal": 1.3185,
-   "breakeven": 0.7585,
-   "est": 0.7451,
-   "est_raw": 0.7542,
-   "est_model": 0.7542,
-   "est_market": 0.742,
-   "est_low": 0.742,
-   "est_high": 0.7451,
-   "ev": -0.0176,
-   "hold": 0.0164,
-   "method": "game: power no-vig + Poisson goal model, est=no-vig+clip(.25*gap,.02)",
-   "verdict": "Agree",
-   "joint_pick": true,
-   "agent1": "Picked (locked before agent rounds, 5:25 PM ET); Joint pick (Agent 2)",
-   "agent2": "Blind pick: DET +1.5 (Iffy 68%) | Match: yes | Fact check: no problem (Tarasov confirmed)",
-   "agent3": "Blind pick: NYR +1.5 -250 (the other side) | Match: no | Fact check: Tarasov confirmed (NHL.com), Korpisalo projected; no problem",
-   "analysts": "none (Luc LeBlanc, Covers, picks Rangers ML - the other side)",
-   "objection": "Detroit has lost 5 straight and is 5-10-1 at home; a late Rangers empty-netter can turn a 1-goal loss into 2.",
-   "why": "Detroit only has to win or lose by one: the Rangers are 4-9-1 on the road and missing Shesterkin, Dorofeyev, Perreault, Tolvanen and Bjorkstrand, with Korpisalo (.894) in goal.",
-   "goalies": "Joonas Korpisalo (Likely on Daily Faceoff) vs Daniil Tarasov (Confirmed on Daily Faceoff)",
-   "lineup_check": "Daily Faceoff 5:10 PM: Korpisalo Likely, Tarasov Confirmed; RotoWire 5:12 PM injuries: NYR without Shesterkin, Bjorkstrand, Dorofeyev, Perreault, Tolvanen (IR); DET without Rasmussen (OUT), Appleton (IR). Larkin not in DFO lines (10 GP this season). No back-to-backs.",
-   "stats_url": "https://www.nhl.com/gamecenter/nyr-vs-det/2026/12/11/2026020510",
-   "status": "active (draft; 6:30 PM re-check pending)",
-   "books": {
-    "pinnacle": -314,
-    "bet365": -330,
-    "best": "Pinnacle",
-    "bet365_note": "bet365 worse than Pinnacle"
-   },
-   "track": {
-    "type": "spread",
-    "away": "NYR",
-    "home": "DET",
-    "team": "DET",
-    "line": 1.5
-   },
-   "ledger_id": "2026-12-11_0049"
-  },
-  {
-   "rank": 2,
-   "date": "2026-12-11",
-   "game": "NYI @ CAR",
-   "start": "Fri Dec 11, 7:00 PM ET",
-   "start_utc": "2026-12-12T00:00:00Z",
-   "bet": "Jackson Blake over 0.5 points",
-   "bet_type": "points_over",
-   "lane": "Iffy",
-   "price": "-205",
-   "decimal": 1.4878,
-   "breakeven": 0.6721,
-   "est": 0.5975,
-   "est_raw": 0.5975,
-   "est_model": 0.5975,
-   "est_market": 0.6412,
-   "est_low": 0.5975,
-   "est_high": 0.6412,
-   "ev": -0.1111,
-   "hold": 0.0309,
-   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
-   "verdict": "Iffy",
-   "joint_pick": false,
-   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
-   "agent2": "Blind pick: not picked (CAR +1.5, CAR ML, Aho/Svechnikov o0.5) | Match: partial (same team) | Fact check: 2nd line with Hall and Stankoven, PP1 in both configurations - no problem",
-   "agent3": "Blind pick: not picked | Match: no | Fact check: active, PP1 - no problem",
-   "analysts": "none",
-   "objection": "Our model is 4 points under Pinnacle (59.8% vs 64.1%); 2nd line at even strength.",
-   "why": "Has a point in 9 of his last 10 games and 30 in 30; top power play for a Carolina team expected to score over 4 against a back-to-back Islanders side.",
-   "goalies": "Semyon Varlamov (Confirmed on Daily Faceoff) vs Brandon Bussi (Likely on Daily Faceoff)",
-   "lineup_check": "RotoWire 5:12 PM: PP1; Daily Faceoff lines: 2nd line RW with Hall and Stankoven, PP1. Hurricanes' projected lineup: PP1 in both configurations. Not injured. Season 30 pts in 30 GP (18.1 min). Last 5 (oldest first): Nov 28 1, Nov 30 1, Dec 3 1, Dec 5 2, Dec 8 1. 11 PP points (from game log).",
-   "stats_url": "https://www.nhl.com/player/8482809",
-   "status": "active (draft; 6:30 PM re-check pending)",
-   "books": {
-    "pinnacle": -205,
-    "bet365": -190,
-    "best": "bet365",
-    "bet365_note": "bet365 better (-190 vs -205)"
-   },
-   "track": {
-    "type": "player",
-    "away": "NYI",
-    "home": "CAR",
-    "player": "Jackson Blake",
-    "stat": "P",
-    "line": 0.5,
-    "side": "over"
-   },
-   "ledger_id": "2026-12-11_0149"
-  },
-  {
-   "rank": 3,
-   "date": "2026-12-11",
-   "game": "NYR @ DET",
-   "start": "Fri Dec 11, 7:00 PM ET",
-   "start_utc": "2026-12-12T00:00:00Z",
-   "bet": "Lucas Raymond over 0.5 points",
-   "bet_type": "points_over",
-   "lane": "Iffy",
-   "price": "-190",
-   "decimal": 1.5263,
-   "breakeven": 0.6552,
-   "est": 0.6737,
-   "est_raw": 0.6984,
-   "est_model": 0.6984,
-   "est_market": 0.6237,
-   "est_low": 0.6237,
-   "est_high": 0.6737,
-   "ev": 0.0283,
-   "hold": 0.0315,
-   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
-   "verdict": "Iffy",
-   "joint_pick": false,
-   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
-   "agent2": "Blind pick: not picked (DET +1.5) | Match: partial (same team) | Fact check: top line with Finnie and Copp - no problem",
-   "agent3": "Blind pick: not picked | Match: no | Fact check: says projected on line 2 - not verified (Daily Faceoff and Agent 2 have him on line 1 with Finnie and Copp); PP1 confirmed - kept",
-   "analysts": "none",
-   "objection": "Pointless in 3 of his last 4; Detroit has scored only 2.5 a game and lost 5 straight.",
-   "why": "Detroit's top-line, PP1 winger (27 points in 30) against a banged-up Rangers team with Korpisalo (.894) in goal.",
-   "goalies": "Joonas Korpisalo (Likely on Daily Faceoff) vs Daniil Tarasov (Confirmed on Daily Faceoff)",
-   "lineup_check": "RotoWire 5:12 PM: PP1 (Arvidsson, DeBrincat, Raymond, Finnie, Seider); Daily Faceoff lines: 1st line RW with Finnie and Copp, PP1. Not injured. Season 27 pts in 30 GP (19.6 min). Last 5 (oldest first): Nov 28 2, Dec 1 0, Dec 3 0, Dec 5 1, Dec 9 0. 10 PP points (from game log).",
-   "stats_url": "https://www.nhl.com/player/8482078",
-   "status": "active (draft; 6:30 PM re-check pending)",
-   "books": {
-    "pinnacle": -190,
-    "bet365": -175,
-    "best": "bet365",
-    "bet365_note": "bet365 better (-175 vs -190)"
-   },
-   "track": {
-    "type": "player",
-    "away": "NYR",
-    "home": "DET",
-    "player": "Lucas Raymond",
-    "stat": "P",
-    "line": 0.5,
-    "side": "over"
-   },
-   "ledger_id": "2026-12-11_0227"
-  },
-  {
-   "rank": 4,
-   "date": "2026-12-11",
-   "game": "LAK @ SJS",
-   "start": "Fri Dec 11, 10:00 PM ET",
-   "start_utc": "2026-12-12T03:00:00Z",
-   "bet": "Adrian Kempe over 0.5 points",
-   "bet_type": "points_over",
-   "lane": "Iffy",
-   "price": "-185",
-   "decimal": 1.5405,
-   "breakeven": 0.6491,
-   "est": 0.5888,
-   "est_raw": 0.5888,
-   "est_model": 0.5888,
-   "est_market": 0.6161,
-   "est_low": 0.5888,
-   "est_high": 0.6161,
-   "ev": -0.093,
-   "hold": 0.033,
-   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
-   "verdict": "Iffy",
-   "joint_pick": false,
-   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
-   "agent2": "Blind pick: not picked | Match: no | Fact check: top line with Panarin and Laferriere, Kuemper projected - no problem",
-   "agent3": "Blind pick: not picked (SJS +1.5) | Match: no | Fact check: top line and PP1 - no problem",
-   "analysts": "none (Todd Cordell, Covers, picks Kempe 3+ shots)",
-   "objection": "Our model is 3 points under Pinnacle; only 8 goals this season.",
-   "why": "A point in 5 straight games, on the Kings' top line and PP1 with Panarin and Laferriere, against San Jose (3.9 goals allowed a game) and Nedeljkovic (.873).",
-   "goalies": "Darcy Kuemper (Likely on Daily Faceoff) vs Alex Nedeljkovic (Confirmed on Daily Faceoff)",
-   "lineup_check": "RotoWire 5:12 PM: PP1 (Byfield, Panarin, Kempe, Laferriere, Clarke); Daily Faceoff lines: 1st line RW with Panarin and Laferriere, PP1. Not injured. Season 20 pts in 27 GP (19.5 min). Last 5 (oldest first): Nov 28 1, Dec 1 1, Dec 3 1, Dec 5 1, Dec 9 1. 10 PP points (from game log).",
-   "stats_url": "https://www.nhl.com/player/8477960",
-   "status": "active (draft; 6:30 PM re-check pending)",
-   "books": {
-    "pinnacle": -185,
-    "bet365": -210,
-    "best": "Pinnacle",
-    "bet365_note": "bet365 worse than Pinnacle"
-   },
-   "track": {
-    "type": "player",
-    "away": "LAK",
-    "home": "SJS",
-    "player": "Adrian Kempe",
-    "stat": "P",
-    "line": 0.5,
-    "side": "over"
-   },
-   "ledger_id": "2026-12-11_0355"
-  },
-  {
-   "rank": 5,
-   "date": "2026-12-11",
-   "game": "CGY @ PHI",
-   "start": "Fri Dec 11, 7:00 PM ET",
-   "start_utc": "2026-12-12T00:00:00Z",
-   "bet": "Matvei Michkov over 0.5 points",
-   "bet_type": "points_over",
-   "lane": "Risky",
-   "price": "-154",
-   "decimal": 1.6494,
-   "breakeven": 0.6063,
-   "est": 0.6242,
-   "est_raw": 0.6441,
-   "est_model": 0.6441,
-   "est_market": 0.5742,
-   "est_low": 0.5742,
-   "est_high": 0.6242,
-   "ev": 0.0295,
-   "hold": 0.0321,
-   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
-   "verdict": "Risky",
-   "joint_pick": false,
-   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
-   "agent2": "Blind pick: not picked (PHI ML, PHI +1.5) | Match: partial (same team) | Fact check: top line with Konecny and Cates; Woll and Cooley start - no problem",
-   "agent3": "Blind pick: not picked (PHI ML) | Match: partial (same team) | Fact check: top line and PP1 - no problem",
-   "analysts": "Todd Cordell (Covers): Matvei Michkov 1+ points (combo leg)",
-   "objection": "Risky (57.4%); Philadelphia has lost 5 straight and Pinnacle's PHI moneyline row is a DATA CHECK (our model has PHI at 56.5%, not 65%).",
-   "why": "Philadelphia's top scorer (14 goals) with a point in 8 of his last 10, on the top line and PP1 against a Calgary team on a back-to-back.",
-   "goalies": "Devin Cooley (Confirmed on Daily Faceoff) vs Joseph Woll (Confirmed on Daily Faceoff)",
-   "lineup_check": "RotoWire 5:12 PM: PP1 (Barkey, Zegras, Michkov, Konecny, Drysdale); Daily Faceoff lines: 1st line RW with Konecny and Cates, PP1. Not injured. Season 24 pts in 31 GP (16.3 min). Last 5 (oldest first): Nov 25 0, Nov 30 1, Dec 3 1, Dec 5 1, Dec 8 1. 8 PP points (from game log). Calgary on the 2nd night of a back-to-back.",
-   "stats_url": "https://www.nhl.com/player/8484387",
-   "status": "active (draft; 6:30 PM re-check pending)",
-   "books": {
-    "pinnacle": -154,
-    "bet365": -180,
-    "best": "Pinnacle",
-    "bet365_note": "bet365 worse than Pinnacle"
-   },
-   "track": {
-    "type": "player",
-    "away": "CGY",
-    "home": "PHI",
-    "player": "Matvei Michkov",
-    "stat": "P",
-    "line": 0.5,
-    "side": "over"
-   },
-   "ledger_id": "2026-12-11_0211"
-  }
- ],
- "parlays": [
-  {
-   "rank": 1,
-   "legs": [
-    {
-     "game": "NYR @ DET",
-     "start": "Fri Dec 11, 7:00 PM ET",
-     "bet": "DET +1.5",
-     "price": "-314",
-     "est": 0.7451,
-     "bet365": -330,
-     "track": {
-      "type": "spread",
-      "away": "NYR",
-      "home": "DET",
-      "team": "DET",
-      "line": 1.5
-     }
-    },
-    {
-     "game": "NYI @ CAR",
-     "start": "Fri Dec 11, 7:00 PM ET",
-     "bet": "Jackson Blake over 0.5 points",
-     "price": "-205",
-     "est": 0.5975,
-     "bet365": -190,
-     "track": {
-      "type": "player",
-      "away": "NYI",
-      "home": "CAR",
-      "player": "Jackson Blake",
-      "stat": "P",
-      "line": 0.5,
-      "side": "over"
-     }
-    }
-   ],
-   "bet": "DET +1.5 + Jackson Blake over 0.5 points",
-   "short": "DET +1.5 + Blake o0.5 pts",
-   "game": "NYR @ DET / NYI @ CAR",
-   "price": "-104",
-   "decimal": 1.9617,
-   "breakeven": 0.5098,
-   "chance": 0.4758,
-   "books": {
-    "pinnacle": 1.9617,
-    "bet365": 1.9888
-   },
-   "note": "Market joint chance 47.6% (74.2% x 64.1%); our joint chance 44.5%; break-even 51.0%; EV -6.7% at market, -12.7% at ours; book's cut ~6.7%. bet365 version ~+99 (DET +1.5 -330 x Blake -190): market joint 47.6% x 1.99 = EV -5.4%, Fun only.",
-   "why": "The two highest win chances on the card from different games: Detroit only has to avoid a 2-goal loss at home, and Blake (a point in 9 of his last 10) plays Carolina's top power play against a tired Islanders team on a back-to-back."
-  }
- ],
- "parlay_note": "Parlays are tracked separately from singles.",
- "track_shelf": [
-  "FRIENDS (bet365, not Steve's Pinnacle bet): Shayne Gostisbehere over 0.5 assists -105 at bet365 vs Pinnacle -128 (no-vig 52.8% x 1.95 = 1.031).",
-  "FRIENDS (bet365): Tyler Toffoli over 0.5 assists +250 at bet365 vs Pinnacle +190 (no-vig 30.3% x 3.50 = 1.059).",
-  "FRIENDS (bet365): Alex DeBrincat over 0.5 assists +150 at bet365 vs Pinnacle +122 (no-vig 41.2% x 2.50 = 1.031).",
-  "bet365 read 5:14-5:20 PM ET: game lines, alternate puck lines, alternate totals, and the Points, Assists and Shots tabs (overs). No game-line, points or shots flags. NYR@DET shots column did not parse.",
-  "Points unders, shots, assists, goals, saves and team totals are logged at $0 (track only)."
- ],
- "dropped": [
-  {
-   "bet": "Seth Jarvis over 0.5 points",
-   "game": "NYI @ CAR",
-   "price": "-230",
-   "est": 0.6078,
-   "novig": 0.6661,
-   "tier": "Iffy",
-   "reason": "PP role (flag from Agent 2, verified): the Hurricanes' own projected lineup (nhl.com/hurricanes, Dec 11) has Jarvis on PP2 and only joining PP1 when Staal comes off; RotoWire and Daily Faceoff list him on PP1. Original locked pick (rank 2, parlay leg) - removed from the draft; the 6:30 re-check can restore it if he is confirmed on PP1."
-  },
-  {
-   "bet": "PHI moneyline",
-   "game": "CGY @ PHI",
-   "price": "-197",
-   "est": null,
-   "reason": "DATA CHECK: model 56.5% vs Pinnacle 65.2% (Philadelphia 10-17-6, lost 5 straight; Calgary on a back-to-back)"
-  },
-  {
-   "bet": "Travis Konecny over 0.5 points",
-   "game": "CGY @ PHI",
-   "price": "-160",
-   "est": null,
-   "reason": "DATA CHECK: model 67.7% vs Pinnacle 58.3%"
-  },
-  {
-   "bet": "Adam Fox over 0.5 points",
-   "game": "NYR @ DET",
-   "price": "-155",
-   "est": null,
-   "reason": "DATA CHECK: model 67.5% vs Pinnacle 57.4% (Risky anyway; game has 60%+ bets)"
-  },
-  {
-   "bet": "Quinton Byfield over 0.5 points",
-   "game": "LAK @ SJS",
-   "price": "-145",
-   "est": null,
-   "reason": "DATA CHECK: model 46.9% vs Pinnacle 55.4%"
-  },
-  {
-   "bet": "Risky bets in games that already have a 60%+ bet",
-   "game": "various",
-   "price": "",
-   "est": null,
-   "reason": "DET ML -121 (53.5%), LAK ML -132 (55.7%), NYI@CAR Under 6.5 -117 (52.5%), LAK@SJS Over 6.5 -106 (50.0%; pro: Todd Cordell), DeBrincat/Miller/Zibanejad/Arvidsson/Seider o0.5 pts (50-60%), Gostisbehere/Stankoven/Hall/Schaefer o0.5 pts (51-59%), Laferriere/Stenberg (pro: Cordell)/Smith/Fiala o0.5 pts (51-58%)"
-  },
-  {
-   "bet": "Shorter than -330 / underdog sides / whole-number totals / excluded markets",
-   "game": "various",
-   "price": "",
-   "est": null,
-   "reason": "CAR ML -398 and favourite +1.5 lines -353 to -543 (LAK, CAR, PHI); NYR +1.5 -246, SJS +1.5 -218, CGY +1.5 -148 are underdog sides (Nov 28 rule); NYR@DET and CGY@PHI main totals are 6 (whole number); -1.5 puck lines (pros' CAR -1.5, PHI -1.5), team totals, period markets excluded"
-  },
-  {
-   "bet": "Porter Martone props",
-   "game": "CGY @ PHI",
-   "price": "",
-   "est": null,
-   "reason": "OUT per RotoWire; props logged at $0, will grade Void"
-  },
-  {
-   "bet": "Agent picks not carded",
-   "game": "various",
-   "price": "",
-   "est": null,
-   "reason": "Agent 2: CAR +1.5 (not offered at Pinnacle; would be far shorter than -330), CAR ML -398 (too short), PHI +1.5 -543 (too short), PHI ML -197 (DATA CHECK), Aho / Svechnikov / Celebrini o0.5 pts (Pinnacle offers only 1.5-point lines). Agent 3: NYR +1.5 -246 (69.8%) and SJS +1.5 -218 (67.2%) are on the side Pinnacle and our model expect to lose (Nov 28 rule); PHI ML (DATA CHECK)."
-  }
- ],
  "agent_picks": {
+  "added": [],
   "agent2": [
    {
-    "game": "NYI @ CAR",
     "bet": "CAR +1.5",
+    "game": "NYI @ CAR",
     "price": "not offered at Pinnacle",
-    "win_chance": 0.85,
-    "reason": "Carolina 23-4-3 vs 14-11-6 Islanders, Bussi projected"
+    "reason": "Carolina 23-4-3 vs 14-11-6 Islanders, Bussi projected",
+    "win_chance": 0.85
    },
    {
-    "game": "NYI @ CAR",
     "bet": "CAR moneyline",
+    "game": "NYI @ CAR",
     "price": "Pinnacle -398 (78.9%)",
-    "win_chance": 0.72,
-    "reason": "Islanders on a back-to-back with Varlamov"
+    "reason": "Islanders on a back-to-back with Varlamov",
+    "win_chance": 0.72
    },
    {
-    "game": "CGY @ PHI",
     "bet": "PHI moneyline",
-    "price": "Pinnacle -197 (65.2%)",
-    "win_chance": 0.61,
-    "reason": "Calgary on a back-to-back with Cooley"
-   },
-   {
     "game": "CGY @ PHI",
+    "price": "Pinnacle -197 (65.2%)",
+    "reason": "Calgary on a back-to-back with Cooley",
+    "win_chance": 0.61
+   },
+   {
     "bet": "PHI +1.5",
+    "game": "CGY @ PHI",
     "price": "Pinnacle -543 (83.0%)",
-    "win_chance": 0.74,
-    "reason": "same angle with a one-goal cushion"
+    "reason": "same angle with a one-goal cushion",
+    "win_chance": 0.74
    },
    {
-    "game": "NYR @ DET",
     "bet": "DET +1.5",
+    "game": "NYR @ DET",
     "price": "Pinnacle -314 (74.2%)",
-    "win_chance": 0.68,
-    "reason": "Rangers 15-14-2 vs Detroit 10-17-3, Korpisalo likely"
+    "reason": "Rangers 15-14-2 vs Detroit 10-17-3, Korpisalo likely",
+    "win_chance": 0.68
    },
    {
-    "game": "NYI @ CAR",
     "bet": "Sebastian Aho over 0.5 points",
-    "price": "no Pinnacle 0.5 line (1.5 only)",
-    "win_chance": 0.65,
-    "reason": "top line and PP1 vs a tired Varlamov"
-   },
-   {
     "game": "NYI @ CAR",
-    "bet": "Andrei Svechnikov over 0.5 points",
     "price": "no Pinnacle 0.5 line (1.5 only)",
-    "win_chance": 0.62,
-    "reason": "top line and PP1"
+    "reason": "top line and PP1 vs a tired Varlamov",
+    "win_chance": 0.65
    },
    {
-    "game": "LAK @ SJS",
-    "bet": "Macklin Celebrini over 0.5 points",
+    "bet": "Andrei Svechnikov over 0.5 points",
+    "game": "NYI @ CAR",
     "price": "no Pinnacle 0.5 line (1.5 only)",
-    "win_chance": 0.59,
-    "reason": "top-line center, Nedeljkovic confirmed"
+    "reason": "top line and PP1",
+    "win_chance": 0.62
+   },
+   {
+    "bet": "Macklin Celebrini over 0.5 points",
+    "game": "LAK @ SJS",
+    "price": "no Pinnacle 0.5 line (1.5 only)",
+    "reason": "top-line center, Nedeljkovic confirmed",
+    "win_chance": 0.59
    }
   ],
   "agent3": [
    {
-    "game": "NYR @ DET",
     "bet": "NYR +1.5",
+    "game": "NYR @ DET",
     "price": "-250 (reference); Pinnacle -246 (69.8%)",
-    "win_chance": 0.71,
-    "reason": "Detroit also struggling; near-even matchup"
+    "reason": "Detroit also struggling; near-even matchup",
+    "win_chance": 0.71
    },
    {
-    "game": "CGY @ PHI",
     "bet": "PHI moneyline",
+    "game": "CGY @ PHI",
     "price": "-192 (reference); Pinnacle -197 (65.2%)",
-    "win_chance": 0.65,
-    "reason": "Calgary on the 2nd night of a back-to-back"
+    "reason": "Calgary on the 2nd night of a back-to-back",
+    "win_chance": 0.65
    },
    {
-    "game": "LAK @ SJS",
     "bet": "SJS +1.5",
+    "game": "LAK @ SJS",
     "price": "-220 (reference); Pinnacle -218 (67.2%)",
-    "win_chance": 0.67,
-    "reason": "LA only about -135 on the moneyline"
+    "reason": "LA only about -135 on the moneyline",
+    "win_chance": 0.67
    }
+  ],
+  "agent3_chat": "https://chatgpt.com/c/6b1c75ac-2e48-83ea-abf8-3b821a0a89ca (the 6b11ff43 chat shows 'Context window full'; New chat opened as a continuation)",
+  "fact_checks": {
+   "agent2": "Jarvis PP role mixed (verified on the Hurricanes' projected lineup - Jarvis removed); Blake PP1 in both configurations; Raymond top line; Michkov top line; Kempe top line; Varlamov and Bussi expected.",
+   "agent3": "No scratch or injury on the locked picks. Said Raymond projected on line 2 (not verified: Daily Faceoff and Agent 2 have line 1). Earlier blind-round notes: Bussi vs Kochetkov disputed (Hurricanes' own projection: Bussi), San Jose goalie disputed (Daily Faceoff: Nedeljkovic Confirmed 4:46 PM), Pulock out, Ehlers out (RotoWire), Zibanejad returns."
+  },
+  "joint_picks": [
+   "DET +1.5 -314 (Agents 1 and 2)"
   ],
   "matches": [
    "DET +1.5 (Agents 1 and 2: full match)",
    "PHI ML (Agents 2 and 3 both picked it; our DATA CHECK drop)",
    "Blake/Raymond/Michkov: partial with Agent 2's CAR, DET and PHI picks (same team)"
-  ],
-  "joint_picks": [
-   "DET +1.5 -314 (Agents 1 and 2)"
   ],
   "original_picks": [
    "DET +1.5 -314 (Agree 74.2%)",
@@ -485,92 +104,395 @@
    "Matvei Michkov o0.5 pts -154 (Risky 57.4%)",
    "Parlay: DET +1.5 + Jarvis o0.5 pts (-112)"
   ],
-  "added": [],
   "swaps": [
    {
-    "out": "Seth Jarvis o0.5 pts (and as parlay leg)",
     "in": "none (parlay leg: Jackson Blake o0.5 pts)",
+    "out": "Seth Jarvis o0.5 pts (and as parlay leg)",
     "reason": "Agent 2 flagged Jarvis's PP role; verified on the Hurricanes' projected lineup (PP2, PP1 only when Staal is off)"
    }
   ],
-  "fact_checks": {
-   "agent2": "Jarvis PP role mixed (verified on the Hurricanes' projected lineup - Jarvis removed); Blake PP1 in both configurations; Raymond top line; Michkov top line; Kempe top line; Varlamov and Bussi expected.",
-   "agent3": "No scratch or injury on the locked picks. Said Raymond projected on line 2 (not verified: Daily Faceoff and Agent 2 have line 1). Earlier blind-round notes: Bussi vs Kochetkov disputed (Hurricanes' own projection: Bussi), San Jose goalie disputed (Daily Faceoff: Nedeljkovic Confirmed 4:46 PM), Pulock out, Ehlers out (RotoWire), Zibanejad returns."
-  },
-  "agent3_chat": "https://chatgpt.com/c/6b1c75ac-2e48-83ea-abf8-3b821a0a89ca (the 6b11ff43 chat shows 'Context window full'; New chat opened as a continuation)"
+  "joint_picks_note": "DET +1.5 (Agents 1 and 2) was the joint pick; dropped at 6:30 (price moved to -342)."
  },
+ "bets": [
+  {
+   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
+   "agent2": "Blind pick: not picked (CAR +1.5, CAR ML, Aho/Svechnikov o0.5) | Match: partial (same team) | Fact check: 2nd line with Hall and Stankoven, PP1 in both configurations - no problem",
+   "agent3": "Blind pick: not picked | Match: no | Fact check: active, PP1 - no problem",
+   "analysts": "none",
+   "bet": "Jackson Blake over 0.5 points",
+   "bet_type": "points_over",
+   "books": {
+    "best": "bet365",
+    "bet365": -190,
+    "bet365_note": "bet365 better (-190 vs -205)",
+    "pinnacle": -205
+   },
+   "breakeven": 0.6721,
+   "date": "2026-12-11",
+   "decimal": 1.4878,
+   "est": 0.5975,
+   "est_high": 0.6412,
+   "est_low": 0.5975,
+   "est_market": 0.6412,
+   "est_model": 0.5975,
+   "est_raw": 0.5975,
+   "ev": -0.1111,
+   "game": "NYI @ CAR",
+   "goalies": "Semyon Varlamov (Confirmed on Daily Faceoff) vs Brandon Bussi (Likely on Daily Faceoff; Confirmed on RotoWire)",
+   "hold": 0.0309,
+   "joint_pick": false,
+   "lane": "Iffy",
+   "ledger_id": "2026-12-11_0149",
+   "lineup_check": "6:30 re-check: RotoWire 6:20 PM: PP1 (Aho, Blake, Jarvis, Gostisbehere, Svechnikov), not injured; Pinnacle unchanged (-205, no-vig 64.1%). Earlier: RotoWire 5:12 PM: PP1; Daily Faceoff lines: 2nd line RW with Hall and Stankoven, PP1. Hurricanes' projected lineup: PP1 in both configurations. Not injured. Season 30 pts in 30 GP (18.1 min). Last 5 (oldest first): Nov 28 1, Nov 30 1, Dec 3 1, Dec 5 2, Dec 8 1. 11 PP points (from game log).",
+   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
+   "objection": "Our model is 4 points under Pinnacle (59.8% vs 64.1%); 2nd line at even strength.",
+   "price": "-205",
+   "rank": 1,
+   "start": "Fri Dec 11, 7:00 PM ET",
+   "start_utc": "2026-12-12T00:00:00Z",
+   "stats_url": "https://www.nhl.com/player/8482809",
+   "status": "active (6:30 PM re-check passed)",
+   "track": {
+    "away": "NYI",
+    "home": "CAR",
+    "line": 0.5,
+    "player": "Jackson Blake",
+    "side": "over",
+    "stat": "P",
+    "type": "player"
+   },
+   "verdict": "Iffy",
+   "why": "Has a point in 9 of his last 10 games and 30 in 30; top power play for a Carolina team expected to score over 4 against a back-to-back Islanders side."
+  },
+  {
+   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
+   "agent2": "Blind pick: not picked (DET +1.5) | Match: partial (same team) | Fact check: top line with Finnie and Copp - no problem",
+   "agent3": "Blind pick: not picked | Match: no | Fact check: says projected on line 2 - not verified (Daily Faceoff and Agent 2 have him on line 1 with Finnie and Copp); PP1 confirmed - kept",
+   "analysts": "none",
+   "bet": "Lucas Raymond over 0.5 points",
+   "bet_type": "points_over",
+   "books": {
+    "best": "bet365",
+    "bet365": -175,
+    "bet365_note": "bet365 better (-175 vs -190)",
+    "pinnacle": -190
+   },
+   "breakeven": 0.6552,
+   "date": "2026-12-11",
+   "decimal": 1.5263,
+   "est": 0.6737,
+   "est_high": 0.6737,
+   "est_low": 0.6237,
+   "est_market": 0.6237,
+   "est_model": 0.6984,
+   "est_raw": 0.6984,
+   "ev": 0.0283,
+   "game": "NYR @ DET",
+   "goalies": "Joonas Korpisalo (Likely on Daily Faceoff; Confirmed on RotoWire) vs Daniil Tarasov (Confirmed on Daily Faceoff)",
+   "hold": 0.0315,
+   "joint_pick": false,
+   "lane": "Iffy",
+   "ledger_id": "2026-12-11_0227",
+   "lineup_check": "6:30 re-check: RotoWire 6:20 PM: PP1 (Arvidsson, DeBrincat, Raymond, Finnie, Seider), not injured; Pinnacle unchanged (-190, no-vig 62.4%). Earlier: RotoWire 5:12 PM: PP1 (Arvidsson, DeBrincat, Raymond, Finnie, Seider); Daily Faceoff lines: 1st line RW with Finnie and Copp, PP1. Not injured. Season 27 pts in 30 GP (19.6 min). Last 5 (oldest first): Nov 28 2, Dec 1 0, Dec 3 0, Dec 5 1, Dec 9 0. 10 PP points (from game log).",
+   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
+   "objection": "Pointless in 3 of his last 4; Detroit has scored only 2.5 a game and lost 5 straight.",
+   "price": "-190",
+   "rank": 2,
+   "start": "Fri Dec 11, 7:00 PM ET",
+   "start_utc": "2026-12-12T00:00:00Z",
+   "stats_url": "https://www.nhl.com/player/8482078",
+   "status": "active (6:30 PM re-check passed)",
+   "track": {
+    "away": "NYR",
+    "home": "DET",
+    "line": 0.5,
+    "player": "Lucas Raymond",
+    "side": "over",
+    "stat": "P",
+    "type": "player"
+   },
+   "verdict": "Iffy",
+   "why": "Detroit's top-line, PP1 winger (27 points in 30) against a banged-up Rangers team with Korpisalo (.894) in goal."
+  },
+  {
+   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
+   "agent2": "Blind pick: not picked | Match: no | Fact check: top line with Panarin and Laferriere, Kuemper projected - no problem",
+   "agent3": "Blind pick: not picked (SJS +1.5) | Match: no | Fact check: top line and PP1 - no problem",
+   "analysts": "none (Todd Cordell, Covers, picks Kempe 3+ shots)",
+   "bet": "Adrian Kempe over 0.5 points",
+   "bet_type": "points_over",
+   "books": {
+    "best": "Pinnacle",
+    "bet365": -210,
+    "bet365_note": "bet365 worse than Pinnacle",
+    "pinnacle": -185
+   },
+   "breakeven": 0.6491,
+   "date": "2026-12-11",
+   "decimal": 1.5405,
+   "est": 0.5888,
+   "est_high": 0.6161,
+   "est_low": 0.5888,
+   "est_market": 0.6161,
+   "est_model": 0.5888,
+   "est_raw": 0.5888,
+   "ev": -0.093,
+   "game": "LAK @ SJS",
+   "goalies": "Darcy Kuemper (Likely on Daily Faceoff; Confirmed on RotoWire) vs Alex Nedeljkovic (Confirmed on Daily Faceoff)",
+   "hold": 0.033,
+   "joint_pick": false,
+   "lane": "Iffy",
+   "ledger_id": "2026-12-11_0355",
+   "lineup_check": "6:30 re-check: RotoWire 6:20 PM: PP1 (Byfield, Panarin, Kempe, Laferriere, Clarke), not injured; Pinnacle unchanged (-185, no-vig 61.6%). Earlier: RotoWire 5:12 PM: PP1 (Byfield, Panarin, Kempe, Laferriere, Clarke); Daily Faceoff lines: 1st line RW with Panarin and Laferriere, PP1. Not injured. Season 20 pts in 27 GP (19.5 min). Last 5 (oldest first): Nov 28 1, Dec 1 1, Dec 3 1, Dec 5 1, Dec 9 1. 10 PP points (from game log).",
+   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
+   "objection": "Our model is 3 points under Pinnacle; only 8 goals this season.",
+   "price": "-185",
+   "rank": 3,
+   "start": "Fri Dec 11, 10:00 PM ET",
+   "start_utc": "2026-12-12T03:00:00Z",
+   "stats_url": "https://www.nhl.com/player/8477960",
+   "status": "active (6:30 PM re-check passed)",
+   "track": {
+    "away": "LAK",
+    "home": "SJS",
+    "line": 0.5,
+    "player": "Adrian Kempe",
+    "side": "over",
+    "stat": "P",
+    "type": "player"
+   },
+   "verdict": "Iffy",
+   "why": "A point in 5 straight games, on the Kings' top line and PP1 with Panarin and Laferriere, against San Jose (3.9 goals allowed a game) and Nedeljkovic (.873)."
+  },
+  {
+   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
+   "agent2": "Blind pick: not picked (PHI ML, PHI +1.5) | Match: partial (same team) | Fact check: top line with Konecny and Cates; Woll and Cooley start - no problem",
+   "agent3": "Blind pick: not picked (PHI ML) | Match: partial (same team) | Fact check: top line and PP1 - no problem",
+   "analysts": "Todd Cordell (Covers): Matvei Michkov 1+ points (combo leg)",
+   "bet": "Matvei Michkov over 0.5 points",
+   "bet_type": "points_over",
+   "books": {
+    "best": "Pinnacle",
+    "bet365": -180,
+    "bet365_note": "bet365 worse than Pinnacle",
+    "pinnacle": -154
+   },
+   "breakeven": 0.6063,
+   "date": "2026-12-11",
+   "decimal": 1.6494,
+   "est": 0.6242,
+   "est_high": 0.6242,
+   "est_low": 0.5742,
+   "est_market": 0.5742,
+   "est_model": 0.6441,
+   "est_raw": 0.6441,
+   "ev": 0.0295,
+   "game": "CGY @ PHI",
+   "goalies": "Devin Cooley (Confirmed on Daily Faceoff) vs Joseph Woll (Confirmed on Daily Faceoff)",
+   "hold": 0.0321,
+   "joint_pick": false,
+   "lane": "Risky",
+   "ledger_id": "2026-12-11_0211",
+   "lineup_check": "6:30 re-check: RotoWire 6:20 PM: PP1 (Barkey, Zegras, Michkov, Konecny, Drysdale), not injured; Pinnacle unchanged (-154, no-vig 57.4%). Earlier: RotoWire 5:12 PM: PP1 (Barkey, Zegras, Michkov, Konecny, Drysdale); Daily Faceoff lines: 1st line RW with Konecny and Cates, PP1. Not injured. Season 24 pts in 31 GP (16.3 min). Last 5 (oldest first): Nov 25 0, Nov 30 1, Dec 3 1, Dec 5 1, Dec 8 1. 8 PP points (from game log). Calgary on the 2nd night of a back-to-back.",
+   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
+   "objection": "Risky (57.4%); Philadelphia has lost 5 straight and Pinnacle's PHI moneyline row is a DATA CHECK (our model has PHI at 56.5%, not 65%).",
+   "price": "-154",
+   "rank": 4,
+   "start": "Fri Dec 11, 7:00 PM ET",
+   "start_utc": "2026-12-12T00:00:00Z",
+   "stats_url": "https://www.nhl.com/player/8484387",
+   "status": "active (6:30 PM re-check passed)",
+   "track": {
+    "away": "CGY",
+    "home": "PHI",
+    "line": 0.5,
+    "player": "Matvei Michkov",
+    "side": "over",
+    "stat": "P",
+    "type": "player"
+   },
+   "verdict": "Risky",
+   "why": "Philadelphia's top scorer (14 goals) with a point in 8 of his last 10, on the top line and PP1 against a Calgary team on a back-to-back."
+  }
+ ],
+ "date": "2026-12-11",
+ "dropped": [
+  {
+   "bet": "DET +1.5",
+   "est": 0.7575,
+   "game": "NYR @ DET",
+   "novig": 0.7575,
+   "price": "-342",
+   "tier": "Agree",
+   "ledger_id": "2026-12-11_0049",
+   "reason": "6:30 re-check: Pinnacle moved DET +1.5 from -314 to -342 (decimal 1.29), shorter than the -330 / 1.30 limit (no-vig 75.8%). Goalies unchanged (Korpisalo vs Tarasov). Was rank 1 and the joint pick with Agent 2."
+  },
+  {
+   "bet": "Parlay: DET +1.5 + Jackson Blake over 0.5 points",
+   "est": null,
+   "game": "NYR @ DET / NYI @ CAR",
+   "price": "-104 (draft)",
+   "reason": "6:30 re-check: DET +1.5 leg dropped (-342, under the 1.30 leg minimum), so no parlay tonight. Blake stays as a single."
+  },
+  {
+   "bet": "Seth Jarvis over 0.5 points",
+   "est": 0.6078,
+   "game": "NYI @ CAR",
+   "novig": 0.6661,
+   "price": "-230",
+   "reason": "PP role (flag from Agent 2, verified): the Hurricanes' own projected lineup (nhl.com/hurricanes, Dec 11) has Jarvis on PP2 and only joining PP1 when Staal comes off; RotoWire and Daily Faceoff list him on PP1. Original locked pick (rank 2, parlay leg) - removed from the draft; the 6:30 re-check can restore it if he is confirmed on PP1. 6:30 re-check: RotoWire still lists Jarvis on PP1 (no new confirmation either way); left off the card.",
+   "tier": "Iffy"
+  },
+  {
+   "bet": "PHI moneyline",
+   "est": null,
+   "game": "CGY @ PHI",
+   "price": "-197",
+   "reason": "DATA CHECK: model 56.5% vs Pinnacle 65.2% (Philadelphia 10-17-6, lost 5 straight; Calgary on a back-to-back)"
+  },
+  {
+   "bet": "Travis Konecny over 0.5 points",
+   "est": null,
+   "game": "CGY @ PHI",
+   "price": "-160",
+   "reason": "DATA CHECK: model 67.7% vs Pinnacle 58.3%"
+  },
+  {
+   "bet": "Adam Fox over 0.5 points",
+   "est": null,
+   "game": "NYR @ DET",
+   "price": "-155",
+   "reason": "DATA CHECK: model 67.5% vs Pinnacle 57.4% (Risky anyway; game has 60%+ bets)"
+  },
+  {
+   "bet": "Quinton Byfield over 0.5 points",
+   "est": null,
+   "game": "LAK @ SJS",
+   "price": "-145",
+   "reason": "DATA CHECK: model 46.9% vs Pinnacle 55.4%"
+  },
+  {
+   "bet": "Risky bets in games that already have a 60%+ bet",
+   "est": null,
+   "game": "various",
+   "price": "",
+   "reason": "DET ML -121 (53.5%), LAK ML -132 (55.7%), NYI@CAR Under 6.5 -117 (52.5%), LAK@SJS Over 6.5 -106 (50.0%; pro: Todd Cordell), DeBrincat/Miller/Zibanejad/Arvidsson/Seider o0.5 pts (50-60%), Gostisbehere/Stankoven/Hall/Schaefer o0.5 pts (51-59%), Laferriere/Stenberg (pro: Cordell)/Smith/Fiala o0.5 pts (51-58%)"
+  },
+  {
+   "bet": "Shorter than -330 / underdog sides / whole-number totals / excluded markets",
+   "est": null,
+   "game": "various",
+   "price": "",
+   "reason": "CAR ML -398 and favourite +1.5 lines -353 to -543 (LAK, CAR, PHI); NYR +1.5 -246, SJS +1.5 -218, CGY +1.5 -148 are underdog sides (Nov 28 rule); NYR@DET and CGY@PHI main totals are 6 (whole number); -1.5 puck lines (pros' CAR -1.5, PHI -1.5), team totals, period markets excluded"
+  },
+  {
+   "bet": "Porter Martone props",
+   "est": null,
+   "game": "CGY @ PHI",
+   "price": "",
+   "reason": "OUT per RotoWire; props logged at $0, will grade Void"
+  },
+  {
+   "bet": "Agent picks not carded",
+   "est": null,
+   "game": "various",
+   "price": "",
+   "reason": "Agent 2: CAR +1.5 (not offered at Pinnacle; would be far shorter than -330), CAR ML -398 (too short), PHI +1.5 -543 (too short), PHI ML -197 (DATA CHECK), Aho / Svechnikov / Celebrini o0.5 pts (Pinnacle offers only 1.5-point lines). Agent 3: NYR +1.5 -246 (69.8%) and SJS +1.5 -218 (67.2%) are on the side Pinnacle and our model expect to lose (Nov 28 rule); PHI ML (DATA CHECK)."
+  }
+ ],
+ "format": "Confidence tiers by Pinnacle no-vig win chance: Agree >= 70% (good to bet), Iffy 60-70% (ok to bet), Risky 50-60% (only as the best bet in a game with nothing at 60%+). Every allowed bet at 60%+ is carded. Joint picks (Agent 1 + another agent) listed first in their tier. Agent and pro picks that pass every hard rule at 50%+ go on the card in their tier.",
+ "ledger_note": "574 options priced; 252 written to the ledger (every full-game line incl. alternates and team totals, and every points prop both sides). Not written tonight: 322 shots/assists/goals/saves rows (track-only markets) - too large for this run. Dec 10 ledger rows (1,564) not graded in the ledger tonight; Dec 10 card singles and parlay graded in results.json/stribbot.json.",
+ "ledger_rows": 252,
+ "lockedAt": "2026-12-11T22:25:00Z",
+ "note": "FINAL (6:30 PM re-check done): 4 bets (3 Iffy, 1 Risky) in 4 games. Change at 6:30: DET +1.5 dropped (Pinnacle moved -314 to -342, shorter than -330) and with it the DET +1.5 + Blake parlay. All starters as expected (Varlamov, Bussi, Korpisalo, Tarasov, Cooley, Woll, Kuemper, Nedeljkovic) and all four props players on PP1; props prices unchanged. CGY and NYI on the 2nd night of back-to-backs.",
+ "parlay_note": "Parlays are tracked separately from singles. No parlay tonight: the DET +1.5 leg was dropped at the 6:30 re-check.",
+ "parlays": [],
+ "plan_version": "v2 + confidence tiers",
  "pros": [
   {
-   "pro": "Todd Cordell",
-   "outlet": "Covers",
    "date": "2026-12-11 1:20 PM ET",
    "game": "NYI @ CAR",
-   "market": "puck line",
    "line": "Hurricanes -1.5",
-   "price_quoted": "-145 (buy to 63%)",
-   "reason": "Carolina 1st in xG share, Islanders 27th and on a back-to-back with Varlamov",
+   "market": "puck line",
+   "outlet": "Covers",
    "pinnacle": "CAR -1.5 -155 / 59.0% (excluded market)",
+   "price_quoted": "-145 (buy to 63%)",
+   "pro": "Todd Cordell",
+   "reason": "Carolina 1st in xG share, Islanders 27th and on a back-to-back with Varlamov",
    "url": "https://www.covers.com/nhl/islanders-vs-hurricanes-prediction-picks-dec-11-2026"
   },
   {
-   "pro": "Todd Cordell",
-   "outlet": "Covers",
    "date": "2026-12-11 1:20 PM ET",
    "game": "NYI @ CAR",
-   "market": "player props",
    "line": "Logan Stankoven 3+ shots; Sean Walker 2+ shots",
-   "price_quoted": "play to 56% / 37%",
-   "reason": "combo legs",
+   "market": "player props",
+   "outlet": "Covers",
    "pinnacle": "Stankoven o2.5 shots -130 / 54.4%; Walker o1.5 shots -150 / 57.6% (track only)",
+   "price_quoted": "play to 56% / 37%",
+   "pro": "Todd Cordell",
+   "reason": "combo legs",
    "url": "https://www.covers.com/nhl/islanders-vs-hurricanes-prediction-picks-dec-11-2026"
   },
   {
-   "pro": "Todd Cordell",
-   "outlet": "Covers",
    "date": "2026-12-11 12:35 PM ET",
    "game": "CGY @ PHI",
-   "market": "puck line / props",
    "line": "Flyers -1.5; Travis Konecny 1+ assists; Matvei Michkov 1+ points",
-   "price_quoted": "-1.5 to 44%; Konecny buy to 51%",
-   "reason": "Calgary 28th in xG differential, on a back-to-back vs a rested team",
+   "market": "puck line / props",
+   "outlet": "Covers",
    "pinnacle": "PHI -1.5 +131 (excluded); Konecny o0.5 A +107 / 44.6% (track); Michkov o0.5 pts -154 / 57.4% (ON CARD, Risky)",
+   "price_quoted": "-1.5 to 44%; Konecny buy to 51%",
+   "pro": "Todd Cordell",
+   "reason": "Calgary 28th in xG differential, on a back-to-back vs a rested team",
    "url": "https://www.covers.com/nhl/flames-vs-flyers-prediction-picks-dec-11-2026"
   },
   {
-   "pro": "Todd Cordell",
-   "outlet": "Covers",
    "date": "2026-12-11 3:00 PM ET",
    "game": "LAK @ SJS",
-   "market": "total / props",
    "line": "Over 6.5; Adrian Kempe 3+ shots; Ivar Stenberg 1+ points",
-   "price_quoted": "Over buy to 54%; Kempe buy to 39%",
-   "reason": "Kempe 3+ shots in 11 of 13 vs teams under .500",
+   "market": "total / props",
+   "outlet": "Covers",
    "pinnacle": "Over 6.5 -106 / 50.0% (Risky in a game with a 60%+ bet, not carded); Kempe o2.5 shots -114 / 50.0% (track); Stenberg o0.5 pts -131 / 53.4% (Risky, not carded)",
+   "price_quoted": "Over buy to 54%; Kempe buy to 39%",
+   "pro": "Todd Cordell",
+   "reason": "Kempe 3+ shots in 11 of 13 vs teams under .500",
    "url": "https://www.covers.com/nhl/kings-vs-sharks-prediction-picks-dec-11-2026"
   },
   {
-   "pro": "Luc LeBlanc",
-   "outlet": "Covers",
    "date": "2026-12-11 12:15 PM ET",
    "game": "NYR @ DET",
-   "market": "moneyline / props",
    "line": "Rangers ML; Adam Fox 1+ assists; Marco Kasper 2+ shots",
-   "price_quoted": "n/a",
-   "reason": "Fox has an assist in 57% of road games since 2024-25",
+   "market": "moneyline / props",
+   "outlet": "Covers",
    "pinnacle": "NYR ML +109 / 46.5% (below 50%); Fox o0.5 A -129 / 53.1% (track); Kasper not offered",
+   "price_quoted": "n/a",
+   "pro": "Luc LeBlanc",
+   "reason": "Fox has an assist in 57% of road games since 2024-25",
    "url": "https://www.covers.com/nhl/rangers-vs-red-wings-prediction-picks-dec-11-2026"
   },
   {
-   "pro": "Neil Parker (Covers), Gary Pearson (SBR), Michael Leboff (Action Network), Dimers, TheSpread",
-   "outlet": "various",
    "date": "2026-12-11",
    "game": "-",
-   "market": "-",
    "line": "-",
-   "price_quoted": "-",
-   "reason": "No Dec 11, 2026 NHL picks found: the Covers NHL picks page lists only Cordell and LeBlanc today; web search showed no Dec 11, 2026 pages for the others (not opened)",
+   "market": "-",
+   "outlet": "various",
    "pinnacle": "-",
+   "price_quoted": "-",
+   "pro": "Neil Parker (Covers), Gary Pearson (SBR), Michael Leboff (Action Network), Dimers, TheSpread",
+   "reason": "No Dec 11, 2026 NHL picks found: the Covers NHL picks page lists only Cordell and LeBlanc today; web search showed no Dec 11, 2026 pages for the others (not opened)",
    "url": ""
   }
- ]
+ ],
+ "ranking": "Pinnacle no-vig win chance, highest first (joint picks first within a tier)",
+ "scanned": "4 games (NYR@DET, CGY@PHI, NYI@CAR at 7:00 PM ET; LAK@SJS 10:00 PM ET). Pinnacle snapshot 5:06 PM ET from the pinnacle.ca data feed (guest.api.arcadia, league 1456): moneylines, all puck lines, all totals, team totals and all player props (points, assists, shots, goals, saves) both sides. 574 priced options logged; period markets not logged (excluded as stakes). 6:30 re-check: Pinnacle game pages re-read 6:20 PM ET for every carded bet.",
+ "status": "final (6:30 PM re-check done)",
+ "track_shelf": [
+  "FRIENDS (bet365, not Steve's Pinnacle bet): Shayne Gostisbehere over 0.5 assists -105 at bet365 vs Pinnacle -128 (no-vig 52.8% x 1.95 = 1.031).",
+  "FRIENDS (bet365): Tyler Toffoli over 0.5 assists +250 at bet365 vs Pinnacle +190 (no-vig 30.3% x 3.50 = 1.059).",
+  "FRIENDS (bet365): Alex DeBrincat over 0.5 assists +150 at bet365 vs Pinnacle +122 (no-vig 41.2% x 2.50 = 1.031).",
+  "bet365 read 5:14-5:20 PM ET: game lines, alternate puck lines, alternate totals, and the Points, Assists and Shots tabs (overs). No game-line, points or shots flags. NYR@DET shots column did not parse.",
+  "Points unders, shots, assists, goals, saves and team totals are logged at $0 (track only)."
+ ],
+ "updatedAt": "2026-12-11T23:25:00Z",
+ "joint_picks": [],
+ "recheckAt": "2026-12-11T23:20:00Z"
 }
