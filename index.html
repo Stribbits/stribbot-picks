@@ -187,6 +187,26 @@ body.pip .tlegs { font-size: .76rem; }
 #pbuild .warn { font-size: .8rem; color: var(--warn); margin: 0; }
 #pbuild .place input.odds { width: 84px; }
 </style>
+<script>
+(() => {
+  let t = null;
+  try {
+    const q = new URLSearchParams(location.search).get('hubtheme');
+    if (q) { localStorage.setItem('hubTheme', q); t = q; }
+    else if (new URLSearchParams(location.search).has('hub')) t = localStorage.getItem('hubTheme');
+  } catch (e) {}
+  if (!t) return;
+  const c = t.split(',');
+  const hex = v => /^[0-9a-fA-F]{6}$/.test(v || '') ? '#' + v : null;
+  const [bg, panel, line, ink, muted, accent, chip] = c.slice(0, 7).map(hex);
+  if (!bg || !panel || !line || !ink || !muted || !accent || !chip) return;
+  const st = document.createElement('style');
+  st.id = 'hub-theme';
+  st.textContent = ':root{--bg:' + bg + ';--panel:' + panel + ';--line:' + line + ';--ink:' + ink + ';--muted:' + muted +
+    ';--accent:' + accent + ';--chip:' + chip + ';color-scheme:' + (c[7] === '1' ? 'light' : 'dark') + '}';
+  document.head.append(st);
+})();
+</script>
 </head>
 <body>
 <div class="wrap">
