@@ -1558,5 +1558,155 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "EDM @ BUF",
+  "bet": "EDM +1.5",
+  "price": "-328",
+  "decimal": 1.3049,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "CHI @ WPG",
+  "bet": "WPG moneyline",
+  "price": "-218",
+  "decimal": 1.4587,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "PIT @ FLA",
+  "bet": "FLA moneyline",
+  "price": "-196",
+  "decimal": 1.5102,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "CGY @ NYI",
+  "bet": "NYI moneyline",
+  "price": "-177",
+  "decimal": 1.565,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "MIN @ CBJ",
+  "bet": "Quinn Hughes over 0.5 points",
+  "price": "-235",
+  "decimal": 1.4255,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "MIN @ CBJ",
+  "bet": "Matt Boldy over 0.5 points",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "EDM @ BUF",
+  "bet": "Evan Bouchard over 0.5 points",
+  "price": "-225",
+  "decimal": 1.4444,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "STL @ UTA",
+  "bet": "Robert Thomas over 0.5 points",
+  "price": "-225",
+  "decimal": 1.4444,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "STL @ UTA",
+  "bet": "Logan Cooley over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "PIT @ FLA",
+  "bet": "Sam Reinhart over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "CGY @ NYI",
+  "bet": "Bo Horvat over 0.5 points",
+  "price": "-204",
+  "decimal": 1.4902,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "EDM @ BUF",
+  "bet": "Tage Thompson over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "PIT @ FLA",
+  "bet": "Brady Tkachuk over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "CGY @ NYI",
+  "bet": "Matthew Schaefer over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-10",
+  "game": "VGK @ OTT",
+  "bet": "Mitchell Marner over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
  }
 ]

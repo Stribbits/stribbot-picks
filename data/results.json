@@ -1588,5 +1588,85 @@
   "date": "2026-12-09",
   "bet": "Parlay: NJD ML + DAL ML",
   "result": "Win"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "EDM +1.5",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "WPG moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "FLA moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "NYI moneyline",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Quinn Hughes over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Matt Boldy over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Evan Bouchard over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Robert Thomas over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Logan Cooley over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Sam Reinhart over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Bo Horvat over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Tage Thompson over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Brady Tkachuk over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Matthew Schaefer over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Mitchell Marner over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-10",
+  "bet": "Parlay: EDM +1.5 + WPG ML",
+  "result": "Win"
  }
 ]
