@@ -1,498 +1,822 @@
 {
+ "date": "2026-12-12",
+ "scanned": "9 evening games (ANA@BUF, VGK@TOR, EDM@OTT, FLA@DET, UTA@CHI 7:00 PM ET; STL@DAL 8:00; WSH@COL 9:00; VAN@LAK, NSH@SEA 10:00). Pinnacle snapshot 5:10 PM ET read from the pinnacle.ca game pages (#all and Player Props tabs): moneylines, all puck lines, all totals, team totals and all player props (points, assists, shots, goals) both sides; 486 game-line and points options priced. Period markets not logged (excluded). Afternoon games (NJD@BOS, MTL@CBJ, PIT@TBL, WPG@MIN) already started.",
+ "ledger_rows": 486,
+ "format": "Confidence tiers by Pinnacle no-vig win chance: Agree >= 70% (good to bet), Iffy 60-70% (ok to bet), Risky 50-60% (only as the best bet in a game with nothing at 60%+). Every allowed bet at 60%+ is carded. Joint picks (Agent 1 + another agent) listed first in their tier. Agent and pro picks that pass every hard rule at 50%+ go on the card in their tier.",
+ "ranking": "Pinnacle no-vig win chance, highest first (joint picks first within a tier)",
+ "plan_version": "v2 + confidence tiers",
+ "status": "draft (6:30 PM re-check pending)",
+ "note": "DRAFT: 5 Iffy bets in 3 games, led by the JOINT PICK Dallas ML (Agent 1 + Agent 3; pro Dustin Saracini). 21 more qualifiers (incl. BUF +1.5 74.7% Agree, LAK ML 69.99%) are HELD for goalies: Daily Faceoff still lists a starter Unconfirmed in ANA@BUF (Husso), VGK@TOR (Hill), FLA@DET (Gibson), UTA@CHI (Vejmelka), WSH@COL (Thompson), VAN@LAK (Forsberg). The 6:30 PM re-check releases them if starters are Confirmed/Likely. DET and LAK are on the 2nd night of back-to-backs. Ledger: game lines and points props written; shots/assists/goals not logged tonight.",
+ "updatedAt": "2026-12-12T22:21:07Z",
+ "lockedAt": "2026-12-12T22:16:00Z",
+ "bets": [
+  {
+   "rank": 1,
+   "date": "2026-12-12",
+   "game": "STL @ DAL",
+   "start": "Sat Dec 12, 8:00 PM ET",
+   "start_utc": "2026-12-13T01:00:00Z",
+   "bet": "DAL moneyline",
+   "bet_type": "moneyline",
+   "lane": "Iffy",
+   "price": "-191",
+   "decimal": 1.5236,
+   "breakeven": 0.6563,
+   "est": 0.6257,
+   "est_raw": 0.5685,
+   "est_model": 0.5685,
+   "est_market": 0.6448,
+   "est_low": 0.5685,
+   "est_high": 0.6448,
+   "ev": -0.0467,
+   "hold": 0.0115,
+   "method": "game line: power no-vig; Poisson goal model shown as note, est=no-vig+clip(.25*gap,\u00b1.02)",
+   "verdict": "Iffy",
+   "joint_pick": true,
+   "agent1": "Picked (locked 5:16 PM ET, before the agent rounds)",
+   "agent2": "Blind pick: not picked | Match: no | Fact check: Dallas lineup did not load for it - nothing flagged",
+   "agent3": "Blind pick: DAL ML -192, 63%, Iffy ('7-3 in last ten, Oettinger confirmed, Thomas out for St. Louis') | Match: yes (JOINT PICK) | Fact check: no problem (Thomas OUT verified on RotoWire)",
+   "analysts": "Dustin Saracini (Covers): Stars moneyline",
+   "objection": "Our goal model has Dallas at only 56.9% vs Pinnacle 64.5% (gap 7.6 pts, just under the DATA CHECK line); Hofer (.922) can steal a game.",
+   "why": "Dallas is the stronger team at home with Oettinger in net and one of the stingiest defences in the league; any Dallas win, OT or shootout included, cashes.",
+   "goalies": "Joel Hofer (Confirmed on Daily Faceoff) vs Jake Oettinger (Confirmed on Daily Faceoff)",
+   "lineup_check": "Both starters confirmed. Dallas 19-9-2, 2.53 goals against per game (fewest on the slate); St. Louis 5-7-2 on the road. Neither team played Friday.",
+   "stats_url": "https://www.nhl.com/gamecenter/stl-vs-dal/2026/12/12/2026020523",
+   "status": "active (draft; 6:30 PM re-check pending)",
+   "books": {
+    "pinnacle": -191,
+    "bet365": -194,
+    "best": "pinnacle",
+    "bet365_note": "Pinnacle better (-191 vs -194)"
+   },
+   "track": {
+    "type": "spread",
+    "away": "STL",
+    "home": "DAL",
+    "team": "DAL",
+    "line": -0.5
+   },
+   "ledger_id": "2026-12-12_0168",
+   "novig": 0.6448
+  },
+  {
+   "rank": 2,
+   "date": "2026-12-12",
+   "game": "NSH @ SEA",
+   "start": "Sat Dec 12, 10:00 PM ET",
+   "start_utc": "2026-12-13T03:00:00Z",
+   "bet": "Ryan O'Reilly over 0.5 points",
+   "bet_type": "points_over",
+   "lane": "Iffy",
+   "price": "-230",
+   "decimal": 1.4348,
+   "breakeven": 0.697,
+   "est": 0.6734,
+   "est_raw": 0.6734,
+   "est_model": 0.6734,
+   "est_market": 0.669,
+   "est_low": 0.669,
+   "est_high": 0.6734,
+   "ev": -0.0338,
+   "hold": 0.0279,
+   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
+   "verdict": "Iffy",
+   "joint_pick": false,
+   "agent1": "Picked (locked 5:16 PM ET, before the agent rounds)",
+   "agent2": "Blind pick: not picked (VGK +1.5, FLA +1.5, VGK ML, FLA ML, Eichel/McDavid o0.5, Marner o0.5) | Match: no | Fact check: top line with Stamkos and Bourque; PP units not shown in its source - no problem",
+   "agent3": "Blind pick: not picked (FLA/UTA/DAL/LAK ML, DET/WSH/STL/EDM +1.5) | Match: no | Fact check: top line and PP1 - no problem; its Daccord-for-Grubauer flag was retracted (Daily Faceoff 1:42 PM: Grubauer Likely; RotoWire: Confirmed)",
+   "analysts": "none",
+   "objection": "Model and Pinnacle agree (67.3% vs 66.9%); 2 of his last 5 games were pointless.",
+   "why": "Over a point a game this season on Nashville's top power play, facing a Seattle penalty kill near the bottom of the league and Grubauer (.894).",
+   "goalies": "Juuse Saros (Confirmed on Daily Faceoff) vs Philipp Grubauer (Likely on Daily Faceoff; Confirmed on RotoWire)",
+   "lineup_check": "RotoWire 5:15 PM: PP1 centre (with Stamkos, Marchessault, Josi, Forsberg); not injured. Season 33 pts in 32 GP, 13 PP points. Last 5 (oldest first, NHL.com feed): Dec 3 3, Dec 5 0, Dec 6 2, Dec 8 0, Dec 10 3. Last season 74 in 81.",
+   "stats_url": "https://www.nhl.com/player/8475158",
+   "status": "active (draft; 6:30 PM re-check pending)",
+   "books": {
+    "pinnacle": -230,
+    "bet365": -200,
+    "best": "bet365",
+    "bet365_note": "bet365 better (-200 vs -230; 1+ point market)"
+   },
+   "track": {
+    "type": "player",
+    "away": "NSH",
+    "home": "SEA",
+    "player": "Ryan O'Reilly",
+    "stat": "P",
+    "line": 0.5,
+    "side": "over"
+   },
+   "ledger_id": "2026-12-12_0459",
+   "novig": 0.669
+  },
+  {
+   "rank": 3,
+   "date": "2026-12-12",
+   "game": "STL @ DAL",
+   "start": "Sat Dec 12, 8:00 PM ET",
+   "start_utc": "2026-12-13T01:00:00Z",
+   "bet": "Wyatt Johnston over 0.5 points",
+   "bet_type": "points_over",
+   "lane": "Iffy",
+   "price": "-200",
+   "decimal": 1.5,
+   "breakeven": 0.6667,
+   "est": 0.6865,
+   "est_raw": 0.7087,
+   "est_model": 0.7087,
+   "est_market": 0.6365,
+   "est_low": 0.6365,
+   "est_high": 0.7087,
+   "ev": 0.0297,
+   "hold": 0.0302,
+   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
+   "verdict": "Iffy",
+   "joint_pick": false,
+   "agent1": "Picked (locked 5:16 PM ET, before the agent rounds)",
+   "agent2": "Blind pick: not picked | Match: no | Fact check: not checked (Dallas lineup did not load)",
+   "agent3": "Blind pick: not picked (DAL ML is a partial: same team) | Match: partial | Fact check: second line and PP1 - no problem (RotoWire: PP1)",
+   "analysts": "none",
+   "objection": "Faces Hofer (.922 sv%), a tiebreaker against; same game as the Dallas moneyline.",
+   "why": "Dallas' top-line, top-power-play centre with points in 4 of his last 5 and 86 points last season; Dallas expected to score about 3.4.",
+   "goalies": "Joel Hofer (Confirmed on Daily Faceoff) vs Jake Oettinger (Confirmed on Daily Faceoff)",
+   "lineup_check": "RotoWire 5:15 PM: PP1 centre (with Robertson, Rantanen, Hintz, Heiskanen); not injured. Season 31 pts in 28 GP, 9 PP points. Last 5 (oldest first): Nov 28 0, Dec 1 3, Dec 3 1, Dec 5 3, Dec 9 1. Last season 86 in 82.",
+   "stats_url": "https://www.nhl.com/player/8482740",
+   "status": "active (draft; 6:30 PM re-check pending)",
+   "books": {
+    "pinnacle": -200,
+    "bet365": -190,
+    "best": "bet365",
+    "bet365_note": "bet365 better (-190 vs -200)"
+   },
+   "track": {
+    "type": "player",
+    "away": "STL",
+    "home": "DAL",
+    "player": "Wyatt Johnston",
+    "stat": "P",
+    "line": 0.5,
+    "side": "over"
+   },
+   "ledger_id": "2026-12-12_0437",
+   "novig": 0.6365
+  },
+  {
+   "rank": 4,
+   "date": "2026-12-12",
+   "game": "EDM @ OTT",
+   "start": "Sat Dec 12, 7:00 PM ET",
+   "start_utc": "2026-12-13T00:00:00Z",
+   "bet": "Evan Bouchard over 0.5 points",
+   "bet_type": "points_over",
+   "lane": "Iffy",
+   "price": "-195",
+   "decimal": 1.5128,
+   "breakeven": 0.661,
+   "est": 0.6222,
+   "est_raw": 0.6222,
+   "est_model": 0.6222,
+   "est_market": 0.631,
+   "est_low": 0.6222,
+   "est_high": 0.631,
+   "ev": -0.0587,
+   "hold": 0.0301,
+   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
+   "verdict": "Iffy",
+   "joint_pick": false,
+   "agent1": "Picked (locked 5:16 PM ET, before the agent rounds)",
+   "agent2": "Blind pick: not picked (McDavid o0.5 - Pinnacle offers McDavid only at 1.5) | Match: no | Fact check: top pair with Ekholm, Levi in goal - no problem",
+   "agent3": "Blind pick: not picked (EDM +1.5) | Match: no | Fact check: top pair and PP1 - no problem; Walman scratched, Hyman out (RotoWire: Hyman IR)",
+   "analysts": "partial: Covers player-prop picks (Todd Cordell game, Luc LeBlanc article) have Bouchard 1+ assists",
+   "objection": "Faces Ullmark (.930, best on the slate), a tiebreaker against; Edmonton's implied total is only about 2.7 goals.",
+   "why": "Runs Edmonton's top power play with McDavid and Draisaitl and has 50 points in 34 games; points in 4 of his last 5.",
+   "goalies": "Devon Levi (Confirmed on Daily Faceoff) vs Linus Ullmark (Confirmed on Daily Faceoff)",
+   "lineup_check": "RotoWire 5:15 PM: PP1 point man (with McDavid, Draisaitl, Nugent-Hopkins, Kapanen); not injured. Season 50 pts in 34 GP, 18 PP points. Last 5 (oldest first): Dec 1 1, Dec 3 2, Dec 6 1, Dec 8 0, Dec 10 1. Last season 95 in 82.",
+   "stats_url": "https://www.nhl.com/player/8480803",
+   "status": "active (draft; 6:30 PM re-check pending)",
+   "books": {
+    "pinnacle": -195,
+    "bet365": -175,
+    "best": "bet365",
+    "bet365_note": "bet365 better (-175 vs -195)"
+   },
+   "track": {
+    "type": "player",
+    "away": "EDM",
+    "home": "OTT",
+    "player": "Evan Bouchard",
+    "stat": "P",
+    "line": 0.5,
+    "side": "over"
+   },
+   "ledger_id": "2026-12-12_0357",
+   "novig": 0.631
+  },
+  {
+   "rank": 5,
+   "date": "2026-12-12",
+   "game": "NSH @ SEA",
+   "start": "Sat Dec 12, 10:00 PM ET",
+   "start_utc": "2026-12-13T03:00:00Z",
+   "bet": "Roman Josi over 0.5 points",
+   "bet_type": "points_over",
+   "lane": "Iffy",
+   "price": "-190",
+   "decimal": 1.5263,
+   "breakeven": 0.6552,
+   "est": 0.6737,
+   "est_raw": 0.6767,
+   "est_model": 0.6767,
+   "est_market": 0.6237,
+   "est_low": 0.6237,
+   "est_high": 0.6767,
+   "ev": 0.0283,
+   "hold": 0.0315,
+   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
+   "verdict": "Iffy",
+   "joint_pick": false,
+   "agent1": "Picked (locked 5:16 PM ET, before the agent rounds)",
+   "agent2": "Blind pick: not picked | Match: no | Fact check: Saros confirmed, Grubauer Likely; PP role not shown in its source - no problem",
+   "agent3": "Blind pick: not picked | Match: no | Fact check: top pair and PP1 - no problem",
+   "analysts": "none",
+   "objection": "Same game as O'Reilly (both need Nashville to score); defenceman points lean on the power play.",
+   "why": "Points in each of his last 5 (9 total) quarterbacking Nashville's top power play against a weak Seattle penalty kill and Grubauer (.894).",
+   "goalies": "Juuse Saros (Confirmed on Daily Faceoff) vs Philipp Grubauer (Likely on Daily Faceoff; Confirmed on RotoWire)",
+   "lineup_check": "RotoWire 5:15 PM: PP1 point (with O'Reilly, Stamkos, Marchessault, Forsberg); not injured. Season 35 pts in 32 GP, 16 PP points. Last 5 (oldest first): Dec 3 1, Dec 5 1, Dec 6 3, Dec 8 2, Dec 10 2. Last season 55 in 68.",
+   "stats_url": "https://www.nhl.com/player/8474600",
+   "status": "active (draft; 6:30 PM re-check pending)",
+   "books": {
+    "pinnacle": -190,
+    "bet365": -220,
+    "best": "pinnacle",
+    "bet365_note": "Pinnacle better (-190 vs -220)"
+   },
+   "track": {
+    "type": "player",
+    "away": "NSH",
+    "home": "SEA",
+    "player": "Roman Josi",
+    "stat": "P",
+    "line": 0.5,
+    "side": "over"
+   },
+   "ledger_id": "2026-12-12_0457",
+   "novig": 0.6237
+  }
+ ],
+ "parlays": [
+  {
+   "rank": 1,
+   "legs": [
+    {
+     "game": "NSH @ SEA",
+     "start": "Sat Dec 12, 10:00 PM ET",
+     "bet": "Ryan O'Reilly over 0.5 points",
+     "price": "-230",
+     "est": 0.6734,
+     "bet365": -200,
+     "track": {
+      "type": "player",
+      "away": "NSH",
+      "home": "SEA",
+      "player": "Ryan O'Reilly",
+      "stat": "P",
+      "line": 0.5,
+      "side": "over"
+     }
+    },
+    {
+     "game": "STL @ DAL",
+     "start": "Sat Dec 12, 8:00 PM ET",
+     "bet": "DAL moneyline",
+     "price": "-191",
+     "est": 0.6257,
+     "bet365": -194,
+     "track": {
+      "type": "spread",
+      "away": "STL",
+      "home": "DAL",
+      "team": "DAL",
+      "line": -0.5
+     }
+    }
+   ],
+   "bet": "Parlay: Ryan O'Reilly over 0.5 points + DAL moneyline",
+   "short": "O'Reilly o0.5 pts + DAL ML",
+   "game": "NSH @ SEA / STL @ DAL",
+   "price": "+119",
+   "decimal": 2.1861,
+   "breakeven": 0.4574,
+   "chance": 0.4213,
+   "market_chance": 0.4314,
+   "ev_market": -0.0569,
+   "ev_ours": -0.079,
+   "books": {
+    "pinnacle": "+119"
+   },
+   "note": "Market joint chance 43.1% (product of no-vig), ours 42.1% (capped at market+5), break-even 45.7%, EV -5.7% at market; book's cut ~5.7%.",
+   "why": "Two of tonight's highest-chance bets from different games: O'Reilly on Nashville's top power play, and Dallas at home with Oettinger."
+  }
+ ],
+ "parlay_note": "Parlays are tracked separately from singles.",
+ "track_shelf": [
+  {
+   "note": "bet365 friends flags (points 1+ market, bet365 Ontario, 5:20 PM; players matched to prices by bet365 list order - verify on the bet365 screen before betting; not Steve's Pinnacle bets)",
+   "flags": [
+    "Vasily Podkolzin 1+ point +130 (Pinnacle no-vig 46.1% -> 1.061)",
+    "Roman Kantserov 1+ point -120 (57.4% -> 1.052)",
+    "Marco Rossi 1+ point -110 (54.9% -> 1.047; our model is far lower - DATA CHECK)",
+    "Jake Neighbours 1+ point +100 (52.1% -> 1.042; DATA CHECK on our model, Thomas out)",
+    "Liam Ohgren 1+ point +150 (41.3% -> 1.032)"
+   ]
+  },
+  {
+   "note": "bet365 better than Pinnacle on our carded props: O'Reilly -200 (vs -230), Johnston -190 (vs -200), Bouchard -175 (vs -195)"
+  },
+  {
+   "note": "$0 pro props tracked: Makar o2.5 shots (Pinnacle -142, Cordell), Bouchard o0.5 assists (-130), Marner o0.5 assists (-164), Panarin o1.5 points (+126)"
+  },
+  {
+   "note": "bet365 shots/assists tabs not read tonight (time); no game-line flags (bet365 game lines all at or below Pinnacle fair)"
+  }
+ ],
+ "dropped": [
+  {
+   "bet": "BUF +1.5",
+   "game": "ANA @ BUF",
+   "price": "-322",
+   "est": 0.7389,
+   "novig": 0.7465,
+   "tier": "Agree",
+   "ledger_id": "2026-12-12_0006",
+   "reason": "held for goalie: Husso (Unconfirmed; RotoWire has Dostal) vs Luukkonen (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 74.7%, model 71.6%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "LAK moneyline",
+   "game": "VAN @ LAK",
+   "price": "-246",
+   "est": 0.697,
+   "novig": 0.6999,
+   "tier": "Iffy (69.99%)",
+   "ledger_id": "2026-12-12_0266",
+   "reason": "held for goalie: Lankinen (Likely) vs Forsberg (Unconfirmed; LAK on 2nd night of back-to-back) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 70.0%, model 68.8%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely. Pro pick: Dustin Saracini (Covers) has Kings ML and Kings -1.5."
+  },
+  {
+   "bet": "Mitchell Marner over 0.5 points",
+   "game": "VGK @ TOR",
+   "price": "-225",
+   "est": 0.6651,
+   "novig": 0.6632,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0389",
+   "reason": "held for goalie: Hill (Unconfirmed; RotoWire has Hart) vs Stolarz (Confirmed) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 66.3%, model 66.5%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Cutter Gauthier over 0.5 points",
+   "game": "ANA @ BUF",
+   "price": "-220",
+   "est": 0.6306,
+   "novig": 0.6572,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0297",
+   "reason": "held for goalie: Husso (Unconfirmed; RotoWire has Dostal) vs Luukkonen (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 65.7%, model 63.1%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Matthew Tkachuk over 0.5 points",
+   "game": "FLA @ DET",
+   "price": "-217",
+   "est": 0.7054,
+   "novig": 0.6554,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0337",
+   "reason": "held for goalie: Markstrom (Confirmed) vs Gibson (Unconfirmed; DET on 2nd night of back-to-back) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 65.5%, model 73.4%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Logan Cooley over 0.5 points",
+   "game": "UTA @ CHI",
+   "price": "-215",
+   "est": 0.7018,
+   "novig": 0.6529,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0411",
+   "reason": "held for goalie: Vejmelka (Unconfirmed) vs Knight (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 65.3%, model 70.2%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Rasmus Dahlin over 0.5 points",
+   "game": "ANA @ BUF",
+   "price": "-210",
+   "est": 0.6479,
+   "novig": 0.6478,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0315",
+   "reason": "held for goalie: Husso (Unconfirmed; RotoWire has Dostal) vs Luukkonen (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 64.8%, model 64.8%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Alex Laferriere over 0.5 points",
+   "game": "VAN @ LAK",
+   "price": "-205",
+   "est": 0.6243,
+   "novig": 0.6412,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0465",
+   "reason": "held for goalie: Lankinen (Likely) vs Forsberg (Unconfirmed; LAK on 2nd night of back-to-back) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 64.1%, model 62.4%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Aleksander Barkov over 0.5 points",
+   "game": "FLA @ DET",
+   "price": "-201",
+   "est": 0.6481,
+   "novig": 0.6372,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0319",
+   "reason": "held for goalie: Markstrom (Confirmed) vs Gibson (Unconfirmed; DET on 2nd night of back-to-back) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 63.7%, model 64.8%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Zach Benson over 0.5 points",
+   "game": "ANA @ BUF",
+   "price": "-195",
+   "est": 0.6639,
+   "novig": 0.6272,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0317",
+   "reason": "held for goalie: Husso (Unconfirmed; RotoWire has Dostal) vs Luukkonen (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 62.7%, model 66.4%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Sam Reinhart over 0.5 points",
+   "game": "FLA @ DET",
+   "price": "-190",
+   "est": 0.6465,
+   "novig": 0.6237,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0343",
+   "reason": "held for goalie: Markstrom (Confirmed) vs Gibson (Unconfirmed; DET on 2nd night of back-to-back) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 62.4%, model 64.6%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Dylan Guenther over 0.5 points",
+   "game": "UTA @ CHI",
+   "price": "-190",
+   "est": 0.5992,
+   "novig": 0.6237,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0407",
+   "reason": "held for goalie: Vejmelka (Unconfirmed) vs Knight (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 62.4%, model 59.9%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Jack Quinn over 0.5 points",
+   "game": "ANA @ BUF",
+   "price": "-185",
+   "est": 0.6514,
+   "novig": 0.6201,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0299",
+   "reason": "held for goalie: Husso (Unconfirmed; RotoWire has Dostal) vs Luukkonen (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 62.0%, model 65.1%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Brady Tkachuk over 0.5 points",
+   "game": "FLA @ DET",
+   "price": "-185",
+   "est": 0.6584,
+   "novig": 0.6201,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0329",
+   "reason": "held for goalie: Markstrom (Confirmed) vs Gibson (Unconfirmed; DET on 2nd night of back-to-back) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 62.0%, model 65.8%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Nick Schmaltz over 0.5 points",
+   "game": "UTA @ CHI",
+   "price": "-184",
+   "est": 0.667,
+   "novig": 0.617,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0413",
+   "reason": "held for goalie: Vejmelka (Unconfirmed) vs Knight (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 61.7%, model 67.3%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely. Note: Schmaltz returned Dec 10 after missing Nov 12-Dec 9."
+  },
+  {
+   "bet": "Auston Matthews over 0.5 points",
+   "game": "VGK @ TOR",
+   "price": "-185",
+   "est": 0.6652,
+   "novig": 0.6161,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0373",
+   "reason": "held for goalie: Hill (Unconfirmed; RotoWire has Hart) vs Stolarz (Confirmed) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 61.6%, model 66.5%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Beckett Sennecke over 0.5 points",
+   "game": "ANA @ BUF",
+   "price": "-180",
+   "est": 0.6202,
+   "novig": 0.6125,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0295",
+   "reason": "held for goalie: Husso (Unconfirmed; RotoWire has Dostal) vs Luukkonen (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 61.3%, model 62.0%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Leo Carlsson over 0.5 points",
+   "game": "ANA @ BUF",
+   "price": "-180",
+   "est": 0.6076,
+   "novig": 0.6125,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0309",
+   "reason": "held for goalie: Husso (Unconfirmed; RotoWire has Dostal) vs Luukkonen (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 61.3%, model 60.8%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "Mark Stone over 0.5 points",
+   "game": "VGK @ TOR",
+   "price": "-180",
+   "est": 0.6247,
+   "novig": 0.6083,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0387",
+   "reason": "held for goalie: Hill (Unconfirmed; RotoWire has Hart) vs Stolarz (Confirmed) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 60.8%, model 62.5%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely. Note: Stone returned Dec 8 after missing Nov 28-Dec 7."
+  },
+  {
+   "bet": "Kevin Fiala over 0.5 points",
+   "game": "VAN @ LAK",
+   "price": "-173",
+   "est": 0.5508,
+   "novig": 0.6021,
+   "tier": "Iffy",
+   "ledger_id": "2026-12-12_0475",
+   "reason": "held for goalie: Lankinen (Likely) vs Forsberg (Unconfirmed; LAK on 2nd night of back-to-back) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 60.2%, model 55.1%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely."
+  },
+  {
+   "bet": "COL moneyline",
+   "game": "WSH @ COL",
+   "price": "-132",
+   "est": 0.5771,
+   "novig": 0.5578,
+   "tier": "Risky (best in game)",
+   "ledger_id": "2026-12-12_0200",
+   "reason": "held for goalie: Thompson (Unconfirmed) vs Nabokov (Likely) on Daily Faceoff 5:15 PM. Qualifies otherwise (no-vig 55.8%, model 63.5%); the 6:30 PM re-check releases it if the starter is Confirmed/Likely. Pro pick: Todd Cordell and Dustin Saracini (Covers)."
+  },
+  {
+   "bet": "DATA CHECK rows (never bet)",
+   "game": "various",
+   "price": "",
+   "est": null,
+   "reason": "FLA ML -198 (model 57.1 vs 65.3), UTA ML -201 (56.4 vs 65.7), NSH ML -177 (51.8 vs 62.7), EDM@OTT Over 5.5 -111 (59.3 vs 51.2; pro pick Todd Cordell), WSH +1.5 / FLA@DET U6.5 / VAN@LAK O5.5 & U7.5 / WSH@COL U7.5, props: Nylander, Doan, Neighbours, Snuggerud, Kakko, Beniers, Rossi (gap 8+ pts)"
+  },
+  {
+   "bet": "Risky bets in games that already have a 60%+ bet",
+   "game": "various",
+   "price": "",
+   "est": null,
+   "reason": "VGK ML -131 (55.6%; pro Saracini), OTT ML -135 (56.3%), BUF ML -123 (54.0%), Hintz/Heiskanen o0.5 (55%), main totals STL@DAL O5.5 (52.1%), NSH@SEA O6.5 (51.0%), plus 50-60% points overs"
+  },
+  {
+   "bet": "Too short / underdog side / excluded markets",
+   "game": "various",
+   "price": "",
+   "est": null,
+   "reason": "favourite +1.5 lines shorter than -330 (FLA -555, UTA -564, DAL -537, OTT -381, VGK -378, COL -350, NSH -450, LAK -716); underdog +1.5 (ANA, EDM, TOR, DET, CHI, STL, SEA, WSH, VAN) are on the side expected to lose (Nov 28 rule); whole-number main totals (ANA@BUF 7, FLA@DET 6, VGK@TOR 6, UTA@CHI 6, VAN@LAK 6); -1.5/+2.5 lines (pros: VGK -1.5, LAK -1.5), team totals, period markets excluded; alternate totals are not the main line"
+  },
+  {
+   "bet": "WSH @ COL points props",
+   "game": "WSH @ COL",
+   "price": "",
+   "est": null,
+   "reason": "Pinnacle posted no points props for this game at 5:10 PM (assists/shots/goals only)"
+  }
+ ],
  "agent_picks": {
-  "added": [],
   "agent2": [
    {
-    "bet": "CAR +1.5",
-    "game": "NYI @ CAR",
-    "price": "not offered at Pinnacle",
-    "reason": "Carolina 23-4-3 vs 14-11-6 Islanders, Bussi projected",
-    "win_chance": 0.85
+    "game": "VGK @ TOR",
+    "bet": "VGK +1.5",
+    "price": "Pinnacle -378",
+    "win_chance": 0.82,
+    "reason": "Vegas 19-8-6 vs Toronto 11-16-5"
    },
    {
-    "bet": "CAR moneyline",
-    "game": "NYI @ CAR",
-    "price": "Pinnacle -398 (78.9%)",
-    "reason": "Islanders on a back-to-back with Varlamov",
-    "win_chance": 0.72
+    "game": "FLA @ DET",
+    "bet": "FLA +1.5",
+    "price": "Pinnacle -555",
+    "win_chance": 0.8,
+    "reason": "Detroit on back-to-back, Gibson unconfirmed"
    },
    {
-    "bet": "PHI moneyline",
-    "game": "CGY @ PHI",
-    "price": "Pinnacle -197 (65.2%)",
-    "reason": "Calgary on a back-to-back with Cooley",
-    "win_chance": 0.61
+    "game": "VGK @ TOR",
+    "bet": "VGK ML",
+    "price": "Pinnacle -131",
+    "win_chance": 0.66,
+    "reason": "same as VGK +1.5"
    },
    {
-    "bet": "PHI +1.5",
-    "game": "CGY @ PHI",
-    "price": "Pinnacle -543 (83.0%)",
-    "reason": "same angle with a one-goal cushion",
-    "win_chance": 0.74
+    "game": "FLA @ DET",
+    "bet": "FLA ML",
+    "price": "Pinnacle -198",
+    "win_chance": 0.63,
+    "reason": "Markstrom confirmed vs back-to-back Detroit"
    },
    {
-    "bet": "DET +1.5",
-    "game": "NYR @ DET",
-    "price": "Pinnacle -314 (74.2%)",
-    "reason": "Rangers 15-14-2 vs Detroit 10-17-3, Korpisalo likely",
-    "win_chance": 0.68
+    "game": "VGK @ TOR",
+    "bet": "Jack Eichel over 0.5 points",
+    "price": "not offered at 0.5 (P1.5 +150)",
+    "win_chance": 0.66,
+    "reason": "top line vs weak Toronto"
    },
    {
-    "bet": "Sebastian Aho over 0.5 points",
-    "game": "NYI @ CAR",
-    "price": "no Pinnacle 0.5 line (1.5 only)",
-    "reason": "top line and PP1 vs a tired Varlamov",
-    "win_chance": 0.65
+    "game": "EDM @ OTT",
+    "bet": "Connor McDavid over 0.5 points",
+    "price": "not offered at 0.5 (P1.5 +100)",
+    "win_chance": 0.69,
+    "reason": "top line"
    },
    {
-    "bet": "Andrei Svechnikov over 0.5 points",
-    "game": "NYI @ CAR",
-    "price": "no Pinnacle 0.5 line (1.5 only)",
-    "reason": "top line and PP1",
-    "win_chance": 0.62
-   },
-   {
-    "bet": "Macklin Celebrini over 0.5 points",
-    "game": "LAK @ SJS",
-    "price": "no Pinnacle 0.5 line (1.5 only)",
-    "reason": "top-line center, Nedeljkovic confirmed",
-    "win_chance": 0.59
+    "game": "VGK @ TOR",
+    "bet": "Mitchell Marner over 0.5 points",
+    "price": "-225",
+    "win_chance": 0.58,
+    "reason": "second line with Karlsson and Connelly"
    }
   ],
   "agent3": [
    {
-    "bet": "NYR +1.5",
-    "game": "NYR @ DET",
-    "price": "-250 (reference); Pinnacle -246 (69.8%)",
-    "reason": "Detroit also struggling; near-even matchup",
-    "win_chance": 0.71
+    "game": "FLA @ DET",
+    "bet": "FLA ML",
+    "price": "-205 (ref)",
+    "win_chance": 0.64,
+    "reason": "Detroit 2-7-1 last 10, back-to-back"
    },
    {
-    "bet": "PHI moneyline",
-    "game": "CGY @ PHI",
-    "price": "-192 (reference); Pinnacle -197 (65.2%)",
-    "reason": "Calgary on the 2nd night of a back-to-back",
-    "win_chance": 0.65
+    "game": "UTA @ CHI",
+    "bet": "UTA ML",
+    "price": "-220 (ref)",
+    "win_chance": 0.66,
+    "reason": "Chicago without Bedard, Kane, Byram"
    },
    {
-    "bet": "SJS +1.5",
-    "game": "LAK @ SJS",
-    "price": "-220 (reference); Pinnacle -218 (67.2%)",
-    "reason": "LA only about -135 on the moneyline",
-    "win_chance": 0.67
+    "game": "STL @ DAL",
+    "bet": "DAL ML",
+    "price": "-192 (ref)",
+    "win_chance": 0.63,
+    "reason": "7-3 last 10, Oettinger confirmed, Thomas out"
+   },
+   {
+    "game": "VAN @ LAK",
+    "bet": "LAK ML",
+    "price": "-250 (ref)",
+    "win_chance": 0.7,
+    "reason": "Vancouver 6-26-2; wait for Forsberg"
+   },
+   {
+    "game": "FLA @ DET",
+    "bet": "DET +1.5",
+    "price": "-155 (ref)",
+    "win_chance": 0.68,
+    "reason": "(it removed this itself)"
+   },
+   {
+    "game": "WSH @ COL",
+    "bet": "WSH +1.5",
+    "price": "+115 (ref; Pinnacle -199)",
+    "win_chance": 0.65,
+    "reason": "MacKinnon out"
+   },
+   {
+    "game": "STL @ DAL",
+    "bet": "STL +1.5",
+    "price": "-175 (ref; Pinnacle -160)",
+    "win_chance": 0.63,
+    "reason": "cover vs a close Dallas win"
+   },
+   {
+    "game": "EDM @ OTT",
+    "bet": "EDM +1.5",
+    "price": "-200 (ref; Pinnacle -218)",
+    "win_chance": 0.63,
+    "reason": "Edmonton 14-2-2 on the road"
    }
-  ],
-  "agent3_chat": "https://chatgpt.com/c/6b1c75ac-2e48-83ea-abf8-3b821a0a89ca (the 6b11ff43 chat shows 'Context window full'; New chat opened as a continuation)",
-  "fact_checks": {
-   "agent2": "Jarvis PP role mixed (verified on the Hurricanes' projected lineup - Jarvis removed); Blake PP1 in both configurations; Raymond top line; Michkov top line; Kempe top line; Varlamov and Bussi expected.",
-   "agent3": "No scratch or injury on the locked picks. Said Raymond projected on line 2 (not verified: Daily Faceoff and Agent 2 have line 1). Earlier blind-round notes: Bussi vs Kochetkov disputed (Hurricanes' own projection: Bussi), San Jose goalie disputed (Daily Faceoff: Nedeljkovic Confirmed 4:46 PM), Pulock out, Ehlers out (RotoWire), Zibanejad returns."
-  },
-  "joint_picks": [
-   "DET +1.5 -314 (Agents 1 and 2)"
   ],
   "matches": [
-   "DET +1.5 (Agents 1 and 2: full match)",
-   "PHI ML (Agents 2 and 3 both picked it; our DATA CHECK drop)",
-   "Blake/Raymond/Michkov: partial with Agent 2's CAR, DET and PHI picks (same team)"
+   "DAL ML: Agent 3 full match (joint pick)",
+   "Johnston o0.5: Agent 3 partial (DAL ML, same team)",
+   "Marner o0.5: Agent 2 matches our HELD Marner",
+   "LAK ML: Agent 3 matches our HELD LAK ML",
+   "COL ML (held, Risky): no agent; pros Cordell and Saracini"
+  ],
+  "joint_picks": [
+   "DAL moneyline"
   ],
   "original_picks": [
-   "DET +1.5 -314 (Agree 74.2%)",
-   "Seth Jarvis o0.5 pts -230 (Iffy 66.6%)",
-   "Jackson Blake o0.5 pts -205 (Iffy 64.1%)",
-   "Lucas Raymond o0.5 pts -190 (Iffy 62.4%)",
-   "Adrian Kempe o0.5 pts -185 (Iffy 61.6%)",
-   "Matvei Michkov o0.5 pts -154 (Risky 57.4%)",
-   "Parlay: DET +1.5 + Jarvis o0.5 pts (-112)"
+   "Ryan O'Reilly over 0.5 points -230",
+   "DAL moneyline -191",
+   "Wyatt Johnston over 0.5 points -200",
+   "Evan Bouchard over 0.5 points -195",
+   "Roman Josi over 0.5 points -190",
+   "Parlay O'Reilly + DAL ML +119"
   ],
-  "swaps": [
-   {
-    "in": "none (parlay leg: Jackson Blake o0.5 pts)",
-    "out": "Seth Jarvis o0.5 pts (and as parlay leg)",
-    "reason": "Agent 2 flagged Jarvis's PP role; verified on the Hurricanes' projected lineup (PP2, PP1 only when Staal is off)"
-   }
+  "added": [],
+  "swaps": [],
+  "not_carded": [
+   "Agent 2: VGK +1.5 (-378) and FLA +1.5 (-555) shorter than -330; VGK ML 55.6% Risky in a game with 60%+ bets (held); FLA ML DATA CHECK; Eichel/McDavid only offered at 1.5 points",
+   "Agent 3: FLA ML and UTA ML DATA CHECK; DET, WSH, STL, EDM +1.5 are the sides expected to lose (Nov 28 rule; WSH +1.5 also DATA CHECK); LAK ML held for goalie"
   ],
-  "joint_picks_note": "DET +1.5 (Agents 1 and 2) was the joint pick; dropped at 6:30 (price moved to -342)."
+  "fact_checks": [
+   "Agent 3 flagged Daccord (SEA) and Merilainen (VAN); asked for sources it retracted both (Daily Faceoff: Grubauer Likely 1:42 PM, Lankinen Likely 2:22 PM; RotoWire: both Confirmed)",
+   "Agent 3 said Panarin's team did not play tonight - wrong: Panarin is with LA (RotoWire LAK PP1, Pinnacle LAK props)",
+   "Agent 2: Marner on Vegas's 2nd line (NHL.com preview); RotoWire has him on PP1 - held game, re-check at 6:30",
+   "Agent 2: Fiala not seen in its LA lineup excerpt (partial); RotoWire lists Fiala on LAK PP1 - held game, re-check at 6:30",
+   "No verified injury, scratch, goalie or PP problem on the 5 active bets"
+  ],
+  "agent3_chat": "https://chatgpt.com/c/6b1dc7e0-84c4-83ea-b016-2471140f5528 (new chat: the Dec 7 chat 6b11ff43 showed Context window full)"
  },
- "bets": [
-  {
-   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
-   "agent2": "Blind pick: not picked (CAR +1.5, CAR ML, Aho/Svechnikov o0.5) | Match: partial (same team) | Fact check: 2nd line with Hall and Stankoven, PP1 in both configurations - no problem",
-   "agent3": "Blind pick: not picked | Match: no | Fact check: active, PP1 - no problem",
-   "analysts": "none",
-   "bet": "Jackson Blake over 0.5 points",
-   "bet_type": "points_over",
-   "books": {
-    "best": "bet365",
-    "bet365": -190,
-    "bet365_note": "bet365 better (-190 vs -205)",
-    "pinnacle": -205
-   },
-   "breakeven": 0.6721,
-   "date": "2026-12-11",
-   "decimal": 1.4878,
-   "est": 0.5975,
-   "est_high": 0.6412,
-   "est_low": 0.5975,
-   "est_market": 0.6412,
-   "est_model": 0.5975,
-   "est_raw": 0.5975,
-   "ev": -0.1111,
-   "game": "NYI @ CAR",
-   "goalies": "Semyon Varlamov (Confirmed on Daily Faceoff) vs Brandon Bussi (Likely on Daily Faceoff; Confirmed on RotoWire)",
-   "hold": 0.0309,
-   "joint_pick": false,
-   "lane": "Iffy",
-   "ledger_id": "2026-12-11_0149",
-   "lineup_check": "6:30 re-check: RotoWire 6:20 PM: PP1 (Aho, Blake, Jarvis, Gostisbehere, Svechnikov), not injured; Pinnacle unchanged (-205, no-vig 64.1%). Earlier: RotoWire 5:12 PM: PP1; Daily Faceoff lines: 2nd line RW with Hall and Stankoven, PP1. Hurricanes' projected lineup: PP1 in both configurations. Not injured. Season 30 pts in 30 GP (18.1 min). Last 5 (oldest first): Nov 28 1, Nov 30 1, Dec 3 1, Dec 5 2, Dec 8 1. 11 PP points (from game log).",
-   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
-   "objection": "Our model is 4 points under Pinnacle (59.8% vs 64.1%); 2nd line at even strength.",
-   "price": "-205",
-   "rank": 1,
-   "start": "Fri Dec 11, 7:00 PM ET",
-   "start_utc": "2026-12-12T00:00:00Z",
-   "stats_url": "https://www.nhl.com/player/8482809",
-   "status": "active (6:30 PM re-check passed)",
-   "track": {
-    "away": "NYI",
-    "home": "CAR",
-    "line": 0.5,
-    "player": "Jackson Blake",
-    "side": "over",
-    "stat": "P",
-    "type": "player"
-   },
-   "verdict": "Iffy",
-   "why": "Has a point in 9 of his last 10 games and 30 in 30; top power play for a Carolina team expected to score over 4 against a back-to-back Islanders side."
-  },
-  {
-   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
-   "agent2": "Blind pick: not picked (DET +1.5) | Match: partial (same team) | Fact check: top line with Finnie and Copp - no problem",
-   "agent3": "Blind pick: not picked | Match: no | Fact check: says projected on line 2 - not verified (Daily Faceoff and Agent 2 have him on line 1 with Finnie and Copp); PP1 confirmed - kept",
-   "analysts": "none",
-   "bet": "Lucas Raymond over 0.5 points",
-   "bet_type": "points_over",
-   "books": {
-    "best": "bet365",
-    "bet365": -175,
-    "bet365_note": "bet365 better (-175 vs -190)",
-    "pinnacle": -190
-   },
-   "breakeven": 0.6552,
-   "date": "2026-12-11",
-   "decimal": 1.5263,
-   "est": 0.6737,
-   "est_high": 0.6737,
-   "est_low": 0.6237,
-   "est_market": 0.6237,
-   "est_model": 0.6984,
-   "est_raw": 0.6984,
-   "ev": 0.0283,
-   "game": "NYR @ DET",
-   "goalies": "Joonas Korpisalo (Likely on Daily Faceoff; Confirmed on RotoWire) vs Daniil Tarasov (Confirmed on Daily Faceoff)",
-   "hold": 0.0315,
-   "joint_pick": false,
-   "lane": "Iffy",
-   "ledger_id": "2026-12-11_0227",
-   "lineup_check": "6:30 re-check: RotoWire 6:20 PM: PP1 (Arvidsson, DeBrincat, Raymond, Finnie, Seider), not injured; Pinnacle unchanged (-190, no-vig 62.4%). Earlier: RotoWire 5:12 PM: PP1 (Arvidsson, DeBrincat, Raymond, Finnie, Seider); Daily Faceoff lines: 1st line RW with Finnie and Copp, PP1. Not injured. Season 27 pts in 30 GP (19.6 min). Last 5 (oldest first): Nov 28 2, Dec 1 0, Dec 3 0, Dec 5 1, Dec 9 0. 10 PP points (from game log).",
-   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
-   "objection": "Pointless in 3 of his last 4; Detroit has scored only 2.5 a game and lost 5 straight.",
-   "price": "-190",
-   "rank": 2,
-   "start": "Fri Dec 11, 7:00 PM ET",
-   "start_utc": "2026-12-12T00:00:00Z",
-   "stats_url": "https://www.nhl.com/player/8482078",
-   "status": "active (6:30 PM re-check passed)",
-   "track": {
-    "away": "NYR",
-    "home": "DET",
-    "line": 0.5,
-    "player": "Lucas Raymond",
-    "side": "over",
-    "stat": "P",
-    "type": "player"
-   },
-   "verdict": "Iffy",
-   "why": "Detroit's top-line, PP1 winger (27 points in 30) against a banged-up Rangers team with Korpisalo (.894) in goal."
-  },
-  {
-   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
-   "agent2": "Blind pick: not picked | Match: no | Fact check: top line with Panarin and Laferriere, Kuemper projected - no problem",
-   "agent3": "Blind pick: not picked (SJS +1.5) | Match: no | Fact check: top line and PP1 - no problem",
-   "analysts": "none (Todd Cordell, Covers, picks Kempe 3+ shots)",
-   "bet": "Adrian Kempe over 0.5 points",
-   "bet_type": "points_over",
-   "books": {
-    "best": "Pinnacle",
-    "bet365": -210,
-    "bet365_note": "bet365 worse than Pinnacle",
-    "pinnacle": -185
-   },
-   "breakeven": 0.6491,
-   "date": "2026-12-11",
-   "decimal": 1.5405,
-   "est": 0.5888,
-   "est_high": 0.6161,
-   "est_low": 0.5888,
-   "est_market": 0.6161,
-   "est_model": 0.5888,
-   "est_raw": 0.5888,
-   "ev": -0.093,
-   "game": "LAK @ SJS",
-   "goalies": "Darcy Kuemper (Likely on Daily Faceoff; Confirmed on RotoWire) vs Alex Nedeljkovic (Confirmed on Daily Faceoff)",
-   "hold": 0.033,
-   "joint_pick": false,
-   "lane": "Iffy",
-   "ledger_id": "2026-12-11_0355",
-   "lineup_check": "6:30 re-check: RotoWire 6:20 PM: PP1 (Byfield, Panarin, Kempe, Laferriere, Clarke), not injured; Pinnacle unchanged (-185, no-vig 61.6%). Earlier: RotoWire 5:12 PM: PP1 (Byfield, Panarin, Kempe, Laferriere, Clarke); Daily Faceoff lines: 1st line RW with Panarin and Laferriere, PP1. Not injured. Season 20 pts in 27 GP (19.5 min). Last 5 (oldest first): Nov 28 1, Dec 1 1, Dec 3 1, Dec 5 1, Dec 9 1. 10 PP points (from game log).",
-   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
-   "objection": "Our model is 3 points under Pinnacle; only 8 goals this season.",
-   "price": "-185",
-   "rank": 3,
-   "start": "Fri Dec 11, 10:00 PM ET",
-   "start_utc": "2026-12-12T03:00:00Z",
-   "stats_url": "https://www.nhl.com/player/8477960",
-   "status": "active (6:30 PM re-check passed)",
-   "track": {
-    "away": "LAK",
-    "home": "SJS",
-    "line": 0.5,
-    "player": "Adrian Kempe",
-    "side": "over",
-    "stat": "P",
-    "type": "player"
-   },
-   "verdict": "Iffy",
-   "why": "A point in 5 straight games, on the Kings' top line and PP1 with Panarin and Laferriere, against San Jose (3.9 goals allowed a game) and Nedeljkovic (.873)."
-  },
-  {
-   "agent1": "Picked (locked before agent rounds, 5:25 PM ET)",
-   "agent2": "Blind pick: not picked (PHI ML, PHI +1.5) | Match: partial (same team) | Fact check: top line with Konecny and Cates; Woll and Cooley start - no problem",
-   "agent3": "Blind pick: not picked (PHI ML) | Match: partial (same team) | Fact check: top line and PP1 - no problem",
-   "analysts": "Todd Cordell (Covers): Matvei Michkov 1+ points (combo leg)",
-   "bet": "Matvei Michkov over 0.5 points",
-   "bet_type": "points_over",
-   "books": {
-    "best": "Pinnacle",
-    "bet365": -180,
-    "bet365_note": "bet365 worse than Pinnacle",
-    "pinnacle": -154
-   },
-   "breakeven": 0.6063,
-   "date": "2026-12-11",
-   "decimal": 1.6494,
-   "est": 0.6242,
-   "est_high": 0.6242,
-   "est_low": 0.5742,
-   "est_market": 0.5742,
-   "est_model": 0.6441,
-   "est_raw": 0.6441,
-   "ev": 0.0295,
-   "game": "CGY @ PHI",
-   "goalies": "Devin Cooley (Confirmed on Daily Faceoff) vs Joseph Woll (Confirmed on Daily Faceoff)",
-   "hold": 0.0321,
-   "joint_pick": false,
-   "lane": "Risky",
-   "ledger_id": "2026-12-11_0211",
-   "lineup_check": "6:30 re-check: RotoWire 6:20 PM: PP1 (Barkey, Zegras, Michkov, Konecny, Drysdale), not injured; Pinnacle unchanged (-154, no-vig 57.4%). Earlier: RotoWire 5:12 PM: PP1 (Barkey, Zegras, Michkov, Konecny, Drysdale); Daily Faceoff lines: 1st line RW with Konecny and Cates, PP1. Not injured. Season 24 pts in 31 GP (16.3 min). Last 5 (oldest first): Nov 25 0, Nov 30 1, Dec 3 1, Dec 5 1, Dec 8 1. 8 PP points (from game log). Calgary on the 2nd night of a back-to-back.",
-   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
-   "objection": "Risky (57.4%); Philadelphia has lost 5 straight and Pinnacle's PHI moneyline row is a DATA CHECK (our model has PHI at 56.5%, not 65%).",
-   "price": "-154",
-   "rank": 4,
-   "start": "Fri Dec 11, 7:00 PM ET",
-   "start_utc": "2026-12-12T00:00:00Z",
-   "stats_url": "https://www.nhl.com/player/8484387",
-   "status": "active (6:30 PM re-check passed)",
-   "track": {
-    "away": "CGY",
-    "home": "PHI",
-    "line": 0.5,
-    "player": "Matvei Michkov",
-    "side": "over",
-    "stat": "P",
-    "type": "player"
-   },
-   "verdict": "Risky",
-   "why": "Philadelphia's top scorer (14 goals) with a point in 8 of his last 10, on the top line and PP1 against a Calgary team on a back-to-back."
-  }
- ],
- "date": "2026-12-11",
- "dropped": [
-  {
-   "bet": "DET +1.5",
-   "est": 0.7575,
-   "game": "NYR @ DET",
-   "novig": 0.7575,
-   "price": "-342",
-   "tier": "Agree",
-   "ledger_id": "2026-12-11_0049",
-   "reason": "6:30 re-check: Pinnacle moved DET +1.5 from -314 to -342 (decimal 1.29), shorter than the -330 / 1.30 limit (no-vig 75.8%). Goalies unchanged (Korpisalo vs Tarasov). Was rank 1 and the joint pick with Agent 2."
-  },
-  {
-   "bet": "Parlay: DET +1.5 + Jackson Blake over 0.5 points",
-   "est": null,
-   "game": "NYR @ DET / NYI @ CAR",
-   "price": "-104 (draft)",
-   "reason": "6:30 re-check: DET +1.5 leg dropped (-342, under the 1.30 leg minimum), so no parlay tonight. Blake stays as a single."
-  },
-  {
-   "bet": "Seth Jarvis over 0.5 points",
-   "est": 0.6078,
-   "game": "NYI @ CAR",
-   "novig": 0.6661,
-   "price": "-230",
-   "reason": "PP role (flag from Agent 2, verified): the Hurricanes' own projected lineup (nhl.com/hurricanes, Dec 11) has Jarvis on PP2 and only joining PP1 when Staal comes off; RotoWire and Daily Faceoff list him on PP1. Original locked pick (rank 2, parlay leg) - removed from the draft; the 6:30 re-check can restore it if he is confirmed on PP1. 6:30 re-check: RotoWire still lists Jarvis on PP1 (no new confirmation either way); left off the card.",
-   "tier": "Iffy"
-  },
-  {
-   "bet": "PHI moneyline",
-   "est": null,
-   "game": "CGY @ PHI",
-   "price": "-197",
-   "reason": "DATA CHECK: model 56.5% vs Pinnacle 65.2% (Philadelphia 10-17-6, lost 5 straight; Calgary on a back-to-back)"
-  },
-  {
-   "bet": "Travis Konecny over 0.5 points",
-   "est": null,
-   "game": "CGY @ PHI",
-   "price": "-160",
-   "reason": "DATA CHECK: model 67.7% vs Pinnacle 58.3%"
-  },
-  {
-   "bet": "Adam Fox over 0.5 points",
-   "est": null,
-   "game": "NYR @ DET",
-   "price": "-155",
-   "reason": "DATA CHECK: model 67.5% vs Pinnacle 57.4% (Risky anyway; game has 60%+ bets)"
-  },
-  {
-   "bet": "Quinton Byfield over 0.5 points",
-   "est": null,
-   "game": "LAK @ SJS",
-   "price": "-145",
-   "reason": "DATA CHECK: model 46.9% vs Pinnacle 55.4%"
-  },
-  {
-   "bet": "Risky bets in games that already have a 60%+ bet",
-   "est": null,
-   "game": "various",
-   "price": "",
-   "reason": "DET ML -121 (53.5%), LAK ML -132 (55.7%), NYI@CAR Under 6.5 -117 (52.5%), LAK@SJS Over 6.5 -106 (50.0%; pro: Todd Cordell), DeBrincat/Miller/Zibanejad/Arvidsson/Seider o0.5 pts (50-60%), Gostisbehere/Stankoven/Hall/Schaefer o0.5 pts (51-59%), Laferriere/Stenberg (pro: Cordell)/Smith/Fiala o0.5 pts (51-58%)"
-  },
-  {
-   "bet": "Shorter than -330 / underdog sides / whole-number totals / excluded markets",
-   "est": null,
-   "game": "various",
-   "price": "",
-   "reason": "CAR ML -398 and favourite +1.5 lines -353 to -543 (LAK, CAR, PHI); NYR +1.5 -246, SJS +1.5 -218, CGY +1.5 -148 are underdog sides (Nov 28 rule); NYR@DET and CGY@PHI main totals are 6 (whole number); -1.5 puck lines (pros' CAR -1.5, PHI -1.5), team totals, period markets excluded"
-  },
-  {
-   "bet": "Porter Martone props",
-   "est": null,
-   "game": "CGY @ PHI",
-   "price": "",
-   "reason": "OUT per RotoWire; props logged at $0, will grade Void"
-  },
-  {
-   "bet": "Agent picks not carded",
-   "est": null,
-   "game": "various",
-   "price": "",
-   "reason": "Agent 2: CAR +1.5 (not offered at Pinnacle; would be far shorter than -330), CAR ML -398 (too short), PHI +1.5 -543 (too short), PHI ML -197 (DATA CHECK), Aho / Svechnikov / Celebrini o0.5 pts (Pinnacle offers only 1.5-point lines). Agent 3: NYR +1.5 -246 (69.8%) and SJS +1.5 -218 (67.2%) are on the side Pinnacle and our model expect to lose (Nov 28 rule); PHI ML (DATA CHECK)."
-  }
- ],
- "format": "Confidence tiers by Pinnacle no-vig win chance: Agree >= 70% (good to bet), Iffy 60-70% (ok to bet), Risky 50-60% (only as the best bet in a game with nothing at 60%+). Every allowed bet at 60%+ is carded. Joint picks (Agent 1 + another agent) listed first in their tier. Agent and pro picks that pass every hard rule at 50%+ go on the card in their tier.",
- "ledger_note": "574 options priced; 252 written to the ledger (every full-game line incl. alternates and team totals, and every points prop both sides). Not written tonight: 322 shots/assists/goals/saves rows (track-only markets) - too large for this run. Dec 10 ledger rows (1,564) not graded in the ledger tonight; Dec 10 card singles and parlay graded in results.json/stribbot.json.",
- "ledger_rows": 252,
- "lockedAt": "2026-12-11T22:25:00Z",
- "note": "FINAL (6:30 PM re-check done): 4 bets (3 Iffy, 1 Risky) in 4 games. Change at 6:30: DET +1.5 dropped (Pinnacle moved -314 to -342, shorter than -330) and with it the DET +1.5 + Blake parlay. All starters as expected (Varlamov, Bussi, Korpisalo, Tarasov, Cooley, Woll, Kuemper, Nedeljkovic) and all four props players on PP1; props prices unchanged. CGY and NYI on the 2nd night of back-to-backs.",
- "parlay_note": "Parlays are tracked separately from singles. No parlay tonight: the DET +1.5 leg was dropped at the 6:30 re-check.",
- "parlays": [],
- "plan_version": "v2 + confidence tiers",
  "pros": [
   {
-   "date": "2026-12-11 1:20 PM ET",
-   "game": "NYI @ CAR",
-   "line": "Hurricanes -1.5",
-   "market": "puck line",
-   "outlet": "Covers",
-   "pinnacle": "CAR -1.5 -155 / 59.0% (excluded market)",
-   "price_quoted": "-145 (buy to 63%)",
    "pro": "Todd Cordell",
-   "reason": "Carolina 1st in xG share, Islanders 27th and on a back-to-back with Varlamov",
-   "url": "https://www.covers.com/nhl/islanders-vs-hurricanes-prediction-picks-dec-11-2026"
+   "outlet": "Covers",
+   "date": "2026-12-12",
+   "game": "EDM @ OTT",
+   "market": "Total",
+   "line": "Over 5.5",
+   "price_quoted": null,
+   "pinnacle": "-111 (no-vig 51.2%)",
+   "status": "DATA CHECK (model 59.3%) - not carded",
+   "reason": "Two strong teams; expects goals",
+   "url": "https://www.covers.com/nhl/oilers-vs-senators-prediction-picks-dec-12-2026"
   },
   {
-   "date": "2026-12-11 1:20 PM ET",
-   "game": "NYI @ CAR",
-   "line": "Logan Stankoven 3+ shots; Sean Walker 2+ shots",
-   "market": "player props",
-   "outlet": "Covers",
-   "pinnacle": "Stankoven o2.5 shots -130 / 54.4%; Walker o1.5 shots -150 / 57.6% (track only)",
-   "price_quoted": "play to 56% / 37%",
    "pro": "Todd Cordell",
-   "reason": "combo legs",
-   "url": "https://www.covers.com/nhl/islanders-vs-hurricanes-prediction-picks-dec-11-2026"
+   "outlet": "Covers",
+   "date": "2026-12-12",
+   "game": "WSH @ COL",
+   "market": "Moneyline",
+   "line": "Avalanche",
+   "price_quoted": null,
+   "pinnacle": "-132 (no-vig 55.8%)",
+   "status": "Risky, held for goalie (Thompson Unconfirmed)",
+   "reason": "Colorado strong at home even without MacKinnon",
+   "url": "https://www.covers.com/nhl/capitals-vs-avalanche-prediction-picks-dec-12-2026"
   },
   {
-   "date": "2026-12-11 12:35 PM ET",
-   "game": "CGY @ PHI",
-   "line": "Flyers -1.5; Travis Konecny 1+ assists; Matvei Michkov 1+ points",
-   "market": "puck line / props",
-   "outlet": "Covers",
-   "pinnacle": "PHI -1.5 +131 (excluded); Konecny o0.5 A +107 / 44.6% (track); Michkov o0.5 pts -154 / 57.4% (ON CARD, Risky)",
-   "price_quoted": "-1.5 to 44%; Konecny buy to 51%",
    "pro": "Todd Cordell",
-   "reason": "Calgary 28th in xG differential, on a back-to-back vs a rested team",
-   "url": "https://www.covers.com/nhl/flames-vs-flyers-prediction-picks-dec-11-2026"
-  },
-  {
-   "date": "2026-12-11 3:00 PM ET",
-   "game": "LAK @ SJS",
-   "line": "Over 6.5; Adrian Kempe 3+ shots; Ivar Stenberg 1+ points",
-   "market": "total / props",
    "outlet": "Covers",
-   "pinnacle": "Over 6.5 -106 / 50.0% (Risky in a game with a 60%+ bet, not carded); Kempe o2.5 shots -114 / 50.0% (track); Stenberg o0.5 pts -131 / 53.4% (Risky, not carded)",
-   "price_quoted": "Over buy to 54%; Kempe buy to 39%",
-   "pro": "Todd Cordell",
-   "reason": "Kempe 3+ shots in 11 of 13 vs teams under .500",
-   "url": "https://www.covers.com/nhl/kings-vs-sharks-prediction-picks-dec-11-2026"
+   "date": "2026-12-12",
+   "game": "WSH @ COL",
+   "market": "Player shots",
+   "line": "Cale Makar Over 2.5 shots",
+   "price_quoted": null,
+   "pinnacle": "-142",
+   "status": "track shelf (shots not a card market)",
+   "reason": "Shot volume up with MacKinnon out",
+   "url": "https://www.covers.com/nhl/capitals-vs-avalanche-prediction-picks-dec-12-2026"
   },
   {
-   "date": "2026-12-11 12:15 PM ET",
-   "game": "NYR @ DET",
-   "line": "Rangers ML; Adam Fox 1+ assists; Marco Kasper 2+ shots",
-   "market": "moneyline / props",
+   "pro": "Covers props (Luc LeBlanc article)",
    "outlet": "Covers",
-   "pinnacle": "NYR ML +109 / 46.5% (below 50%); Fox o0.5 A -129 / 53.1% (track); Kasper not offered",
-   "price_quoted": "n/a",
-   "pro": "Luc LeBlanc",
-   "reason": "Fox has an assist in 57% of road games since 2024-25",
-   "url": "https://www.covers.com/nhl/rangers-vs-red-wings-prediction-picks-dec-11-2026"
+   "date": "2026-12-12",
+   "game": "EDM @ OTT / VGK @ TOR / VAN @ LAK",
+   "market": "Player props",
+   "line": "Bouchard 1+ assists, Marner 1+ assists, Panarin 2+ points",
+   "price_quoted": null,
+   "pinnacle": "Bouchard A o0.5 -130, Marner A o0.5 -164, Panarin P o1.5 +126",
+   "status": "track shelf (assists and 1.5-point lines are not card markets)",
+   "reason": "Assist/PP production",
+   "url": "https://www.covers.com/nhl/player-prop-picks-dec-12-2026"
   },
   {
-   "date": "2026-12-11",
-   "game": "-",
-   "line": "-",
-   "market": "-",
-   "outlet": "various",
-   "pinnacle": "-",
-   "price_quoted": "-",
+   "pro": "Dustin Saracini",
+   "outlet": "Covers",
+   "date": "2026-12-12",
+   "game": "all 13",
+   "market": "Moneylines",
+   "line": "NJD, CBJ, TBL, MIN, ANA, VGK, EDM, FLA, UTA, DAL, COL, LAK, NSH",
+   "price_quoted": null,
+   "pinnacle": "DAL -191 carded; LAK/COL held for goalie; VGK Risky (game has 60%+ bets); FLA/UTA/NSH DATA CHECK; ANA/EDM underdogs under 50%",
+   "status": "DAL ML matches our pick",
+   "reason": "Form/defence (DAL); fade Canucks (LAK); DET on back-to-back (FLA)",
+   "url": "https://www.covers.com/nhl/moneyline-picks-dec-12-2026"
+  },
+  {
+   "pro": "Dustin Saracini",
+   "outlet": "Covers",
+   "date": "2026-12-12",
+   "game": "VGK @ TOR / VAN @ LAK",
+   "market": "Puck line",
+   "line": "Golden Knights -1.5, Kings -1.5",
+   "price_quoted": null,
+   "pinnacle": "VGK -1.5 +182, LAK -1.5 +104",
+   "status": "excluded market (-1.5)",
+   "reason": "Toronto struggling; Vancouver worst xG differential",
+   "url": "https://www.covers.com/nhl/golden-knights-vs-maple-leafs-prediction-picks-dec-12-2026"
+  },
+  {
    "pro": "Neil Parker (Covers), Gary Pearson (SBR), Michael Leboff (Action Network), Dimers, TheSpread",
-   "reason": "No Dec 11, 2026 NHL picks found: the Covers NHL picks page lists only Cordell and LeBlanc today; web search showed no Dec 11, 2026 pages for the others (not opened)",
+   "outlet": "various",
+   "date": "2026-12-12",
+   "game": "",
+   "market": "",
+   "line": "",
+   "price_quoted": null,
+   "pinnacle": "",
+   "status": "no Dec 12 picks found in time (web search index had no Dec 12 pages; Covers hub had none from Parker)",
+   "reason": "",
    "url": ""
   }
  ],
- "ranking": "Pinnacle no-vig win chance, highest first (joint picks first within a tier)",
- "scanned": "4 games (NYR@DET, CGY@PHI, NYI@CAR at 7:00 PM ET; LAK@SJS 10:00 PM ET). Pinnacle snapshot 5:06 PM ET from the pinnacle.ca data feed (guest.api.arcadia, league 1456): moneylines, all puck lines, all totals, team totals and all player props (points, assists, shots, goals, saves) both sides. 574 priced options logged; period markets not logged (excluded as stakes). 6:30 re-check: Pinnacle game pages re-read 6:20 PM ET for every carded bet.",
- "status": "final (6:30 PM re-check done)",
- "track_shelf": [
-  "FRIENDS (bet365, not Steve's Pinnacle bet): Shayne Gostisbehere over 0.5 assists -105 at bet365 vs Pinnacle -128 (no-vig 52.8% x 1.95 = 1.031).",
-  "FRIENDS (bet365): Tyler Toffoli over 0.5 assists +250 at bet365 vs Pinnacle +190 (no-vig 30.3% x 3.50 = 1.059).",
-  "FRIENDS (bet365): Alex DeBrincat over 0.5 assists +150 at bet365 vs Pinnacle +122 (no-vig 41.2% x 2.50 = 1.031).",
-  "bet365 read 5:14-5:20 PM ET: game lines, alternate puck lines, alternate totals, and the Points, Assists and Shots tabs (overs). No game-line, points or shots flags. NYR@DET shots column did not parse.",
-  "Points unders, shots, assists, goals, saves and team totals are logged at $0 (track only)."
- ],
- "updatedAt": "2026-12-11T23:25:00Z",
- "joint_picks": [],
- "recheckAt": "2026-12-11T23:20:00Z"
+ "joint_picks": [
+  "DAL moneyline (Agent 1 + Agent 3; pro: Dustin Saracini)"
+ ]
 }

@@ -1708,5 +1708,45 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-11",
+  "game": "NYI @ CAR",
+  "bet": "Jackson Blake over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-11",
+  "game": "NYR @ DET",
+  "bet": "Lucas Raymond over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-11",
+  "game": "LAK @ SJS",
+  "bet": "Adrian Kempe over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-11",
+  "game": "CGY @ PHI",
+  "bet": "Matvei Michkov over 0.5 points",
+  "price": "-154",
+  "decimal": 1.6494,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Risky"
  }
 ]
