@@ -1,12 +1,12 @@
 {
  "date": "2026-12-12",
  "scanned": "9 evening games (ANA@BUF, VGK@TOR, EDM@OTT, FLA@DET, UTA@CHI 7:00 PM ET; STL@DAL 8:00; WSH@COL 9:00; VAN@LAK, NSH@SEA 10:00). Pinnacle snapshot 5:10 PM ET read from the pinnacle.ca game pages (#all and Player Props tabs): moneylines, all puck lines, all totals, team totals and all player props (points, assists, shots, goals) both sides; 486 game-line and points options priced. Period markets not logged (excluded). Afternoon games (NJD@BOS, MTL@CBJ, PIT@TBL, WPG@MIN) already started.",
- "ledger_rows": 486,
+ "ledger_rows": 39,
  "format": "Confidence tiers by Pinnacle no-vig win chance: Agree >= 70% (good to bet), Iffy 60-70% (ok to bet), Risky 50-60% (only as the best bet in a game with nothing at 60%+). Every allowed bet at 60%+ is carded. Joint picks (Agent 1 + another agent) listed first in their tier. Agent and pro picks that pass every hard rule at 50%+ go on the card in their tier.",
  "ranking": "Pinnacle no-vig win chance, highest first (joint picks first within a tier)",
  "plan_version": "v2 + confidence tiers",
  "status": "draft (6:30 PM re-check pending)",
- "note": "DRAFT: 5 Iffy bets in 3 games, led by the JOINT PICK Dallas ML (Agent 1 + Agent 3; pro Dustin Saracini). 21 more qualifiers (incl. BUF +1.5 74.7% Agree, LAK ML 69.99%) are HELD for goalies: Daily Faceoff still lists a starter Unconfirmed in ANA@BUF (Husso), VGK@TOR (Hill), FLA@DET (Gibson), UTA@CHI (Vejmelka), WSH@COL (Thompson), VAN@LAK (Forsberg). The 6:30 PM re-check releases them if starters are Confirmed/Likely. DET and LAK are on the 2nd night of back-to-backs. Ledger: game lines and points props written; shots/assists/goals not logged tonight.",
+ "note": "DRAFT: 5 Iffy bets in 3 games, led by the JOINT PICK Dallas ML (Agent 1 + Agent 3; pro Dustin Saracini). 21 more qualifiers (incl. BUF +1.5 74.7% Agree, LAK ML 69.99%) are HELD for goalies: Daily Faceoff still lists a starter Unconfirmed in ANA@BUF (Husso), VGK@TOR (Hill), FLA@DET (Gibson), UTA@CHI (Vejmelka), WSH@COL (Thompson), VAN@LAK (Forsberg). The 6:30 PM re-check releases them if starters are Confirmed/Likely. DET and LAK are on the 2nd night of back-to-backs.",
  "updatedAt": "2026-12-12T22:21:07Z",
  "lockedAt": "2026-12-12T22:16:00Z",
  "bets": [
@@ -818,5 +818,6 @@
  ],
  "joint_picks": [
   "DAL moneyline (Agent 1 + Agent 3; pro: Dustin Saracini)"
- ]
+ ],
+ "ledger_note": "486 options priced (all game lines incl. alternates and team totals, all points 0.5 props both sides); 39 written to the ledger tonight: the 5 carded bets, the 21 held qualifiers and every row an agent or pro picked. The other 447 priced rows and all shots/assists/goals props were not written (too large for this run). Dec 11 ledger rows not graded in the ledger tonight; Dec 11 card singles graded in results.json/stribbot.json."
 }
