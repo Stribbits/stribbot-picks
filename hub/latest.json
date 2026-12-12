@@ -1,6 +1,6 @@
 {
-  "version": "1.1.23",
-  "file": "StribHub-1.1.23.zip",
-  "sha256": "d5eb4bb2c1987a142e6724fceb90df6adf783043245f2cf6dc0b2d8c1d90bfe3",
-  "notes": "Colour themes now cover StribBet, StribMeme and StribCro."
+  "version": "1.1.24",
+  "file": "StribHub-1.1.24.zip",
+  "sha256": "b6a0c6645316ddde09ff05366f31c9b0d6d61f5579967caa4271599eaedb5590",
+  "notes": "No more extra StribBet window; sidebar fits the tab names at any size and font."
 }
