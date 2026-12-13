@@ -1748,5 +1748,95 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "Risky"
+ },
+ {
+  "date": "2026-12-12",
+  "game": "STL @ DAL",
+  "bet": "DAL moneyline",
+  "price": "-191",
+  "decimal": 1.5236,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-12",
+  "game": "NSH @ SEA",
+  "bet": "Ryan O'Reilly over 0.5 points",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-12",
+  "game": "FLA @ DET",
+  "bet": "Matthew Tkachuk over 0.5 points",
+  "price": "-217",
+  "decimal": 1.4608,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-12",
+  "game": "FLA @ DET",
+  "bet": "Aleksander Barkov over 0.5 points",
+  "price": "-201",
+  "decimal": 1.4975,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-12",
+  "game": "STL @ DAL",
+  "bet": "Wyatt Johnston over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-12",
+  "game": "EDM @ OTT",
+  "bet": "Evan Bouchard over 0.5 points",
+  "price": "-194",
+  "decimal": 1.5155,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-12",
+  "game": "NSH @ SEA",
+  "bet": "Roman Josi over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-12",
+  "game": "FLA @ DET",
+  "bet": "Sam Reinhart over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-12",
+  "game": "FLA @ DET",
+  "bet": "Brady Tkachuk over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
  }
 ]

@@ -82,21 +82,21 @@
  {
   "date": "2026-12-12",
   "game": "EDM @ OTT",
-  "bet": "Evan Bouchard over 0.5 points",
-  "price": "-195",
-  "decimal": 1.5128,
+  "bet": "Evan Bouchard over 0.5 assists",
+  "price": "-130",
+  "decimal": 1.7692,
   "stake": 7,
-  "result": "Pending",
+  "result": "Win",
   "placedAt": "2026-12-12T22:35:00Z"
  },
  {
   "date": "2026-12-12",
   "game": "EDM @ OTT",
-  "bet": "Evan Bouchard over 0.5 assists",
-  "price": "-130",
-  "decimal": 1.7692,
+  "bet": "Evan Bouchard over 0.5 points",
+  "price": "-194",
+  "decimal": 1.5155,
   "stake": 7,
-  "result": "Pending",
+  "result": "Win",
   "placedAt": "2026-12-12T22:35:00Z"
  }
 ]
