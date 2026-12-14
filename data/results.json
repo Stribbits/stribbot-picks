@@ -1738,5 +1738,55 @@
   "date": "2026-12-12",
   "bet": "Parlay: O'Reilly o0.5 pts + DAL ML",
   "result": "Loss"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "TOR +1.5",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "TBL +1.5",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "Cutter Gauthier over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "Beckett Sennecke over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "Zach Werenski over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "Adam Fox over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "J.T. Miller over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "Mika Zibanejad over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "Leo Carlsson over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-13",
+  "bet": "Jimmy Snuggerud over 0.5 points",
+  "result": "Win"
  }
 ]

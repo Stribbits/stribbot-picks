@@ -106,7 +106,7 @@
   "price": "-203",
   "decimal": 1.4929,
   "stake": 7,
-  "result": "Pending",
+  "result": "Win",
   "placedAt": "2026-12-14T01:46:00Z"
  },
  {
@@ -116,7 +116,7 @@
   "price": "-134",
   "decimal": 1.746,
   "stake": 5,
-  "result": "Pending",
+  "result": "Win",
   "placedAt": "2026-12-14T01:46:00Z"
  }
 ]

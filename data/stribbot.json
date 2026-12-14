@@ -1838,5 +1838,105 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "ANA @ TOR",
+  "bet": "TOR +1.5",
+  "price": "-327",
+  "decimal": 1.3058,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "TBL @ STL",
+  "bet": "TBL +1.5",
+  "price": "-315",
+  "decimal": 1.3175,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "ANA @ TOR",
+  "bet": "Cutter Gauthier over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "ANA @ TOR",
+  "bet": "Beckett Sennecke over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "CBJ @ NYR",
+  "bet": "Zach Werenski over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "CBJ @ NYR",
+  "bet": "Adam Fox over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "CBJ @ NYR",
+  "bet": "J.T. Miller over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "CBJ @ NYR",
+  "bet": "Mika Zibanejad over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "ANA @ TOR",
+  "bet": "Leo Carlsson over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-13",
+  "game": "TBL @ STL",
+  "bet": "Jimmy Snuggerud over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
  }
 ]
