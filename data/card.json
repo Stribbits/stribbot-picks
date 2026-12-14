@@ -5,9 +5,9 @@
  "format": "Confidence tiers by Pinnacle no-vig win chance: Agree >= 70% (good to bet), Iffy 60-70% (ok to bet), Risky 50-60% (only as the best bet in a game with nothing at 60%+). Every allowed bet at 60%+ is carded. Joint picks (Agent 1 + another agent) listed first in their tier. Agent and pro picks that pass every hard rule at 50%+ go on the card in their tier.",
  "ranking": "Pinnacle no-vig win chance, highest first (joint picks first within a tier)",
  "plan_version": "v2 + confidence tiers",
- "status": "partial re-check (ANA @ TOR released 6:55 PM; TBL @ STL held for goalie)",
- "note": "UPDATED 6:55 PM: ANA @ TOR released after Daily Faceoff listed Husso Likely for Anaheim (not Dostal) and Bobrovsky Confirmed: TOR +1.5 -327 (Agree, JOINT PICK with Agent 2), Gauthier -215 (Iffy, JOINT PICK), Sennecke -200, Carlsson -180. CBJ @ NYR (started 6:00): Werenski, Fox, Miller, Zibanejad (Iffy). TBL @ STL still held: Hildeby Unconfirmed (Binnington Confirmed); TBL +1.5 -331 (75.2%) and Snuggerud -180 wait.",
- "updatedAt": "2026-12-13T23:57:00Z",
+ "status": "final (re-checks done: ANA @ TOR released 6:55 PM, TBL @ STL released 7:35 PM)",
+ "note": "FINAL: 10 bets in 3 games. Agree: TBL +1.5 -315 and TOR +1.5 -327 (both JOINT PICKS with Agent 2). Iffy: Gauthier -215 (JOINT PICK), Sennecke -200, Werenski -200 (pro: LeBlanc), Fox -195, Miller -195, Zibanejad -190, Snuggerud -180, Carlsson -180. Goalies: Anaheim switched to Husso (Likely 6:44 PM); Tampa Hildeby Confirmed 7:31 PM. No parlay (no qualifying pair in games that had not started).",
+ "updatedAt": "2026-12-14T00:37:00Z",
  "lockedAt": "2026-12-13T22:09:39Z",
  "bets": [
   {
@@ -59,7 +59,55 @@
    "ledger_id": "2026-12-13_0023"
   },
   {
+   "date": "2026-12-13",
+   "game": "TBL @ STL",
+   "start": "Sun Dec 13, 8:00 PM ET",
+   "start_utc": "2026-12-14T01:00:00Z",
+   "goalies": "Dennis Hildeby (Confirmed on Daily Faceoff 7:31 PM) vs Jordan Binnington (Confirmed on Daily Faceoff 6:45 PM)",
+   "status": "active (released at 7:35 PM re-check)",
+   "agent1": "Picked at 5:09 PM ET, held for goalie; released at 7:35 PM re-check",
    "rank": 2,
+   "bet": "TBL +1.5",
+   "bet_type": "puck_line_plus1.5",
+   "lane": "Agree",
+   "price": "-315",
+   "decimal": 1.3175,
+   "breakeven": 0.759,
+   "est": 0.7244,
+   "est_raw": 0.6796,
+   "est_model": 0.6796,
+   "est_market": 0.7424,
+   "est_low": 0.6796,
+   "est_high": 0.7424,
+   "ev": -0.0219,
+   "hold": 0.0166,
+   "method": "game line: power no-vig; Poisson goal model shown as note, est=no-vig+clip(.25*gap,\u00b1.02)",
+   "verdict": "Agree",
+   "joint_pick": true,
+   "agent2": "Blind pick: picked it (blind, 79%) | Match: yes (JOINT PICK) | Fact check: no problem",
+   "agent3": "Blind pick: STL +1.5 (the other side) | Match: no",
+   "analysts": "partial: Luc LeBlanc (Covers) has Lightning ML",
+   "objection": "Market moved toward St. Louis since 5 PM (TBL ML -119 -> -112); our goal model has it at 68.0% and leans St. Louis to win; Tampa without Kucherov, Cirelli and Hagel; both teams on a back-to-back.",
+   "why": "Tampa wins or loses by one with Hildeby against Binnington (.852) and a St. Louis team that lost 8-4 last night; covers on any Tampa win or any one-goal loss.",
+   "lineup_check": "Released 7:35 PM: Hildeby Confirmed 7:31 PM, Binnington Confirmed 6:45 PM. Pinnacle -315/+251 at 7:35 PM (was -330 at 5 PM). RotoWire: Point, Guentzel, Goncalves, Mikheyev, Carlson on PP1.",
+   "stats_url": "https://www.nhl.com/gamecenter/tbl-vs-stl/2026/12/13/2026020530",
+   "books": {
+    "pinnacle": -315,
+    "bet365": null,
+    "best": "pinnacle",
+    "bet365_note": "bet365 not read for alt lines"
+   },
+   "track": {
+    "type": "spread",
+    "away": "TBL",
+    "home": "STL",
+    "team": "TBL",
+    "line": 1.5
+   },
+   "ledger_id": "2026-12-13_0038"
+  },
+  {
+   "rank": 3,
    "date": "2026-12-13",
    "game": "ANA @ TOR",
    "start": "Sun Dec 13, 7:00 PM ET",
@@ -109,7 +157,7 @@
    "ledger_id": "2026-12-13_0029"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "date": "2026-12-13",
    "game": "ANA @ TOR",
    "start": "Sun Dec 13, 7:00 PM ET",
@@ -159,7 +207,7 @@
    "ledger_id": "2026-12-13_0030"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "date": "2026-12-13",
    "game": "CBJ @ NYR",
    "start": "Sun Dec 13, 6:00 PM ET",
@@ -209,7 +257,7 @@
    "ledger_id": "2026-12-13_0009"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "date": "2026-12-13",
    "game": "CBJ @ NYR",
    "start": "Sun Dec 13, 6:00 PM ET",
@@ -259,7 +307,7 @@
    "ledger_id": "2026-12-13_0010"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "date": "2026-12-13",
    "game": "CBJ @ NYR",
    "start": "Sun Dec 13, 6:00 PM ET",
@@ -309,7 +357,7 @@
    "ledger_id": "2026-12-13_0011"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "date": "2026-12-13",
    "game": "CBJ @ NYR",
    "start": "Sun Dec 13, 6:00 PM ET",
@@ -359,7 +407,7 @@
    "ledger_id": "2026-12-13_0012"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "date": "2026-12-13",
    "game": "ANA @ TOR",
    "start": "Sun Dec 13, 7:00 PM ET",
@@ -407,6 +455,56 @@
     "side": "over"
    },
    "ledger_id": "2026-12-13_0031"
+  },
+  {
+   "date": "2026-12-13",
+   "game": "TBL @ STL",
+   "start": "Sun Dec 13, 8:00 PM ET",
+   "start_utc": "2026-12-14T01:00:00Z",
+   "goalies": "Dennis Hildeby (Confirmed on Daily Faceoff 7:31 PM) vs Jordan Binnington (Confirmed on Daily Faceoff 6:45 PM)",
+   "status": "active (released at 7:35 PM re-check)",
+   "agent1": "Picked at 5:09 PM ET, held for goalie; released at 7:35 PM re-check",
+   "rank": 10,
+   "bet": "Jimmy Snuggerud over 0.5 points",
+   "bet_type": "points_over",
+   "lane": "Iffy",
+   "price": "-180",
+   "decimal": 1.5556,
+   "breakeven": 0.6429,
+   "est": 0.556,
+   "est_raw": 0.556,
+   "est_model": 0.556,
+   "est_market": 0.6083,
+   "est_low": 0.556,
+   "est_high": 0.6083,
+   "ev": -0.0537,
+   "hold": 0.0346,
+   "method": "points: power no-vig + blended Poisson scaled to team total, est=no-vig+min(gap,.05)",
+   "verdict": "Iffy",
+   "joint_pick": false,
+   "agent2": "Blind pick: not picked | Match: no",
+   "agent3": "Blind pick: not picked (STL +1.5 same team: partial) | Match: partial | Fact check: first line, PP1 - clear",
+   "analysts": "none",
+   "objection": "Our model has him at only 55.6% vs Pinnacle 60.8% (gap 5.2 pts); St. Louis on the 2nd night of a back-to-back.",
+   "why": "St. Louis' top-line, PP1 winger with 15 points in his last 10 (3 last night), facing Tampa backup Hildeby (.864).",
+   "lineup_check": "RotoWire 7:35 PM: top line, PP1 (with McTavish, Neighbours, Broberg, Buchnevich); not injured; Robert Thomas no longer on the injury list. Last 5 (oldest first): Dec 4 3, Dec 6 0, Dec 8 2, Dec 10 0, Dec 12 3. Last season 51 in 70.",
+   "stats_url": "https://www.nhl.com/player/8483516",
+   "books": {
+    "pinnacle": -180,
+    "bet365": -155,
+    "best": "bet365",
+    "bet365_note": "bet365 better (-155 vs -180)"
+   },
+   "track": {
+    "type": "player",
+    "away": "TBL",
+    "home": "STL",
+    "player": "Jimmy Snuggerud",
+    "stat": "P",
+    "line": 0.5,
+    "side": "over"
+   },
+   "ledger_id": "2026-12-13_0045"
   }
  ],
  "parlays": [],
@@ -431,26 +529,6 @@
   }
  ],
  "dropped": [
-  {
-   "bet": "TBL +1.5",
-   "game": "TBL @ STL",
-   "price": "-330",
-   "est": 0.7332,
-   "novig": 0.7511,
-   "tier": "Agree",
-   "reason": "STILL HELD at 6:55 PM re-check: Hildeby still Unconfirmed on Daily Faceoff (Binnington Confirmed 6:45 PM). Prices unchanged (TBL +1.5 -331, Snuggerud -180). Re-checked again before 8:00. | held for goalie: Hildeby and Binnington both Unconfirmed on Daily Faceoff (5:07 PM; RotoWire Expected). Qualifies otherwise (no-vig 75.1%, Agree). Objection: our goal model has TBL +1.5 at 68.0% and leans St. Louis to win (52.9%) vs Pinnacle TBL 53.2%; Tampa without Kucherov, Cirelli and Hagel (RotoWire); both teams on a back-to-back.",
-   "ledger_id": "2026-12-13_0038"
-  },
-  {
-   "bet": "Jimmy Snuggerud over 0.5 points",
-   "game": "TBL @ STL",
-   "price": "-180",
-   "est": 0.556,
-   "novig": 0.6083,
-   "tier": "Iffy",
-   "reason": "STILL HELD at 6:55 PM re-check: Hildeby still Unconfirmed on Daily Faceoff (Binnington Confirmed 6:45 PM). Prices unchanged (TBL +1.5 -331, Snuggerud -180). Re-checked again before 8:00. | held for goalie (Hildeby/Binnington Unconfirmed). Qualifies otherwise (no-vig 60.8%; model only 55.6%); Robert Thomas DTD (RotoWire) - check at 6:30.",
-   "ledger_id": "2026-12-13_0045"
-  },
   {
    "bet": "Brayden Point over 0.5 points",
    "game": "TBL @ STL",
@@ -578,6 +656,7 @@
    "Agent 3 STL +1.5 is the other side of our held TBL +1.5"
   ],
   "joint_picks": [
+   "TBL +1.5 (Agent 1 + Agent 2)",
    "TOR +1.5 (Agent 1 + Agent 2)",
    "Cutter Gauthier over 0.5 points (Agent 1 + Agent 2)"
   ],
@@ -695,15 +774,17 @@
   }
  ],
  "joint_picks": [
+  "TBL +1.5 (Agent 1 + Agent 2)",
   "TOR +1.5 (Agent 1 + Agent 2)",
   "Cutter Gauthier over 0.5 points (Agent 1 + Agent 2)"
  ],
  "recheck": {
-  "at": "2026-12-13T23:56:00Z",
+  "at": "2026-12-14T00:36:00Z",
   "requested_by": "Steve in chat (late-games re-run)",
   "changes": [
    "ANA @ TOR released: Anaheim starter changed to Ville Husso (Likely, Daily Faceoff 6:44 PM) from the expected Dostal; Bobrovsky Confirmed. Carded TOR +1.5 -327 (Agree, joint pick), Gauthier -215 (Iffy, joint pick), Sennecke -200, Carlsson -180.",
-   "TBL @ STL still held: Binnington Confirmed 6:45 PM, Hildeby Unconfirmed."
+   "TBL @ STL still held: Binnington Confirmed 6:45 PM, Hildeby Unconfirmed.",
+   "TBL @ STL released 7:35 PM: Hildeby Confirmed 7:31 PM; Pinnacle TBL +1.5 -315 (was -330), TBL ML -112 (was -119); Snuggerud -180 unchanged; Thomas off RotoWire injury list."
   ],
   "prices_source": "pinnacle.ca game pages 6:43 and 6:56 PM",
   "goalies_source": "Daily Faceoff 6:43 and 6:55 PM",
