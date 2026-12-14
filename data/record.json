@@ -103,9 +103,9 @@
   "date": "2026-12-13",
   "game": "ANA @ TOR",
   "bet": "Anaheim +1.5 (OT incl)",
-  "price": "-204",
-  "decimal": 1.4902,
-  "stake": 5,
+  "price": "-203",
+  "decimal": 1.4929,
+  "stake": 7,
   "result": "Pending",
   "placedAt": "2026-12-14T01:46:00Z"
  },
@@ -113,8 +113,8 @@
   "date": "2026-12-13",
   "game": "TBL @ STL",
   "bet": "Tampa Bay moneyline",
-  "price": "-112",
-  "decimal": 1.8929,
+  "price": "-134",
+  "decimal": 1.746,
   "stake": 5,
   "result": "Pending",
   "placedAt": "2026-12-14T01:46:00Z"
