@@ -118,5 +118,15 @@
   "stake": 5,
   "result": "Win",
   "placedAt": "2026-12-14T01:46:00Z"
+ },
+ {
+  "date": "2026-12-14",
+  "game": "VAN @ SJ + FLA @ PHI",
+  "bet": "2-leg parlay: San Jose +1.5 & Florida +1.5 (OT incl)",
+  "price": "-187",
+  "decimal": 1.536,
+  "stake": 5,
+  "result": "Win",
+  "placedAt": "2026-12-14T23:55:00Z"
  }
 ]
