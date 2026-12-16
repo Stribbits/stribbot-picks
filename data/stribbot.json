@@ -2058,5 +2058,235 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "LAK @ DET",
+  "bet": "LAK +1.5",
+  "price": "-282",
+  "decimal": 1.3546,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "CAR @ CBJ",
+  "bet": "CAR ML",
+  "price": "-255",
+  "decimal": 1.3922,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "WPG @ STL",
+  "bet": "STL +1.5",
+  "price": "-295",
+  "decimal": 1.339,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "NYR @ NJD",
+  "bet": "NJD ML",
+  "price": "-235",
+  "decimal": 1.4255,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "SEA @ NSH",
+  "bet": "NSH ML",
+  "price": "-209",
+  "decimal": 1.4785,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "LAK @ DET",
+  "bet": "Artemi Panarin over 0.5 points",
+  "price": "-214",
+  "decimal": 1.4673,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "TOR @ MIN",
+  "bet": "MIN ML",
+  "price": "-173",
+  "decimal": 1.578,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "TOR @ MIN",
+  "bet": "Auston Matthews over 0.5 points",
+  "price": "-186",
+  "decimal": 1.5376,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "SEA @ NSH",
+  "bet": "Ryan O'Reilly over 0.5 points",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "WSH @ DAL",
+  "bet": "Jason Robertson over 0.5 points",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "CGY @ BUF",
+  "bet": "Rasmus Dahlin over 0.5 points",
+  "price": "-213",
+  "decimal": 1.4695,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "SEA @ NSH",
+  "bet": "Roman Josi over 0.5 points",
+  "price": "-213",
+  "decimal": 1.4695,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "CAR @ CBJ",
+  "bet": "Sebastian Aho over 0.5 points",
+  "price": "-210",
+  "decimal": 1.4762,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "LAK @ DET",
+  "bet": "Lucas Raymond over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "TOR @ MIN",
+  "bet": "Joel Eriksson Ek over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "WPG @ STL",
+  "bet": "Jimmy Snuggerud over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "FLA @ BOS",
+  "bet": "Sam Reinhart over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "NYR @ NJD",
+  "bet": "Nico Hischier over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "WSH @ DAL",
+  "bet": "Wyatt Johnston over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "LAK @ DET",
+  "bet": "Alex DeBrincat over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "CAR @ CBJ",
+  "bet": "Jackson Blake over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "CGY @ BUF",
+  "bet": "Jack Quinn over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-15",
+  "game": "SEA @ NSH",
+  "bet": "Over 5.5",
+  "price": "-166",
+  "decimal": 1.6024,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
  }
 ]
