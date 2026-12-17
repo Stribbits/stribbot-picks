@@ -2288,5 +2288,85 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-16",
+  "game": "NYI @ COL",
+  "bet": "COL ML",
+  "price": "-258",
+  "decimal": 1.3876,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-16",
+  "game": "VAN @ ANA",
+  "bet": "ANA ML",
+  "price": "-237",
+  "decimal": 1.4219,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-16",
+  "game": "NYI @ COL",
+  "bet": "Cale Makar over 0.5 points",
+  "price": "-235",
+  "decimal": 1.4255,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-16",
+  "game": "VAN @ ANA",
+  "bet": "Beckett Sennecke over 0.5 points",
+  "price": "-245",
+  "decimal": 1.4082,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-16",
+  "game": "NYI @ COL",
+  "bet": "Martin Necas over 0.5 points",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-16",
+  "game": "VAN @ ANA",
+  "bet": "Mikael Granlund over 0.5 points",
+  "price": "-220",
+  "decimal": 1.4545,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-16",
+  "game": "VAN @ ANA",
+  "bet": "Jackson LaCombe over 0.5 points",
+  "price": "-211",
+  "decimal": 1.4739,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-16",
+  "game": "NYR @ PHI",
+  "bet": "PHI ML",
+  "price": "-155",
+  "decimal": 1.6452,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Risky"
  }
 ]
