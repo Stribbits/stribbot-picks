@@ -1,12 +1,12 @@
 {
  "date": "2026-12-17",
- "scanned": "Pinnacle.ca game pages pulled 2026-12-17 22:13 UTC (5:13 PM ET): 8 games, money line, puck lines incl. alternates, totals incl. alternates, team totals, 3rd-period lines and all player props (points, assists, shots, goals; no saves props were listed). 1st/2nd period markets showed no prices.",
+ "scanned": "8 games, 1,160 Pinnacle options priced (pulled 5:13 PM ET)",
  "ledger_rows": 1160,
  "format": "Confidence tiers by Pinnacle no-vig win chance: Agree (70%+, good to bet), Iffy (60-70%, ok to bet), Risky (50-60%, only as the best bet in a game with nothing at 60%+). Every allowed bet at 60%+ is carded. Joint picks (Agent 1 plus Agent 2 and/or 3) are listed first within their tier. Pros checked every run (Covers: Cordell, Parker, Saracini, Allen, Wilson; SBR, Action Network, Dimers, TheSpread searched).",
  "ranking": "Tier, then joint pick first, then Pinnacle no-vig win chance (highest first).",
  "plan_version": "v2 + confidence tiers",
  "status": "draft (6:30 PM re-check pending)",
- "note": "8-game Thursday slate. Draft card: 21 singles (5 Agree, 16 Iffy) from 5 games, plus 1 parlay. Joint picks: EDM +1.5 (Agent 2), TBL ML (Agents 2 and 3), CAR ML and WSH ML (Agent 3). 3 games held for goalies until the 6:30 PM re-check (SEA @ CBJ: Grubauer; STL @ BOS: Hofer; TOR @ NJD: Stolarz, all not confirmed on Daily Faceoff). No team is on a back-to-back. Kucherov (TBL) is day-to-day with no Pinnacle props; Vasilevskiy out (Hildeby starts). Pastrnak (BOS) status conflicts (Covers: out; bet365 lists his points prop) - check at 6:30. PP-time splits API not used; PP roles from RotoWire and game-log PP points.",
+ "note": "8-game Thursday slate. Draft card: 21 singles (5 Agree, 16 Iffy) from 5 games, plus 1 parlay. Joint picks: EDM +1.5 (Agent 2), TBL ML (Agents 2 and 3), CAR ML and WSH ML (Agent 3). 3 games held for goalies until the 6:30 PM re-check (SEA @ CBJ: Grubauer; STL @ BOS: Hofer; TOR @ NJD: Stolarz, all not confirmed on Daily Faceoff). No team is on a back-to-back. Kucherov (TBL) is day-to-day with no Pinnacle props; Vasilevskiy out (Hildeby starts). Pastrnak (BOS) status conflicts (Covers: out; bet365 lists his points prop) - check at 6:30. PP-time splits API not used; PP roles from RotoWire and game-log PP points. DATA CHECK: 24 allowed-market rows at 50%+ no-vig (41 allowed rows, 196 rows overall) are flagged and never bet (the 5:30 push said 33 - corrected here).",
  "updatedAt": "2026-12-17T22:27:08Z",
  "bets": [
   {
