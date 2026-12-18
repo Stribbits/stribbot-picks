@@ -2368,5 +2368,225 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Risky"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "DAL @ EDM",
+  "bet": "Edmonton Oilers +1.5 (OT incl)",
+  "price": "-310",
+  "decimal": 1.3226,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "LAK @ PIT",
+  "bet": "Pittsburgh Penguins +1.5 (OT incl)",
+  "price": "-299",
+  "decimal": 1.3344,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "LAK @ PIT",
+  "bet": "Under 7.5 goals (LAK @ PIT, OT incl)",
+  "price": "-289",
+  "decimal": 1.346,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CGY @ TBL",
+  "bet": "Under 7.5 goals (CGY @ TBL, OT incl)",
+  "price": "-280",
+  "decimal": 1.3571,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CAR @ UTA",
+  "bet": "Under 7.5 goals (CAR @ UTA, OT incl)",
+  "price": "-258",
+  "decimal": 1.3876,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CGY @ TBL",
+  "bet": "Tampa Bay Lightning moneyline",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CAR @ UTA",
+  "bet": "Carolina Hurricanes moneyline",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "DET @ WSH",
+  "bet": "Washington Capitals moneyline",
+  "price": "-173",
+  "decimal": 1.578,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CGY @ TBL",
+  "bet": "Brayden Point over 0.5 points",
+  "price": "-244",
+  "decimal": 1.4098,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "LAK @ PIT",
+  "bet": "Artemi Panarin over 0.5 points",
+  "price": "-228",
+  "decimal": 1.4386,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CAR @ UTA",
+  "bet": "Sebastian Aho over 0.5 points",
+  "price": "-225",
+  "decimal": 1.4444,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CAR @ UTA",
+  "bet": "Clayton Keller over 0.5 points",
+  "price": "-216",
+  "decimal": 1.463,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "DAL @ EDM",
+  "bet": "Mikko Rantanen over 0.5 points",
+  "price": "-210",
+  "decimal": 1.4762,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "DET @ WSH",
+  "bet": "Cole Hutson over 0.5 points",
+  "price": "-204",
+  "decimal": 1.4902,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "DAL @ EDM",
+  "bet": "Jason Robertson over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CAR @ UTA",
+  "bet": "Over 5.5 goals (CAR @ UTA, OT incl)",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "DAL @ EDM",
+  "bet": "Evan Bouchard over 0.5 points",
+  "price": "-184",
+  "decimal": 1.5435,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CAR @ UTA",
+  "bet": "Jackson Blake over 0.5 points",
+  "price": "-182",
+  "decimal": 1.5495,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CAR @ UTA",
+  "bet": "Logan Cooley over 0.5 points",
+  "price": "-179",
+  "decimal": 1.5587,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "LAK @ PIT",
+  "bet": "Sidney Crosby over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "CGY @ TBL",
+  "bet": "Over 5.5 goals (CGY @ TBL, OT incl)",
+  "price": "-167",
+  "decimal": 1.5988,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-17",
+  "game": "STL @ BOS",
+  "bet": "Pavel Zacha over 0.5 points",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
  }
 ]
