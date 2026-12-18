@@ -155,6 +155,12 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 .place .statbtn { margin-left: auto; display: inline-flex; align-items: center; text-decoration: none; font-size: .9rem; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); padding: 7px 12px; }
 .place .statbtn:hover { border-color: var(--accent); }
 .place .statbtn.openbtn { margin-left: 0; }
+.place .statbtn.openbtn.pin { border-color: var(--accent); font-weight: 600; }
+.place label.stake { font-size: 1rem; font-weight: 600; color: var(--ink); }
+.place label.stake input { width: 84px; font-size: 1.1rem; font-weight: 700; }
+.place .copybtn { font-size: .85rem; padding: 6px 10px; }
+.place .placed b { font-family: var(--f-num); font-size: 1.05rem; color: var(--ink); }
+.legs li .legopen { display: inline; margin-left: 6px; font-size: .76rem; color: var(--accent); }
 /* Live tracker */
 .trkbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 0 0 10px; }
 .pipmsg { font-size: .8rem; color: var(--muted); }
@@ -292,6 +298,17 @@ const resOf = (b) => b.result !== 'Pending' ? b.result : (official.get(okey(b.da
 window.stribbotOfficial = official;
 const profitOf = (b) => b.result === 'Win' ? b.stake * (b.decimal - 1) : b.result === 'Loss' ? -b.stake : 0;
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const PIN_LEAGUE = 'https://www.pinnacle.com/en/hockey/nhl/matchups/';
+const HUBOPEN = new URLSearchParams(location.search).has('hubopen');
+const BASE_TITLE = document.title;
+let hubOpenTimer = null;
+const pinSite = (url) => { let site = 'ca'; try { site = localStorage.getItem('stribbot-pinsite') || 'ca'; } catch (e) {} return url.replace(/^https:\/\/(www\.)?pinnacle\.(ca|com)\//, 'https://www.pinnacle.' + (site === 'com' ? 'com' : 'ca') + '/'); };
+const safeBookUrl = (url) => url && /^https:\/\/(www\.)?(pinnacle\.com|pinnacle\.ca|on\.bet365\.ca)\//.test(url) ? url : null;
+function openOutside(ev, url) { if (!HUBOPEN || !url) return; ev.preventDefault(); clearTimeout(hubOpenTimer); document.title = 'StribOpen ' + Date.now().toString(36) + ' ' + url; hubOpenTimer = setTimeout(() => { document.title = BASE_TITLE; }, 1500); }
+function extLink(cls, text, getUrl, title) { const a = el('a', cls, text); a.href = getUrl(); a.target = '_blank'; a.rel = 'noopener noreferrer'; a.referrerPolicy = 'no-referrer'; if (title) a.title = title; a.addEventListener('click', (ev) => { const u = getUrl(); if (!u) { ev.preventDefault(); return; } a.href = u; openOutside(ev, u); }); return a; }
+async function copyText(text) { try { await navigator.clipboard.writeText(text); return true; } catch (e) { const t = el('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.append(t); t.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e2) {} t.remove(); return ok; } }
+const stakeNum = (v) => { const n = Math.round((parseFloat(v) || 0) * 100) / 100; return n > 0 ? String(n) : ''; };
+function copyBtn(getText, what) { const b = el('button', 'copybtn', 'Copy'); b.type = 'button'; b.title = 'Copy the ' + what + ' to paste on the book'; b.addEventListener('click', async () => { const t = getText(); if (!t) { b.textContent = 'No stake'; setTimeout(() => { b.textContent = 'Copy'; }, 1200); return; } const ok = await copyText(t); b.textContent = ok ? 'Copied ' + t : 'Copy failed'; setTimeout(() => { b.textContent = 'Copy'; }, 1400); }); return b; }
 const KEY = 'stribbot-my-bets';
 const loadLocal = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } };
 const saveLocal = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} };
@@ -671,20 +688,23 @@ function renderBoard() {
 function placeRow(r, betName, game, done) {
 const pl = el('div', 'place');
 const statBtn = () => { if (!r.stats_url) return null; const a = el('a', 'statbtn', 'Stat line'); a.href = r.stats_url; a.target = '_blank'; a.rel = 'noopener'; a.title = 'Open the stats behind this bet on NHL.com'; return a; };
-if (done) { pl.append(el('span', 'placed', `Tracking $${done.stake.toFixed(2)}${priceOf(done.price).book ? ' on ' + priceOf(done.price).book : ''} · ${done.result === 'Pending' ? 'pending' : done.result.toLowerCase()}`)); const sb0 = statBtn(); if (sb0) pl.append(sb0); return pl; }
+const pinUrl = () => { const raw = safeBookUrl((r.books || {}).pinnacle_url || r.pinnacle_url) || PIN_LEAGUE; return safeBookUrl(pinSite(raw)); };
+const pinExact = !!safeBookUrl((r.books || {}).pinnacle_url || r.pinnacle_url) && ((r.books || {}).pinnacle_url || r.pinnacle_url) !== PIN_LEAGUE;
+const pinBtn = () => extLink('statbtn openbtn pin', 'Open on Pinnacle', pinUrl, pinExact ? 'Open this game on Pinnacle (links only: you place the bet yourself)' : 'Open the NHL page on Pinnacle (this game\'s link was not found)');
+if (done) { const sp = el('span', 'placed'); sp.append(document.createTextNode('Tracking '), el('b', '', '$' + done.stake.toFixed(2)), document.createTextNode(`${priceOf(done.price).book ? ' on ' + priceOf(done.price).book : ''} · ${done.result === 'Pending' ? 'pending' : done.result.toLowerCase()}`)); pl.append(sp, copyBtn(() => stakeNum(done.stake), 'stake')); if (done.result === 'Pending') pl.append(pinBtn()); const sb0 = statBtn(); if (sb0) pl.append(sb0); return pl; }
 const bk = r.books || {};
 const okey2 = 'stribbot-odds|' + card.date + '|' + betName + '|' + (game || '');
 let ov = {}; try { ov = JSON.parse(localStorage.getItem(okey2) || '{}') || {}; } catch (e) { ov = {}; }
 const opts = [['PIN', bk.pinnacle || r.price], ['B365', bk.bet365 || null]].map(([k, p]) => { const q = (ov[k] && parseOdds(ov[k])) ? ov[k] : p; return { k, orig: p, p: q, o: q ? parseOdds(q) : null }; });
 const mineOdds = (x) => x.p && x.p !== x.orig;
-const lab = el('label'); lab.append(document.createTextNode('$'));
+const lab = el('label', 'stake'); lab.append(document.createTextNode('Stake $'));
 const inp = el('input'); inp.type = 'number'; inp.min = '1'; inp.step = '0.5'; inp.value = '5'; inp.setAttribute('aria-label', 'Stake for ' + betName); lab.append(inp);
 const pays = el('span', 'pays');
 const upd = () => { const s = parseFloat(inp.value) || 0; pays.textContent = opts.filter(x => x.o).map(x => `${BOOKS[x.k]}${mineOdds(x) ? ' (your odds)' : ''} wins ${money(s * (x.o.decimal - 1))}`).join(' · '); };
 inp.addEventListener('input', upd);
-pl.append(lab);
+pl.append(lab, copyBtn(() => stakeNum(inp.value), 'stake'));
 const btns = {};
-const bookUrl = (k) => { let url = k === 'PIN' ? (bk.pinnacle_url || r.pinnacle_url) : (bk.bet365_url || r.bet365_url); if (!url) return null; if (k === 'PIN') { let site = 'ca'; try { site = localStorage.getItem('stribbot-pinsite') || 'ca'; } catch (e) {} url = url.replace(/^https:\/\/(www\.)?pinnacle\.(ca|com)\//, 'https://www.pinnacle.' + (site === 'com' ? 'com' : 'ca') + '/'); } return /^https:\/\/(www\.)?(pinnacle\.com|pinnacle\.ca|on\.bet365\.ca)\//.test(url) ? url : null; };
+const bookUrl = (k) => k === 'PIN' ? pinUrl() : safeBookUrl(bk.bet365_url || r.bet365_url);
 const setBtn = (x) => { const btn = btns[x.k]; btn.replaceChildren(document.createTextNode('Place on ' + BOOKS[x.k]), el('b', '', x.p || '—')); btn.disabled = !x.o; btn.title = !x.o ? BOOKS[x.k] + ' does not have this price' : (mineOdds(x) ? 'Your adjusted odds (card: ' + (x.orig || 'none') + ')' : ''); btn.classList.toggle('adjusted', !!mineOdds(x)); };
 opts.forEach(x => {
 const btn = el('button', 'bookbtn' + ((bk.best || 'pinnacle') === (x.k === 'PIN' ? 'pinnacle' : 'bet365') && x.o ? ' primary' : ''));
@@ -693,7 +713,7 @@ btn.addEventListener('click', () => { const s = parseFloat(inp.value); if (!(s >
 save(mine.concat([{ id: newId(), date: card.date, game, bet: betName, price: x.o.price + '|' + x.k, decimal: Math.round(x.o.decimal * 1000) / 1000, stake: Math.round(s * 100) / 100, result: 'Pending', placedAt: new Date().toISOString() }]));
 renderAll(); });
 pl.append(btn);
-if (bookUrl(x.k)) { const op = el('a', 'statbtn openbtn', 'Open on ' + BOOKS[x.k]); op.href = bookUrl(x.k); op.target = '_blank'; op.rel = 'noopener noreferrer'; op.referrerPolicy = 'no-referrer'; op.title = 'Open this game on ' + BOOKS[x.k] + ' without tracking a bet'; op.addEventListener('click', () => { const u = bookUrl(x.k); if (u) op.href = u; }); pl.append(op); }
+if (x.k === 'PIN') pl.append(pinBtn()); else if (bookUrl(x.k)) pl.append(extLink('statbtn openbtn', 'Open on ' + BOOKS[x.k], () => bookUrl(x.k), 'Open this game on ' + BOOKS[x.k] + ' without tracking a bet'));
 });
 const adj = el('button', 'adjbtn', 'Adjust odds'); adj.type = 'button'; adj.title = 'Change the odds for yourself only (saved on this device)';
 const box = el('div', 'adjbox'); box.hidden = true;
@@ -965,7 +985,7 @@ left.append(el('div', 'rank', String(r.rank)));
 const t = el('div'); t.append(el('div', 'title', r.legs.length + '-leg parlay'), el('div', 'note', 'Every leg must win')); left.append(t);
 top.append(left, el('span', 'pill v-Fun', 'Parlay')); a.append(top);
 const ul = el('ul', 'legs');
-r.legs.forEach(l => { const li = el('li'); const d = el('div'); d.append(document.createTextNode(l.bet), el('span', '', l.game + ' · ' + l.start + (l.bet365 ? ' · bet365 ' + l.bet365 : ''))); li.append(d, el('b', '', l.price)); ul.append(li); });
+r.legs.forEach(l => { const li = el('li'); const d = el('div'); const single = (card.bets || []).find(b => b.game === l.game && b.bet === l.bet); const raw = safeBookUrl(l.pinnacle_url) || safeBookUrl(single && single.pinnacle_url) || PIN_LEAGUE; const meta = el('span', '', l.game + ' · ' + l.start + (l.bet365 ? ' · bet365 ' + l.bet365 : '')); meta.append(extLink('legopen', 'Open on Pinnacle', () => safeBookUrl(pinSite(raw)), raw === PIN_LEAGUE ? 'Open the NHL page on Pinnacle' : 'Open this game on Pinnacle')); d.append(document.createTextNode(l.bet), meta); li.append(d, el('b', '', l.price)); ul.append(li); });
 a.append(ul);
 const figs = el('div', 'figs');
 const f = (lab, val) => { const d = el('div'); d.append(el('b', '', val), el('span', 'label', lab)); return d; };
