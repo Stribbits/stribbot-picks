@@ -1,6 +1,6 @@
 {
-  "version": "1.1.26",
-  "file": "StribHub-1.1.26.zip",
-  "sha256": "e47f2315697dcb680438677b6a551b16be2362e14bc98a62afb27d64c14d1fe0",
-  "notes": "Wicked tab: Discord-style reports with forum link, reporter files, status, preview, images/video, Copy and Check now. StribBet: Open on Pinnacle button and stake Copy on every bet."
+  "version": "1.1.27",
+  "file": "StribHub-1.1.27.zip",
+  "sha256": "ce5ed8a7b5d31eaab7a17439136c07ebb18e2906b7822dda7af8683662f0bf70",
+  "notes": "Wicked tab: Done button on each ticket removes it from your list."
 }
