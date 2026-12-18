@@ -1,6 +1,6 @@
 {
-  "version": "1.1.25",
-  "file": "StribHub-1.1.25.zip",
-  "sha256": "9065c5fe4b03bc4e7e4693c0631b61039590607f0c0cc166158220adb8f0f18f",
-  "notes": "New Wicked tab (admins only): daily No Rest for the Wicked report, New and Already reported, with source links."
+  "version": "1.1.26",
+  "file": "StribHub-1.1.26.zip",
+  "sha256": "e47f2315697dcb680438677b6a551b16be2362e14bc98a62afb27d64c14d1fe0",
+  "notes": "Wicked tab: Discord-style reports with forum link, reporter files, status, preview, images/video, Copy and Check now. StribBet: Open on Pinnacle button and stake Copy on every bet."
 }
