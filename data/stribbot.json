@@ -2588,5 +2588,215 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NSH @ NYR",
+  "bet": "Nashville Predators +1.5 (OT incl)",
+  "price": "-315",
+  "decimal": 1.3175,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NSH @ NYR",
+  "bet": "Under 7.5 goals (NSH @ NYR, OT incl)",
+  "price": "-304",
+  "decimal": 1.3289,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "MTL @ BUF",
+  "bet": "Under 7.5 goals (MTL @ BUF, OT incl)",
+  "price": "-269",
+  "decimal": 1.3717,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "MTL @ BUF",
+  "bet": "Nick Suzuki over 0.5 points",
+  "price": "-212",
+  "decimal": 1.4717,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NSH @ NYR",
+  "bet": "Mika Zibanejad over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NYI @ VGK",
+  "bet": "Mitchell Marner over 0.5 points",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NYI @ VGK",
+  "bet": "Mark Stone over 0.5 points",
+  "price": "-225",
+  "decimal": 1.4444,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NSH @ NYR",
+  "bet": "Filip Forsberg over 0.5 points",
+  "price": "-212",
+  "decimal": 1.4717,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "MTL @ BUF",
+  "bet": "Rasmus Dahlin over 0.5 points",
+  "price": "-206",
+  "decimal": 1.4854,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "ANA @ MIN",
+  "bet": "Joel Eriksson Ek over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "MTL @ BUF",
+  "bet": "Cole Caufield over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "ANA @ MIN",
+  "bet": "Cutter Gauthier over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "ANA @ MIN",
+  "bet": "Minnesota Wild moneyline",
+  "price": "-179",
+  "decimal": 1.5587,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NSH @ NYR",
+  "bet": "Roman Josi over 0.5 points",
+  "price": "-191",
+  "decimal": 1.5236,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NSH @ NYR",
+  "bet": "J.T. Miller over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NSH @ NYR",
+  "bet": "Adam Fox over 0.5 points",
+  "price": "-188",
+  "decimal": 1.5319,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "MTL @ BUF",
+  "bet": "Over 5.5 goals (MTL @ BUF, OT incl)",
+  "price": "-174",
+  "decimal": 1.5747,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NSH @ NYR",
+  "bet": "Ryan O'Reilly over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NSH @ NYR",
+  "bet": "Steven Stamkos over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "NYI @ VGK",
+  "bet": "Vegas Golden Knights moneyline",
+  "price": "-165",
+  "decimal": 1.6061,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-18",
+  "game": "DET @ PHI",
+  "bet": "Lucas Raymond over 0.5 points",
+  "price": "-167",
+  "decimal": 1.5988,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Risky"
  }
 ]
