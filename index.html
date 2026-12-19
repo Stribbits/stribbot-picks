@@ -258,7 +258,7 @@ body.pip .tlegs { font-size: .76rem; }
 
 <section aria-labelledby="stand-h">
 <h2 id="stand-h">Standings</h2>
-<p class="note" id="stand-note">Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card's MONEY singles, and on all card singles (MONEY + WINS), since the new plan started on Nov 15.</p>
+<p class="note" id="stand-note">Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card's Agree singles, and on all card singles (Agree, Iffy, Risky), since the standings were reset on Dec 18, 2026 (profit carried over).</p>
 <div class="stand" id="stand"><div class="empty">Loading standings…</div></div>
 <div class="stand-tools" id="stand-tools"></div>
 </section>
@@ -460,11 +460,13 @@ let stribbotHist = [];
 fetch('data/stribbot.json?t=' + Date.now()).then(r => r.ok ? r.json() : []).catch(() => []).then(l => { stribbotHist = Array.isArray(l) ? l : []; renderStandings(); });
 function stribbotBets() {
 const list = stribbotHist.slice(); const seen = new Set(list.map(b => okey(b.date, b.bet)));
-if (card && card.date >= '2026-11-15') (card.bets || []).forEach(r => { if (!['MONEY', 'WINS'].includes(r.verdict) || seen.has(okey(card.date, r.bet))) return; list.push({ date: card.date, game: r.game, bet: r.bet, price: r.price, decimal: r.decimal, stake: 5, result: official.get(okey(card.date, r.bet)) || 'Pending', verdict: r.verdict }); });
+if (card && card.date >= '2026-11-15') (card.bets || []).forEach(r => { if (!SINGLE_V.includes(r.verdict) || seen.has(okey(card.date, r.bet))) return; list.push({ date: card.date, game: r.game, bet: r.bet, price: r.price, decimal: r.decimal, stake: 5, result: official.get(okey(card.date, r.bet)) || 'Pending', verdict: r.verdict }); });
 return list;
 }
+const MONEY_V = ['MONEY', 'Agree'], SINGLE_V = ['MONEY', 'WINS', 'Agree', 'Iffy', 'Risky'];
+const RESET = { at: '2026-12-18T05:00:00.000Z', day: '2026-12-18', carry: { wKsiZV8WjeZ0KV24li4RssO76Zr1: 46.73, VpFVwKUTtqbmj6RIk21YDfD7ZGG2: 34.61 } };
 const STAND_ADMINS = ['wKsiZV8WjeZ0KV24li4RssO76Zr1', 'YLcurkv4diYhygymGGDYcp1meEs2'];
-const STAND_NOTE = 'Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card\'s MONEY singles, and on all card singles (MONEY + WINS)';
+const STAND_NOTE = 'Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card\'s Agree singles, and on all card singles (Agree, Iffy, Risky)';
 function standingsSince() {
   let since = '';
   STAND_ADMINS.forEach(a => { const v = players[a] && players[a].standingsResetAt; if (typeof v === 'string' && v > since) since = v; });
@@ -477,10 +479,11 @@ async function setStandingsReset(value) {
     await fs.setDoc(fs.doc(db, 'players', user.uid), { standingsResetAt: value, updatedAt: new Date().toISOString() }, { merge: true });
   } catch (e) { $('stand-tools').append(el('span', '', 'Could not save the reset (' + e.code + ').')); }
 }
-function renderStandTools(since) {
+function renderStandTools(since, hard) {
   const box = $('stand-tools');
   const kids = [];
-  if (since) kids.push(el('span', '', 'Standings reset ' + sinceLabel(since) + '. Only bets placed after that count.'));
+  if (hard) kids.push(el('span', '', 'Standings reset Dec 18, 2026. Wins and losses count from the Dec 18 card on; profit carried over.'));
+  else if (since) kids.push(el('span', '', 'Standings reset ' + sinceLabel(since) + '. Only bets placed after that count.'));
   if (user && STAND_ADMINS.includes(user.uid)) {
     const reset = el('button', '', 'Reset standings');
     reset.addEventListener('click', () => {
@@ -488,7 +491,7 @@ function renderStandTools(since) {
       setStandingsReset(new Date().toISOString());
     });
     kids.push(reset);
-    if (since) {
+    if (since && !hard) {
       const undo = el('button', 'x', 'Undo reset');
       undo.addEventListener('click', () => {
         STAND_ADMINS.forEach(a => { if (players[a]) players[a].standingsResetAt = null; });
@@ -502,32 +505,37 @@ function renderStandTools(since) {
 function renderStandings() {
 renderNight();
   const box = $('stand');
-  const since = standingsSince();
-  $('stand-note').textContent = STAND_NOTE + (since ? ', since the standings were reset on ' + sinceLabel(since) + '.' : ', since the new plan started on Nov 15.');
-  renderStandTools(since);
+  const adminSince = standingsSince();
+  const hard = !adminSince || adminSince < RESET.at;
+  const since = hard ? RESET.at : adminSince;
+  $('stand-note').textContent = STAND_NOTE + (hard ? ', since the standings were reset on Dec 18, 2026 (profit carried over).' : ', since the standings were reset on ' + sinceLabel(since) + '.');
+  renderStandTools(since, hard);
   if (!db) { box.replaceChildren(el('div', 'empty', 'Standings are unavailable right now.')); return; }
   const by = {};
-  allBets.filter(b0 => !since || String(b0.placedAt || '') > since).forEach(b0 => { const b = { ...b0, result: resOf(b0) }; (by[b.uid] = by[b.uid] || []).push(b); });
-  let rows = Object.keys({ ...by, ...players }).filter(uid => (by[uid] || []).length).map(uid => {
+  allBets.filter(b0 => hard ? String(b0.date || '') >= RESET.day : String(b0.placedAt || '') > since).forEach(b0 => { const b = { ...b0, result: resOf(b0) }; (by[b.uid] = by[b.uid] || []).push(b); });
+  const carryOf = (uid) => hard ? (RESET.carry[uid] || 0) : 0;
+  let rows = Object.keys({ ...by, ...players }).filter(uid => (by[uid] || []).length || carryOf(uid)).map(uid => {
     const list = by[uid] || []; const t = tally(list);
     const okc = (c) => c && isFinite(c.start) && isFinite(c.now);
     let cs = user && uid === user.uid ? getCustom() : (players[uid] && okc(players[uid].customStats) ? players[uid].customStats : null);
     if (cs && since && !(String(cs.updatedAt || '') > since)) cs = null;
+    t.pl += carryOf(uid);
     const row = { uid, name: (players[uid] && players[uid].name) || 'Player', ...t, roi: t.staked ? t.pl / t.staked : 0, wins: list.filter(b => b.result === 'Win').length, losses: list.filter(b => b.result === 'Loss').length };
     if (cs) { const c = customPL(cs, list); row.tracked = t.pl; row.pl = c.pl; row.roi = cs.start ? row.pl / cs.start : 0; row.cs = cs; row.csx = c; }
     return row;
   });
   let sinceDay = '', sameDay = false;
-  if (since) {
+  if (hard) sinceDay = RESET.day, sameDay = true;
+  else if (since) {
     const d = new Date(since);
     sinceDay = d.toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
     sameDay = Number(d.toLocaleString('en-US', { timeZone: 'America/New_York', hour: 'numeric', hour12: false })) < 12;
   }
   const sb = stribbotBets().filter(b => !sinceDay || (sameDay ? String(b.date || '') >= sinceDay : String(b.date || '') > sinceDay));
   const botRowOf = (uid, name, list, tip) => { const t = tally(list); return { uid, bot: true, name, tip, ...t, roi: t.staked ? t.pl / t.staked : 0, wins: list.filter(b => b.result === 'Win').length, losses: list.filter(b => b.result === 'Loss').length }; };
-  if (sb.length) {
-    rows.push(botRowOf('stribbot-agreed', 'Stribbot (Money lane)', sb.filter(b => b.verdict === 'MONEY'), 'Every MONEY single on the card since ' + (since ? 'the reset' : 'Nov 15') + ' (no money bet)'));
-    rows.push(botRowOf('stribbot-all', 'Stribbot (All singles)', sb, 'Every MONEY and WINS single on the card since ' + (since ? 'the reset' : 'Nov 15') + ' (no money bet)'));
+  {
+    rows.push(botRowOf('stribbot-agreed', 'Stribbot (Money lane)', sb.filter(b => MONEY_V.includes(b.verdict)), 'Every MONEY / Agree single on the card since the reset (no money bet)'));
+    rows.push(botRowOf('stribbot-all', 'Stribbot (All singles)', sb.filter(b => SINGLE_V.includes(b.verdict)), 'Every single on the card (Agree, Iffy, Risky) since the reset (no money bet)'));
   }
   rows.sort((a, b) => (b.pl - a.pl) || (b.roi - a.roi) || a.name.localeCompare(b.name));
   if (!rows.length) { box.replaceChildren(el('div', 'empty', since ? 'The standings were just reset. Settled bets placed from now on will show here.' : 'No one has logged a bet yet. Sign in and place one to start the table.')); return; }
