@@ -258,7 +258,7 @@ body.pip .tlegs { font-size: .76rem; }
 
 <section aria-labelledby="stand-h">
 <h2 id="stand-h">Standings</h2>
-<p class="note" id="stand-note">Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card's Agree singles, and on all card singles (Agree, Iffy, Risky), since the standings were reset on Dec 15, 2026 (profit carried over).</p>
+<p class="note" id="stand-note">Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card's Agree singles, and on all card singles (Agree, Iffy, Risky), since the standings were reset on Dec 14, 2026 (profit carried over).</p>
 <div class="stand" id="stand"><div class="empty">Loading standings…</div></div>
 <div class="stand-tools" id="stand-tools"></div>
 </section>
@@ -464,7 +464,7 @@ if (card && card.date >= '2026-11-15') (card.bets || []).forEach(r => { if (!SIN
 return list;
 }
 const MONEY_V = ['MONEY', 'Agree'], SINGLE_V = ['MONEY', 'WINS', 'Agree', 'Iffy', 'Risky'];
-const RESET = { at: '2026-12-15T05:00:00.000Z', day: '2026-12-15', carry: { wKsiZV8WjeZ0KV24li4RssO76Zr1: 43.25, VpFVwKUTtqbmj6RIk21YDfD7ZGG2: 44.71 } };
+const RESET = { at: '2026-12-14T05:00:00.000Z', day: '2026-12-14', carry: { wKsiZV8WjeZ0KV24li4RssO76Zr1: 20.64, VpFVwKUTtqbmj6RIk21YDfD7ZGG2: 25.64 } };
 const STAND_ADMINS = ['wKsiZV8WjeZ0KV24li4RssO76Zr1', 'YLcurkv4diYhygymGGDYcp1meEs2'];
 const STAND_NOTE = 'Everyone who signs in, ranked by profit on settled bets, or by their custom stats (sportsbook balance) if they set them. Bets from the card are settled automatically from final scores. The two Stribbot rows are just for fun (no money bet): wins and losses on the card\'s Agree singles, and on all card singles (Agree, Iffy, Risky)';
 function standingsSince() {
@@ -482,7 +482,7 @@ async function setStandingsReset(value) {
 function renderStandTools(since, hard) {
   const box = $('stand-tools');
   const kids = [];
-  if (hard) kids.push(el('span', '', 'Standings reset Dec 15, 2026. Wins and losses count from the Dec 15 card on; profit carried over.'));
+  if (hard) kids.push(el('span', '', 'Standings reset Dec 14, 2026. Wins and losses count from the Dec 14 card on; profit carried over.'));
   else if (since) kids.push(el('span', '', 'Standings reset ' + sinceLabel(since) + '. Only bets placed after that count.'));
   if (user && STAND_ADMINS.includes(user.uid)) {
     const reset = el('button', '', 'Reset standings');
@@ -508,7 +508,7 @@ renderNight();
   const adminSince = standingsSince();
   const hard = !adminSince || adminSince < RESET.at;
   const since = hard ? RESET.at : adminSince;
-  $('stand-note').textContent = STAND_NOTE + (hard ? ', since the standings were reset on Dec 15, 2026 (profit carried over).' : ', since the standings were reset on ' + sinceLabel(since) + '.');
+  $('stand-note').textContent = STAND_NOTE + (hard ? ', since the standings were reset on Dec 14, 2026 (profit carried over).' : ', since the standings were reset on ' + sinceLabel(since) + '.');
   renderStandTools(since, hard);
   if (!db) { box.replaceChildren(el('div', 'empty', 'Standings are unavailable right now.')); return; }
   const by = {};
