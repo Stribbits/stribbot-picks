@@ -6,11 +6,164 @@
  "ranking": "By Pinnacle no-vig win chance, highest first, within tier (joint picks first)",
  "plan_version": "v2 + confidence tiers",
  "status": "draft (6:30 PM re-check pending)",
- "note": "Draft. Four of five games are held because a starting goalie is still Unconfirmed on Daily Faceoff; the 6:30 PM re-check releases them if the starter is Confirmed/Likely. LAK @ BUF starts at 6:00 PM, before the re-check, so it cannot be carded. NJD is on the 2nd night of a back-to-back (EDM and LAK too). PP-time split API could not be reached from the browser; power-play points from game logs used instead.",
- "updatedAt": "2026-12-20T22:29:56Z",
+ "note": "Draft. LAK @ BUF released at 5:40 PM ET when Daily Faceoff confirmed both starters (George, Luukkonen); that game starts at 6:00 PM, before the re-check, so its 4 bets stand at 5:40 PM prices. NYR @ NYI, ANA @ EDM and SEA @ COL are held because a starter is still Unconfirmed on Daily Faceoff; the 6:30 PM re-check releases them if Confirmed/Likely. Back-to-backs tonight: LAK, NJD, EDM. PP-time split API could not be reached from the browser; power-play points from game logs used instead. bet365 shots/assists tabs not read (points and game lines only).",
+ "updatedAt": "2026-12-20T22:40:49Z",
  "bets": [
   {
    "rank": 1,
+   "date": "2026-12-20",
+   "game": "LAK @ BUF",
+   "start": "Sun Dec 20, 6:00 PM ET",
+   "start_utc": "2026-12-20T23:00:00Z",
+   "bet": "Rasmus Dahlin over 0.5 points",
+   "bet_type": "points_over",
+   "lane": "Iffy",
+   "price": "-222",
+   "decimal": 1.4505,
+   "breakeven": 0.6894,
+   "est": 0.6524,
+   "est_raw": 0.6524,
+   "est_model": 0.6524,
+   "est_market": 0.6602,
+   "est_low": 0.6524,
+   "est_high": 0.6602,
+   "ev": -0.0537,
+   "hold": 0.0292,
+   "method": "Pinnacle power no-vig; Plan V2 points-0.5 rule est = no-vig + min(gap, 0.05); blended Poisson points model scaled to Pinnacle team total",
+   "verdict": "Iffy",
+   "joint_pick": false,
+   "agent1": "Pick (held at lock for goalie; released 5:40 PM ET when Daily Faceoff confirmed both starters)",
+   "agent2": "Blind pick: no | Match: no | Fact check: listed George in goal for LA; claimed \"Lyon\" for Buffalo, but Daily Faceoff has Luukkonen Confirmed (5:32 PM)",
+   "agent3": "Blind pick: no (picked LAK +1.5) | Match: no | Fact check: no injury/scratch flag raised",
+   "analysts": "none (Chris Faria, Covers, picked BUF ML in this game)",
+   "objection": "Kings rookie Carter George is an unknown in goal either way; model 65% is right at the market's 66%, so there is no extra edge.",
+   "why": "Buffalo's power-play quarterback (30 points in 32 games, 26+ minutes a night) with a point in each of his last 5 games (Dec 10 1, Dec 12 1, Dec 14 2, Dec 15 2, Dec 18 3), against a Kings team on the second night of a back-to-back.",
+   "goalies": "Carter George (Confirmed) vs Ukko-Pekka Luukkonen (Confirmed)",
+   "lineup_check": "PP1 (RotoWire lineups Dec 20); Jason Zucker on IR; NHL.com last 5 cross-checked",
+   "stats_url": "https://www.nhl.com/player/8480839",
+   "status": "draft (6:30 PM re-check pending; game starts 6:00 PM, so these are final at 5:40 PM prices)",
+   "books": {
+    "pinnacle": "-222",
+    "bet365": "-235",
+    "best": "Pinnacle",
+    "bet365_note": "bet365 1+ points price, read-only"
+   },
+   "track": {
+    "type": "player",
+    "away": "LAK",
+    "home": "BUF",
+    "player": "Rasmus Dahlin",
+    "stat": "P",
+    "line": 0.5,
+    "side": "over"
+   },
+   "ledger_id": "2026-12-20_0099",
+   "pro_pick": []
+  },
+  {
+   "rank": 2,
+   "date": "2026-12-20",
+   "game": "LAK @ BUF",
+   "start": "Sun Dec 20, 6:00 PM ET",
+   "start_utc": "2026-12-20T23:00:00Z",
+   "bet": "Artemi Panarin over 0.5 points",
+   "bet_type": "points_over",
+   "lane": "Iffy",
+   "price": "-220",
+   "decimal": 1.4545,
+   "breakeven": 0.6875,
+   "est": 0.6965,
+   "est_raw": 0.6965,
+   "est_model": 0.6965,
+   "est_market": 0.6572,
+   "est_low": 0.6572,
+   "est_high": 0.6965,
+   "ev": 0.0131,
+   "hold": 0.0303,
+   "method": "Pinnacle power no-vig; Plan V2 points-0.5 rule est = no-vig + min(gap, 0.05); blended Poisson points model scaled to Pinnacle team total",
+   "verdict": "Iffy",
+   "joint_pick": false,
+   "agent1": "Pick (held at lock for goalie; released 5:40 PM ET when Daily Faceoff confirmed both starters)",
+   "agent2": "Blind pick: no | Match: no | Fact check: listed George in goal for LA; claimed \"Lyon\" for Buffalo, but Daily Faceoff has Luukkonen Confirmed (5:32 PM)",
+   "agent3": "Blind pick: no (picked LAK +1.5) | Match: no | Fact check: no injury/scratch flag raised",
+   "analysts": "none (Chris Faria, Covers, picked BUF ML in this game)",
+   "objection": "Kings on the second night of a back-to-back after a shootout in Columbus; Luukkonen has a .911 save% since mid-November.",
+   "why": "38 points in 29 games, on LA's top power play, and coming off a 4-assist night (Dec 19); points in 4 of his last 5.",
+   "goalies": "Carter George (Confirmed) vs Ukko-Pekka Luukkonen (Confirmed)",
+   "lineup_check": "PP1 (RotoWire lineups Dec 20); Jason Zucker on IR; NHL.com last 5 cross-checked",
+   "stats_url": "https://www.nhl.com/player/8478550",
+   "status": "draft (6:30 PM re-check pending; game starts 6:00 PM, so these are final at 5:40 PM prices)",
+   "books": {
+    "pinnacle": "-220",
+    "bet365": "-230",
+    "best": "Pinnacle",
+    "bet365_note": "bet365 1+ points price, read-only"
+   },
+   "track": {
+    "type": "player",
+    "away": "LAK",
+    "home": "BUF",
+    "player": "Artemi Panarin",
+    "stat": "P",
+    "line": 0.5,
+    "side": "over"
+   },
+   "ledger_id": "2026-12-20_0031",
+   "pro_pick": []
+  },
+  {
+   "rank": 3,
+   "date": "2026-12-20",
+   "game": "LAK @ BUF",
+   "start": "Sun Dec 20, 6:00 PM ET",
+   "start_utc": "2026-12-20T23:00:00Z",
+   "bet": "Jack Quinn over 0.5 points",
+   "bet_type": "points_over",
+   "lane": "Iffy",
+   "price": "-207",
+   "decimal": 1.4831,
+   "breakeven": 0.6743,
+   "est": 0.612,
+   "est_raw": 0.612,
+   "est_model": 0.612,
+   "est_market": 0.6446,
+   "est_low": 0.612,
+   "est_high": 0.6446,
+   "ev": -0.0923,
+   "hold": 0.0297,
+   "method": "Pinnacle power no-vig; Plan V2 points-0.5 rule est = no-vig + min(gap, 0.05); blended Poisson points model scaled to Pinnacle team total",
+   "verdict": "Iffy",
+   "joint_pick": false,
+   "agent1": "Pick (held at lock for goalie; released 5:40 PM ET when Daily Faceoff confirmed both starters)",
+   "agent2": "Blind pick: no | Match: no | Fact check: listed George in goal for LA; claimed \"Lyon\" for Buffalo, but Daily Faceoff has Luukkonen Confirmed (5:32 PM)",
+   "agent3": "Blind pick: no (picked LAK +1.5) | Match: no | Fact check: no injury/scratch flag raised",
+   "analysts": "none (Chris Faria, Covers, picked BUF ML in this game)",
+   "objection": "Our model has him at 61%, below the market's 64%; he had 0 points in 2 of his last 5.",
+   "why": "33 points in 35 games on Buffalo's top power play and top-six minutes (21 min); points in 3 straight (Dec 14, Dec 15, Dec 18), facing a tired Kings team.",
+   "goalies": "Carter George (Confirmed) vs Ukko-Pekka Luukkonen (Confirmed)",
+   "lineup_check": "PP1 (RotoWire lineups Dec 20); Jason Zucker on IR; NHL.com last 5 cross-checked",
+   "stats_url": "https://www.nhl.com/player/8482097",
+   "status": "draft (6:30 PM re-check pending; game starts 6:00 PM, so these are final at 5:40 PM prices)",
+   "books": {
+    "pinnacle": "-207",
+    "bet365": "-240",
+    "best": "Pinnacle",
+    "bet365_note": "bet365 1+ points price, read-only"
+   },
+   "track": {
+    "type": "player",
+    "away": "LAK",
+    "home": "BUF",
+    "player": "Jack Quinn",
+    "stat": "P",
+    "line": 0.5,
+    "side": "over"
+   },
+   "ledger_id": "2026-12-20_0045",
+   "pro_pick": []
+  },
+  {
+   "rank": 4,
    "date": "2026-12-20",
    "game": "NSH @ NJD",
    "start": "Sun Dec 20, 7:00 PM ET",
@@ -61,7 +214,58 @@
    "pro_pick": []
   },
   {
-   "rank": 2,
+   "rank": 5,
+   "date": "2026-12-20",
+   "game": "LAK @ BUF",
+   "start": "Sun Dec 20, 6:00 PM ET",
+   "start_utc": "2026-12-20T23:00:00Z",
+   "bet": "Zach Benson over 0.5 points",
+   "bet_type": "points_over",
+   "lane": "Iffy",
+   "price": "-192",
+   "decimal": 1.5208,
+   "breakeven": 0.6575,
+   "est": 0.6489,
+   "est_raw": 0.6489,
+   "est_model": 0.6489,
+   "est_market": 0.6274,
+   "est_low": 0.6274,
+   "est_high": 0.6489,
+   "ev": -0.0132,
+   "hold": 0.0301,
+   "method": "Pinnacle power no-vig; Plan V2 points-0.5 rule est = no-vig + min(gap, 0.05); blended Poisson points model scaled to Pinnacle team total",
+   "verdict": "Iffy",
+   "joint_pick": false,
+   "agent1": "Pick (held at lock for goalie; released 5:40 PM ET when Daily Faceoff confirmed both starters)",
+   "agent2": "Blind pick: no | Match: no | Fact check: listed George in goal for LA; claimed \"Lyon\" for Buffalo, but Daily Faceoff has Luukkonen Confirmed (5:32 PM)",
+   "agent3": "Blind pick: no (picked LAK +1.5) | Match: no | Fact check: no injury/scratch flag raised",
+   "analysts": "none (Chris Faria, Covers, picked BUF ML in this game)",
+   "objection": "Shares PP1 with Dahlin and Quinn, so a quiet Buffalo power play hurts several bets at once.",
+   "why": "35 points in 33 games on Buffalo's top line and PP1, playing 22+ minutes; points in 4 of his last 5, including 3 on Dec 14 and 2 on Dec 18.",
+   "goalies": "Carter George (Confirmed) vs Ukko-Pekka Luukkonen (Confirmed)",
+   "lineup_check": "PP1 (RotoWire lineups Dec 20); Jason Zucker on IR; NHL.com last 5 cross-checked",
+   "stats_url": "https://www.nhl.com/player/8484145",
+   "status": "draft (6:30 PM re-check pending; game starts 6:00 PM, so these are final at 5:40 PM prices)",
+   "books": {
+    "pinnacle": "-192",
+    "bet365": "-250",
+    "best": "Pinnacle",
+    "bet365_note": "bet365 1+ points price, read-only"
+   },
+   "track": {
+    "type": "player",
+    "away": "LAK",
+    "home": "BUF",
+    "player": "Zach Benson",
+    "stat": "P",
+    "line": 0.5,
+    "side": "over"
+   },
+   "ledger_id": "2026-12-20_0121",
+   "pro_pick": []
+  },
+  {
+   "rank": 6,
    "date": "2026-12-20",
    "game": "NSH @ NJD",
    "start": "Sun Dec 20, 7:00 PM ET",
@@ -112,7 +316,7 @@
    "pro_pick": []
   },
   {
-   "rank": 3,
+   "rank": 7,
    "date": "2026-12-20",
    "game": "NSH @ NJD",
    "start": "Sun Dec 20, 7:00 PM ET",
@@ -163,7 +367,7 @@
    "pro_pick": []
   },
   {
-   "rank": 4,
+   "rank": 8,
    "date": "2026-12-20",
    "game": "NSH @ NJD",
    "start": "Sun Dec 20, 7:00 PM ET",
@@ -214,8 +418,65 @@
    "pro_pick": []
   }
  ],
- "parlays": [],
- "parlay_note": "Parlay: none (only one game qualifies right now; a parlay needs two legs from different games). Parlays are tracked separately.",
+ "parlays": [
+  {
+   "rank": 1,
+   "legs": [
+    {
+     "game": "LAK @ BUF",
+     "start": "Sun Dec 20, 6:00 PM ET",
+     "bet": "Rasmus Dahlin over 0.5 points",
+     "price": "-222",
+     "est": 0.6524,
+     "bet365": "-235",
+     "track": {
+      "type": "player",
+      "away": "LAK",
+      "home": "BUF",
+      "player": "Rasmus Dahlin",
+      "stat": "P",
+      "line": 0.5,
+      "side": "over"
+     }
+    },
+    {
+     "game": "NSH @ NJD",
+     "start": "Sun Dec 20, 7:00 PM ET",
+     "bet": "Filip Forsberg over 0.5 points",
+     "price": "-203",
+     "est": 0.6007,
+     "bet365": "-200",
+     "track": {
+      "type": "player",
+      "away": "NSH",
+      "home": "NJD",
+      "player": "Filip Forsberg",
+      "stat": "P",
+      "line": 0.5,
+      "side": "over"
+     }
+    }
+   ],
+   "bet": "Rasmus Dahlin o0.5 pts + Filip Forsberg o0.5 pts",
+   "short": "Dahlin o0.5 + Forsberg o0.5 pts",
+   "game": "LAK @ BUF + NSH @ NJD",
+   "price": "+116",
+   "decimal": 2.165,
+   "breakeven": 0.4619,
+   "chance": {
+    "market_joint": 0.4225,
+    "our_joint": 0.3919,
+    "ev": -0.1515,
+    "books_cut": "~8.5%"
+   },
+   "books": {
+    "pinnacle": "two singles multiplied"
+   },
+   "note": "Two top-ranked legs from different games and teams; tracked separately from singles.",
+   "why": "Both are top power-play producers with points in nearly every recent game; the parlay wins if each gets at least one point."
+  }
+ ],
+ "parlay_note": "Parlay tracked separately. Our joint chance is capped at market + 0.05.",
  "track_shelf": [
   {
    "note": "bet365 friends price-shop flag (not Steve's Pinnacle bet)",
@@ -238,33 +499,6 @@
    "reason": "held for goalie: Ilya Sorokin (NYI) Unconfirmed on Daily Faceoff"
   },
   {
-   "bet": "Rasmus Dahlin over 0.5 points",
-   "game": "LAK @ BUF",
-   "price": "-222",
-   "est": 0.6524,
-   "no_vig": 0.6602,
-   "tier": "Iffy",
-   "reason": "held for goalie: Carter George (LAK) Unconfirmed on Daily Faceoff; game starts 6:00 PM ET, before the 6:30 re-check, so these cannot be released"
-  },
-  {
-   "bet": "Artemi Panarin over 0.5 points",
-   "game": "LAK @ BUF",
-   "price": "-220",
-   "est": 0.6965,
-   "no_vig": 0.6572,
-   "tier": "Iffy",
-   "reason": "held for goalie: Carter George (LAK) Unconfirmed on Daily Faceoff; game starts 6:00 PM ET, before the 6:30 re-check, so these cannot be released"
-  },
-  {
-   "bet": "Jack Quinn over 0.5 points",
-   "game": "LAK @ BUF",
-   "price": "-207",
-   "est": 0.612,
-   "no_vig": 0.6446,
-   "tier": "Iffy",
-   "reason": "held for goalie: Carter George (LAK) Unconfirmed on Daily Faceoff; game starts 6:00 PM ET, before the 6:30 re-check, so these cannot be released"
-  },
-  {
    "bet": "Cutter Gauthier over 0.5 points",
    "game": "ANA @ EDM",
    "price": "-200",
@@ -272,15 +506,6 @@
    "no_vig": 0.6379,
    "tier": "Iffy",
    "reason": "held for goalie: ANA starter Unconfirmed (Daily Faceoff: Husso; RotoWire: Dostal expected)"
-  },
-  {
-   "bet": "Zach Benson over 0.5 points",
-   "game": "LAK @ BUF",
-   "price": "-192",
-   "est": 0.6489,
-   "no_vig": 0.6274,
-   "tier": "Iffy",
-   "reason": "held for goalie: Carter George (LAK) Unconfirmed on Daily Faceoff; game starts 6:00 PM ET, before the 6:30 re-check, so these cannot be released"
   },
   {
    "bet": "Beckett Sennecke over 0.5 points",
@@ -444,6 +669,22 @@
    "est": 0.6058,
    "no_vig": 0.592,
    "reason": "pro pick (Chris Faria, Covers): shots are track-only"
+  },
+  {
+   "bet": "BUF moneyline",
+   "game": "LAK @ BUF",
+   "price": "-155",
+   "est": 0.598,
+   "no_vig": 0.5959,
+   "reason": "Risky (0.596) and the game already has bets at 60%+ (pro pick: Chris Faria, Covers)"
+  },
+  {
+   "bet": "LAK +1.5 (OT incl)",
+   "game": "LAK @ BUF",
+   "price": "-182",
+   "est": 0.623,
+   "no_vig": 0.6316,
+   "reason": "not the side we think will win (BUF favourite); Agent 3 blind pick"
   }
  ],
  "agent_picks": {
