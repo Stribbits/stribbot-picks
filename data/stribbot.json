@@ -2798,5 +2798,165 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "Risky"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "LAK @ CBJ",
+  "bet": "Los Angeles Kings +1.5 (OT incl)",
+  "price": "-301",
+  "decimal": 1.3322,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "STL @ WSH",
+  "bet": "Under 7.5 goals (STL @ WSH, OT incl)",
+  "price": "-279",
+  "decimal": 1.3584,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "LAK @ CBJ",
+  "bet": "Artemi Panarin over 0.5 points",
+  "price": "-235",
+  "decimal": 1.4255,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "SJS @ VAN",
+  "bet": "San Jose Sharks moneyline",
+  "price": "-164",
+  "decimal": 1.6098,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "DAL @ WPG",
+  "bet": "Mikko Rantanen over 0.5 points",
+  "price": "-235",
+  "decimal": 1.4255,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "DAL @ WPG",
+  "bet": "Mark Scheifele over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "SJS @ VAN",
+  "bet": "Brock Boeser over 0.5 points",
+  "price": "-209",
+  "decimal": 1.4785,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "DAL @ WPG",
+  "bet": "Kyle Connor over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "LAK @ CBJ",
+  "bet": "Zach Werenski over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "STL @ WSH",
+  "bet": "Cole Hutson over 0.5 points",
+  "price": "-189",
+  "decimal": 1.5291,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "STL @ WSH",
+  "bet": "Robert Thomas over 0.5 points",
+  "price": "-187",
+  "decimal": 1.5348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "SJS @ VAN",
+  "bet": "Ivar Stenberg over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "DAL @ WPG",
+  "bet": "Wyatt Johnston over 0.5 points",
+  "price": "-182",
+  "decimal": 1.5495,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "SJS @ VAN",
+  "bet": "Will Smith over 0.5 points",
+  "price": "-176",
+  "decimal": 1.5682,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "MTL @ MIN",
+  "bet": "Nick Suzuki over 0.5 points",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-19",
+  "game": "TBL @ TOR",
+  "bet": "Over 5.5 goals (TBL @ TOR, OT incl)",
+  "price": "-147",
+  "decimal": 1.6803,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Risky"
  }
 ]
