@@ -2958,5 +2958,105 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Risky"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "NYR @ NYI",
+  "bet": "NYI +1.5 (OT incl)",
+  "price": "-305",
+  "decimal": 1.3279,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "LAK @ BUF",
+  "bet": "Rasmus Dahlin over 0.5 points",
+  "price": "-222",
+  "decimal": 1.4505,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "LAK @ BUF",
+  "bet": "Artemi Panarin over 0.5 points",
+  "price": "-220",
+  "decimal": 1.4545,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "LAK @ BUF",
+  "bet": "Jack Quinn over 0.5 points",
+  "price": "-207",
+  "decimal": 1.4831,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "NSH @ NJD",
+  "bet": "Filip Forsberg over 0.5 points",
+  "price": "-203",
+  "decimal": 1.4926,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "LAK @ BUF",
+  "bet": "Zach Benson over 0.5 points",
+  "price": "-192",
+  "decimal": 1.5208,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "NYR @ NYI",
+  "bet": "Mathew Barzal over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "NSH @ NJD",
+  "bet": "Steven Stamkos over 0.5 points",
+  "price": "-176",
+  "decimal": 1.5682,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "NSH @ NJD",
+  "bet": "Nico Hischier over 0.5 points",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-20",
+  "game": "NSH @ NJD",
+  "bet": "Ryan O'Reilly over 0.5 points",
+  "price": "-173",
+  "decimal": 1.578,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
  }
 ]
