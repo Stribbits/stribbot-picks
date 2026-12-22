@@ -2383,5 +2383,55 @@
   "date": "2026-12-20",
   "bet": "Parlay: Dahlin o0.5 + Forsberg o0.5 pts",
   "result": "Win"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "CBJ +1.5 (OT incl)",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "FLA ML (OT incl)",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "Aleksander Barkov over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "Zach Werenski over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "Brady Tkachuk over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "Sam Reinhart over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "Mitchell Marner over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "Sebastian Aho over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "Mark Stone over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-21",
+  "bet": "Parlay: CBJ +1.5 + FLA ML",
+  "result": "Loss"
  }
 ]
