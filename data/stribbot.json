@@ -3148,5 +3148,285 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "BOS @ NYI",
+  "bet": "BOS +1.5 (OT incl)",
+  "price": "-303",
+  "decimal": 1.33,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "BUF @ PIT",
+  "bet": "BUF +1.5 (OT incl)",
+  "price": "-296",
+  "decimal": 1.3378,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "CGY @ DAL",
+  "bet": "DAL ML",
+  "price": "-232",
+  "decimal": 1.431,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "LAK @ MIN",
+  "bet": "Artemi Panarin over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "MTL @ CBJ",
+  "bet": "MTL ML",
+  "price": "-158",
+  "decimal": 1.6329,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "MTL @ CBJ",
+  "bet": "Nick Suzuki over 0.5 points",
+  "price": "-240",
+  "decimal": 1.4167,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "WPG @ NSH",
+  "bet": "Filip Forsberg over 0.5 points",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "BOS @ NYI",
+  "bet": "Matthew Schaefer over 0.5 points",
+  "price": "-225",
+  "decimal": 1.4444,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "CGY @ DAL",
+  "bet": "Roope Hintz over 0.5 points",
+  "price": "-221",
+  "decimal": 1.4525,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "LAK @ MIN",
+  "bet": "MIN ML",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "STL @ TBL",
+  "bet": "Brayden Point over 0.5 points",
+  "price": "-210",
+  "decimal": 1.4762,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "BUF @ PIT",
+  "bet": "Rasmus Dahlin over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "WPG @ NSH",
+  "bet": "Ryan O'Reilly over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "BOS @ NYI",
+  "bet": "Mathew Barzal over 0.5 points",
+  "price": "-205",
+  "decimal": 1.4878,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "TOR @ DET",
+  "bet": "Lucas Raymond over 0.5 points",
+  "price": "-201",
+  "decimal": 1.4975,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "WPG @ NSH",
+  "bet": "Mark Scheifele over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "WPG @ NSH",
+  "bet": "Steven Stamkos over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "BUF @ PIT",
+  "bet": "Jack Quinn over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "BUF @ PIT",
+  "bet": "Sidney Crosby over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "TOR @ DET",
+  "bet": "Auston Matthews over 0.5 points",
+  "price": "-195",
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "MTL @ CBJ",
+  "bet": "Lane Hutson over 0.5 points",
+  "price": "-186",
+  "decimal": 1.5376,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "MTL @ CBJ",
+  "bet": "Cole Caufield over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "MTL @ CBJ",
+  "bet": "Zach Werenski over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "BUF @ PIT",
+  "bet": "Zach Benson over 0.5 points",
+  "price": "-183",
+  "decimal": 1.5464,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "MTL @ CBJ",
+  "bet": "Dylan Larkin over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "TOR @ DET",
+  "bet": "Alex DeBrincat over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "LAK @ MIN",
+  "bet": "Joel Eriksson Ek over 0.5 points",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-22",
+  "game": "NJD @ NYR",
+  "bet": "J.T. Miller over 0.5 points",
+  "price": "-170",
+  "decimal": 1.5882,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Risky"
  }
 ]
