@@ -6,11 +6,60 @@
  "ranking": "Pinnacle no-vig win chance, highest first, joint picks first within a tier",
  "plan_version": "v2 + confidence tiers",
  "status": "draft (6:30 PM re-check pending)",
- "note": "Draft at 2026-12-27T22:17:40Z. Only EDM @ CBJ has both starters Confirmed on Daily Faceoff; the other four games are held for goalie and listed in dropped with the tier they would get. The 6:30 PM re-check releases them if the starters are Confirmed/Likely and the bets still qualify. 6 DATA CHECK rows. Lines: RotoWire PP units; Daily Faceoff goalies.",
- "updatedAt": "2026-12-27T22:17:40Z",
+ "note": "Draft at 2026-12-27T22:17:40Z. Only EDM @ CBJ has both starters Confirmed on Daily Faceoff; the other four games are held for goalie and listed in dropped with the tier they would get. The 6:30 PM re-check releases them if the starters are Confirmed/Likely and the bets still qualify. 6 DATA CHECK rows. Lines: RotoWire PP units; Daily Faceoff goalies. Joint pick: Edmonton ML (all three agents plus Cordell and Faria at Covers).",
+ "updatedAt": "2026-12-27T22:23:27Z",
  "bets": [
   {
    "rank": 1,
+   "date": "2026-12-27",
+   "game": "EDM @ CBJ",
+   "start": "Sun Dec 27, 6:00 PM ET",
+   "start_utc": "2026-12-27T23:00:00Z",
+   "bet": "Edmonton Oilers moneyline",
+   "bet_type": "moneyline",
+   "lane": "Iffy",
+   "price": "-177",
+   "decimal": 1.565,
+   "breakeven": 0.639,
+   "est": 0.6358,
+   "est_raw": 0.6612,
+   "est_model": 0.6612,
+   "est_market": 0.6273,
+   "est_low": 0.5958,
+   "est_high": 0.6758,
+   "ev": -0.0183,
+   "hold": 0.0117,
+   "method": "Pinnacle power no-vig; Poisson goal model shown as note, est = no-vig + clip(0.25*gap, +/-0.02)",
+   "verdict": "Iffy",
+   "joint_pick": true,
+   "agent1": "Agent 1 pick (locked 2026-12-27T22:17:40Z)",
+   "agent2": "Blind pick: Edmonton ML (66%) | Match: yes | Fact check: no problem for this bet (noted Levi starts, Andersen/Hyman not back; Bouchard on top pair, PP role not shown by its source; RotoWire and Agent 3 have him PP1)",
+   "agent3": "Blind pick: Edmonton ML (64%) | Match: yes | Fact check: no problem (Bouchard PP1 confirmed; Fantilli DTD illness; feeds call Talbot expected, Daily Faceoff Confirmed)",
+   "analysts": "Todd Cordell (Covers) EDM ML -165; Chris Faria (Covers) EDM ML",
+   "objection": "Edmonton has Devon Levi in net and is coming off the holiday break; a -177 road favourite still loses outright about 37% of the time.",
+   "why": "Edmonton (27-8-4, 9 of last 10 per Covers) is rested while Columbus (18-18-1) plays the 2nd night of a back-to-back and has allowed 41 goals in its last 10 games.",
+   "goalies": "Devon Levi (Confirmed) vs Cam Talbot (Confirmed)",
+   "lineup_check": "Goalies Confirmed on Daily Faceoff (Levi vs Talbot). CBJ out: Fantilli, Voronkov (RotoWire). EDM out: Hyman, Andersen, Frederic, Hallander.",
+   "stats_url": "https://www.nhl.com/gamecenter/edm-vs-cbj/2026/12/27/2026020613",
+   "status": "draft",
+   "books": {
+    "pinnacle": "-177",
+    "bet365": null,
+    "best": "Pinnacle",
+    "bet365_note": "bet365 not checked in the draft"
+   },
+   "track": {
+    "type": "spread",
+    "away": "EDM",
+    "home": "CBJ",
+    "team": "EDM",
+    "line": -0.5
+   },
+   "ledger_id": "2026-12-27_0001",
+   "note": "Joint pick"
+  },
+  {
+   "rank": 2,
    "date": "2026-12-27",
    "game": "EDM @ CBJ",
    "start": "Sun Dec 27, 6:00 PM ET",
@@ -33,8 +82,8 @@
    "verdict": "Iffy",
    "joint_pick": false,
    "agent1": "Agent 1 pick (locked 2026-12-27T22:17:40Z)",
-   "agent2": "pending",
-   "agent3": "pending",
+   "agent2": "Blind pick: none on Bouchard (picked EDM +1.5, McDavid/Draisaitl o0.5, EDM ML) | Match: no | Fact check: no problem for this bet (noted Levi starts, Andersen/Hyman not back; Bouchard on top pair, PP role not shown by its source; RotoWire and Agent 3 have him PP1)",
+   "agent3": "Blind pick: none on Bouchard (EDM ML) | Match: no | Fact check: no problem (Bouchard PP1 confirmed; Fantilli DTD illness; feeds call Talbot expected, Daily Faceoff Confirmed)",
    "analysts": "none",
    "objection": "Priced at -240, so a quiet night costs more than a win pays; the model is about 6 points above the market.",
    "why": "He quarterbacks Edmonton's top power play and has a point in 34 of 39 games this season (56 points), against a Columbus team on the 2nd night of a back-to-back that has allowed 41 goals in its last 10.",
@@ -58,54 +107,6 @@
     "side": "over"
    },
    "ledger_id": "2026-12-27_0061"
-  },
-  {
-   "rank": 2,
-   "date": "2026-12-27",
-   "game": "EDM @ CBJ",
-   "start": "Sun Dec 27, 6:00 PM ET",
-   "start_utc": "2026-12-27T23:00:00Z",
-   "bet": "Edmonton Oilers moneyline",
-   "bet_type": "moneyline",
-   "lane": "Iffy",
-   "price": "-177",
-   "decimal": 1.565,
-   "breakeven": 0.639,
-   "est": 0.6358,
-   "est_raw": 0.6612,
-   "est_model": 0.6612,
-   "est_market": 0.6273,
-   "est_low": 0.5958,
-   "est_high": 0.6758,
-   "ev": -0.0183,
-   "hold": 0.0117,
-   "method": "Pinnacle power no-vig; Poisson goal model shown as note, est = no-vig + clip(0.25*gap, +/-0.02)",
-   "verdict": "Iffy",
-   "joint_pick": false,
-   "agent1": "Agent 1 pick (locked 2026-12-27T22:17:40Z)",
-   "agent2": "pending",
-   "agent3": "pending",
-   "analysts": "Todd Cordell (Covers) EDM ML -165; Chris Faria (Covers) EDM ML",
-   "objection": "Edmonton has Devon Levi in net and is coming off the holiday break; a -177 road favourite still loses outright about 37% of the time.",
-   "why": "Edmonton (27-8-4, 9 of last 10 per Covers) is rested while Columbus (18-18-1) plays the 2nd night of a back-to-back and has allowed 41 goals in its last 10 games.",
-   "goalies": "Devon Levi (Confirmed) vs Cam Talbot (Confirmed)",
-   "lineup_check": "Goalies Confirmed on Daily Faceoff (Levi vs Talbot). CBJ out: Fantilli, Voronkov (RotoWire). EDM out: Hyman, Andersen, Frederic, Hallander.",
-   "stats_url": "https://www.nhl.com/gamecenter/edm-vs-cbj/2026/12/27/2026020613",
-   "status": "draft",
-   "books": {
-    "pinnacle": "-177",
-    "bet365": null,
-    "best": "Pinnacle",
-    "bet365_note": "bet365 not checked in the draft"
-   },
-   "track": {
-    "type": "spread",
-    "away": "EDM",
-    "home": "CBJ",
-    "team": "EDM",
-    "line": -0.5
-   },
-   "ledger_id": "2026-12-27_0001"
   }
  ],
  "parlays": [],
@@ -309,18 +310,113 @@
   }
  ],
  "agent_picks": {
-  "agent2": [],
-  "agent3": [],
-  "matches": [],
-  "joint_picks": [],
+  "agent2": [
+   {
+    "game": "EDM @ CBJ",
+    "bet": "Edmonton +1.5",
+    "price": "-498 at Pinnacle",
+    "win_chance": 0.86,
+    "reason": "EDM rested vs CBJ on back-to-back; Agent 2 noted it is likely shorter than -330 (it is: excluded)"
+   },
+   {
+    "game": "DAL @ MTL",
+    "bet": "Dallas +1.5",
+    "price": "-330 at Pinnacle (no-vig 0.751)",
+    "win_chance": 0.8,
+    "reason": "MTL on back-to-back, Fowler unconfirmed"
+   },
+   {
+    "game": "EDM @ CBJ",
+    "bet": "Connor McDavid over 0.5 points",
+    "price": "not offered (Pinnacle has 1.5 only)",
+    "win_chance": 0.74,
+    "reason": "top line with Draisaitl"
+   },
+   {
+    "game": "EDM @ CBJ",
+    "bet": "Leon Draisaitl over 0.5 points",
+    "price": "not offered (Pinnacle has 1.5 only)",
+    "win_chance": 0.71,
+    "reason": "same line; CBJ tired"
+   },
+   {
+    "game": "EDM @ CBJ",
+    "bet": "Edmonton ML",
+    "price": "-177 (no-vig 0.627)",
+    "win_chance": 0.66,
+    "reason": "better record, Columbus tired"
+   },
+   {
+    "game": "BOS @ NJD",
+    "bet": "New Jersey ML",
+    "price": "-188 (no-vig 0.642)",
+    "win_chance": 0.64,
+    "reason": "DiPietro unconfirmed, Allen confirmed"
+   },
+   {
+    "game": "DAL @ MTL",
+    "bet": "Dallas ML",
+    "price": "-118 (no-vig 0.529)",
+    "win_chance": 0.62,
+    "reason": "Dallas record; MTL missing Larkin, Slafkovsky"
+   },
+   {
+    "game": "DAL @ MTL",
+    "bet": "Roope Hintz over 0.5 points",
+    "price": "no Pinnacle prop",
+    "win_chance": 0.6,
+    "reason": "top line"
+   }
+  ],
+  "agent3": [
+   {
+    "game": "OTT @ NYI",
+    "bet": "Ottawa ML",
+    "price": "-191 (no-vig 0.645)",
+    "win_chance": 0.67,
+    "reason": "Ullmark confirmed, NYI back-to-back, Sorokin doubtful"
+   },
+   {
+    "game": "EDM @ CBJ",
+    "bet": "Edmonton ML",
+    "price": "-177 (no-vig 0.627)",
+    "win_chance": 0.64,
+    "reason": "27-8-4 vs CBJ on back-to-back"
+   },
+   {
+    "game": "COL @ ANA",
+    "bet": "Colorado ML",
+    "price": "-166 (no-vig 0.613)",
+    "win_chance": 0.62,
+    "reason": "stronger team, rested; ANA leaky defensively"
+   }
+  ],
+  "matches": [
+   "Edmonton ML (EDM @ CBJ): Agent 1 + Agent 2 + Agent 3, full match (also Todd Cordell, Chris Faria)",
+   "Dallas +1.5 (DAL @ MTL): Agent 2, matches a held Agent 1 bet",
+   "New Jersey ML (BOS @ NJD): Agent 2, matches a held Agent 1 bet (also Cordell)",
+   "Colorado ML (COL @ ANA): Agent 3, matches a held Agent 1 bet",
+   "Ottawa ML (OTT @ NYI): Agent 3 + Cordell, but DATA CHECK for us (not bet)"
+  ],
+  "joint_picks": [
+   "Edmonton ML (EDM @ CBJ)"
+  ],
   "original_picks": [
    "Evan Bouchard over 0.5 points (EDM @ CBJ)",
    "Edmonton Oilers moneyline (EDM @ CBJ)"
   ],
   "added": [],
   "swaps": [],
-  "agent3_chat": "https://chatgpt.com/c/6b11ff43-e4ec-83ea-9057-ace350b7a50c",
-  "status": "pending"
+  "agent3_chat": "https://chatgpt.com/c/6b318f00-6ddc-83ea-8c58-8433a648836a (old chat full; new chat started)",
+  "status": "blind and reveal rounds done",
+  "fact_flags": [
+   "Agent 2: COL may start Nabokov, not Wedgewood (NHL.com lists Nabokov first): COL@ANA stays held",
+   "Agent 2: Necas line/PP order conflicts between sources: verify at 6:30",
+   "Agent 2: Robertson OUT for DAL; Larkin/Slafkovsky out or doubtful for MTL (RotoWire agrees)",
+   "Agent 3: Suzuki line/PP not verified by its sources (RotoWire has him PP1): verify at 6:30",
+   "Agent 3: Sorokin vs Varlamov conflict for NYI: OTT@NYI stays held",
+   "Agent 3: Boston emergency goalie Zajicek available; DiPietro projected"
+  ]
  },
  "pros": [
   {
