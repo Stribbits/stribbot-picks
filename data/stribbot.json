@@ -3428,5 +3428,385 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "Risky"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "NYI @ BOS",
+  "bet": "Under 7.5 goals",
+  "price": -303,
+  "decimal": 1.33,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "TBL @ FLA",
+  "bet": "Florida Panthers +1.5",
+  "price": -283,
+  "decimal": 1.353,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "VGK @ SJS",
+  "bet": "Under 7.5 goals",
+  "price": -270,
+  "decimal": 1.37,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "VAN @ CGY",
+  "bet": "Under 7.5 goals",
+  "price": -267,
+  "decimal": 1.375,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "WPG @ MIN",
+  "bet": "Minnesota Wild moneyline",
+  "price": -208,
+  "decimal": 1.481,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "NJD @ BUF",
+  "bet": "Tage Thompson over 0.5 points",
+  "price": -225,
+  "decimal": 1.444,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "CBJ @ WSH",
+  "bet": "Washington Capitals moneyline",
+  "price": -175,
+  "decimal": 1.571,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "VAN @ CGY",
+  "bet": "Calgary Flames moneyline",
+  "price": -171,
+  "decimal": 1.585,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "VGK @ SJS",
+  "bet": "Vegas Golden Knights moneyline",
+  "price": -162,
+  "decimal": 1.617,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "PIT @ CAR",
+  "bet": "Under 7.5 goals",
+  "price": -249,
+  "decimal": 1.402,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "NYI @ BOS",
+  "bet": "NY Islanders +1.5",
+  "price": -227,
+  "decimal": 1.441,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "TOR @ MTL",
+  "bet": "Auston Matthews over 0.5 points",
+  "price": -231,
+  "decimal": 1.433,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "DET @ NSH",
+  "bet": "Detroit Red Wings +1.5",
+  "price": -214,
+  "decimal": 1.467,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "VGK @ SJS",
+  "bet": "Mitch Marner over 0.5 points",
+  "price": -230,
+  "decimal": 1.435,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "VGK @ SJS",
+  "bet": "Mark Stone over 0.5 points",
+  "price": -225,
+  "decimal": 1.444,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "WPG @ MIN",
+  "bet": "Mark Scheifele over 0.5 points",
+  "price": -224,
+  "decimal": 1.446,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "NJD @ BUF",
+  "bet": "Buffalo Sabres +1.5",
+  "price": -199,
+  "decimal": 1.503,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "WPG @ MIN",
+  "bet": "Kyle Connor over 0.5 points",
+  "price": -215,
+  "decimal": 1.465,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "DET @ NSH",
+  "bet": "Filip Forsberg over 0.5 points",
+  "price": -215,
+  "decimal": 1.465,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "DET @ NSH",
+  "bet": "Ryan O'Reilly over 0.5 points",
+  "price": -215,
+  "decimal": 1.465,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "DET @ NSH",
+  "bet": "Roman Josi over 0.5 points",
+  "price": -210,
+  "decimal": 1.476,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "TOR @ MTL",
+  "bet": "Toronto Maple Leafs +1.5",
+  "price": -184,
+  "decimal": 1.543,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "DET @ NSH",
+  "bet": "Steven Stamkos over 0.5 points",
+  "price": -200,
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "PIT @ CAR",
+  "bet": "Jackson Blake over 0.5 points",
+  "price": -196,
+  "decimal": 1.51,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "NYI @ BOS",
+  "bet": "Matthew Schaefer over 0.5 points",
+  "price": -196,
+  "decimal": 1.51,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "TOR @ MTL",
+  "bet": "Cole Caufield over 0.5 points",
+  "price": -193,
+  "decimal": 1.518,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "CBJ @ WSH",
+  "bet": "Cole Hutson over 0.5 points",
+  "price": -193,
+  "decimal": 1.518,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "PIT @ CAR",
+  "bet": "Andrei Svechnikov over 0.5 points",
+  "price": -195,
+  "decimal": 1.513,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "PIT @ CAR",
+  "bet": "Over 5.5 goals",
+  "price": -180,
+  "decimal": 1.556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "NJD @ BUF",
+  "bet": "Over 5.5 goals",
+  "price": -178,
+  "decimal": 1.562,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "TBL @ FLA",
+  "bet": "Aleksander Barkov over 0.5 points",
+  "price": -186,
+  "decimal": 1.538,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "WPG @ MIN",
+  "bet": "Joel Eriksson Ek over 0.5 points",
+  "price": -185,
+  "decimal": 1.541,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "TBL @ FLA",
+  "bet": "Jake Guentzel over 0.5 points",
+  "price": -185,
+  "decimal": 1.541,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "VAN @ CGY",
+  "bet": "Over 5.5 goals",
+  "price": -170,
+  "decimal": 1.588,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "NJD @ BUF",
+  "bet": "Rasmus Dahlin over 0.5 points",
+  "price": -180,
+  "decimal": 1.556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "VAN @ CGY",
+  "bet": "Brock Boeser over 0.5 points",
+  "price": -180,
+  "decimal": 1.556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "NJD @ BUF",
+  "bet": "Zach Benson over 0.5 points",
+  "price": -180,
+  "decimal": 1.556,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-26",
+  "game": "PIT @ CAR",
+  "bet": "Seth Jarvis over 0.5 points",
+  "price": -173,
+  "decimal": 1.578,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
  }
 ]
