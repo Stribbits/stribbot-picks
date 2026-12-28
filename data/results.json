@@ -2773,5 +2773,40 @@
   "date": "2026-12-26",
   "bet": "Parlay: NYI-BOS U7.5 + VAN-CGY U7.5",
   "result": "Win"
+ },
+ {
+  "date": "2026-12-27",
+  "bet": "New Jersey Devils moneyline",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-27",
+  "bet": "Edmonton Oilers moneyline",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-27",
+  "bet": "Evan Bouchard over 0.5 points",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-27",
+  "bet": "Under 7.5 goals",
+  "result": "Win"
+ },
+ {
+  "date": "2026-12-27",
+  "bet": "Over 5.5 goals",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-27",
+  "bet": "Nico Hischier over 0.5 points",
+  "result": "Loss"
+ },
+ {
+  "date": "2026-12-27",
+  "bet": "Under 6.5 goals",
+  "result": "Win"
  }
 ]

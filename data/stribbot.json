@@ -3808,5 +3808,75 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-27",
+  "game": "BOS @ NJD",
+  "bet": "New Jersey Devils moneyline",
+  "price": -187,
+  "decimal": 1.5348,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-27",
+  "game": "EDM @ CBJ",
+  "bet": "Edmonton Oilers moneyline",
+  "price": -177,
+  "decimal": 1.565,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-27",
+  "game": "EDM @ CBJ",
+  "bet": "Evan Bouchard over 0.5 points",
+  "price": -240,
+  "decimal": 1.4167,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-27",
+  "game": "BOS @ NJD",
+  "bet": "Under 7.5 goals",
+  "price": -224,
+  "decimal": 1.4464,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-27",
+  "game": "BOS @ NJD",
+  "bet": "Over 5.5 goals",
+  "price": -197,
+  "decimal": 1.5076,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-27",
+  "game": "BOS @ NJD",
+  "bet": "Nico Hischier over 0.5 points",
+  "price": -195,
+  "decimal": 1.5128,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-27",
+  "game": "OTT @ NYI",
+  "bet": "Under 6.5 goals",
+  "price": -160,
+  "decimal": 1.625,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Risky"
  }
 ]
