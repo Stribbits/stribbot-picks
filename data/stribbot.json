@@ -3878,5 +3878,115 @@
   "stake": 5,
   "result": "Win",
   "verdict": "Risky"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "DET @ BUF",
+  "bet": "Buffalo Sabres +1.5",
+  "price": "-330",
+  "decimal": 1.303,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "DET @ BUF",
+  "bet": "Under 7.5 goals",
+  "price": "-289",
+  "decimal": 1.346,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "SJS @ WPG",
+  "bet": "Under 7.5 goals",
+  "price": "-269",
+  "decimal": 1.372,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "LAK @ VAN",
+  "bet": "Los Angeles Kings moneyline",
+  "price": "-232",
+  "decimal": 1.431,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "DET @ BUF",
+  "bet": "Rasmus Dahlin over 0.5 points",
+  "price": "-230",
+  "decimal": 1.435,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "LAK @ VAN",
+  "bet": "Alex Laferriere over 0.5 points",
+  "price": "-205",
+  "decimal": 1.488,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "DET @ BUF",
+  "bet": "Lucas Raymond over 0.5 points",
+  "price": "-195",
+  "decimal": 1.513,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "EDM @ WSH",
+  "bet": "Evan Bouchard over 0.5 points",
+  "price": "-195",
+  "decimal": 1.513,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "DET @ BUF",
+  "bet": "Zach Benson over 0.5 points",
+  "price": "-186",
+  "decimal": 1.538,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "DET @ BUF",
+  "bet": "Jack Quinn over 0.5 points",
+  "price": "-175",
+  "decimal": 1.571,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-28",
+  "game": "SJS @ WPG",
+  "bet": "Over 5.5 goals",
+  "price": "-163",
+  "decimal": 1.613,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
  }
 ]
