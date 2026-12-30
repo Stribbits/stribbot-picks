@@ -3988,5 +3988,165 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "SJS @ CGY",
+  "bet": "Calgary Flames +1.5",
+  "price": "-331",
+  "decimal": 1.3021,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Agree"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "CAR @ PIT",
+  "bet": "Carolina Hurricanes moneyline",
+  "price": "-217",
+  "decimal": 1.4608,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "CAR @ PIT",
+  "bet": "Sebastian Aho over 0.5 points",
+  "price": "-230",
+  "decimal": 1.4348,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "NJD @ UTA",
+  "bet": "Jack Hughes over 0.5 points",
+  "price": "-235",
+  "decimal": 1.4255,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "NJD @ UTA",
+  "bet": "Clayton Keller over 0.5 points",
+  "price": "-215",
+  "decimal": 1.4651,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "DAL @ OTT",
+  "bet": "Tim Stutzle over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "CBJ @ MTL",
+  "bet": "Cole Caufield over 0.5 points",
+  "price": "-200",
+  "decimal": 1.5,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "CAR @ PIT",
+  "bet": "Jackson Blake over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "CBJ @ MTL",
+  "bet": "Lane Hutson over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "DET @ NYR",
+  "bet": "Mika Zibanejad over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "DET @ NYR",
+  "bet": "Adam Fox over 0.5 points",
+  "price": "-190",
+  "decimal": 1.5263,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "DAL @ OTT",
+  "bet": "Wyatt Johnston over 0.5 points",
+  "price": "-184",
+  "decimal": 1.5435,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "DET @ NYR",
+  "bet": "J.T. Miller over 0.5 points",
+  "price": "-185",
+  "decimal": 1.5405,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "CBJ @ MTL",
+  "bet": "Zach Werenski over 0.5 points",
+  "price": "-180",
+  "decimal": 1.5556,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "NJD @ UTA",
+  "bet": "Logan Cooley over 0.5 points",
+  "price": "-175",
+  "decimal": 1.5714,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-29",
+  "game": "PHI @ SEA",
+  "bet": "Travis Konecny over 0.5 points",
+  "price": "-145",
+  "decimal": 1.6897,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Risky"
  }
 ]
