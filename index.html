@@ -147,6 +147,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 .place .bookbtn { display: inline-flex; gap: 6px; align-items: center; }
 .place .bookbtn b { font-family: var(--f-num); font-weight: 600; }
 .place .pays { flex-basis: 100%; }
+.place .trackbtn.on { border-color: var(--accent); color: var(--accent); font-weight: 600; }
 .place .adjbtn { font-size: .85rem; padding: 6px 10px; }
 .place .adjbox { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px; border: 1px dashed var(--line); border-radius: 6px; }
 .place .adjbox[hidden] { display: none; }
@@ -236,11 +237,12 @@ body.pip .tlegs { font-size: .76rem; }
 
 <section aria-labelledby="slip-h">
 <h2 id="slip-h">My bets</h2>
-<p class="note" id="slip-note">Tap Place on Pinnacle or Place on bet365 on a card to track a bet (use Open on … to go to the game on the book), or add your own bet below. Saved on this device only. Sign in to save them to your account and join the standings. Bets from the card settle themselves when the game ends; mark custom bets Won, Lost or Push yourself.</p>
+<p class="note" id="slip-note">Tap Place on Pinnacle or Place on bet365 on a card to track a bet (use Open on … to go to the game on the book), or add your own bet below. Tap Tracking to follow a bet without betting it: it never counts in your profit or the standings. Saved on this device only. Sign in to save them to your account and join the standings. Bets from the card settle themselves when the game ends; mark custom bets Won, Lost or Push yourself.</p>
 <div class="migrate" id="migrate" hidden></div>
 <div class="strip" id="mystrip">
 <div class="stat"><span class="label">My W-L-P</span><b class="num" id="m-rec">0-0-0</b></div>
 <div class="stat"><span class="label" id="m-pl-lab">My profit</span><b class="num" id="m-pl">$0.00</b><span class="hint" id="m-pl-hint" hidden></span></div>
+<div class="stat" id="m-trk-box" hidden><span class="label">Tracking only W-L-P</span><b class="num" id="m-trk">0-0-0</b><span class="hint" id="m-trk-hint"></span></div>
 </div>
 <details class="addbet" id="addbet">
 <summary>Add a custom bet</summary>
@@ -315,7 +317,8 @@ const saveLocal = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); }
 const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 let card = null, mine = loadLocal();
 const BOOKS = { PIN: 'Pinnacle', B365: 'bet365' };
-const priceOf = (p) => { const [v, k] = String(p || '').split('|'); return { v, book: BOOKS[k] || '' }; };
+const priceOf = (p) => { const [v, k] = String(p || '').split('|'); return { v, book: BOOKS[String(k || '').replace(/^T/, '')] || '' }; };
+const isTrack = (b) => /\|T/.test(String(b.price || ''));
 const priceTxt = (p) => { const o = priceOf(p); return o.v + (o.book ? ' ' + o.book : ''); };
 
 // ---- Cloud (Firebase): sign-in, per-player bets, standings ----
@@ -384,7 +387,7 @@ function getCustom() {
 // Custom stats are a starting point: profit = (balance when saved - started with) + bets placed after the save.
 function customPL(cs, list) {
   const since = String(cs.updatedAt || '');
-  const after = list.filter(b => b.result !== 'Pending' && since && String(b.placedAt || '') > since);
+  const after = list.filter(b => !isTrack(b) && b.result !== 'Pending' && since && String(b.placedAt || '') > since);
   const add = after.reduce((s, b) => s + profitOf(b), 0);
   return { base: cs.now - cs.start, add, pl: cs.now - cs.start + add, n: after.length, balance: cs.now + add };
 }
@@ -512,7 +515,7 @@ renderNight();
   renderStandTools(since, hard);
   if (!db) { box.replaceChildren(el('div', 'empty', 'Standings are unavailable right now.')); return; }
   const by = {};
-  allBets.filter(b0 => hard ? String(b0.date || '') >= RESET.day : String(b0.placedAt || '') > since).forEach(b0 => { const b = { ...b0, result: resOf(b0) }; (by[b.uid] = by[b.uid] || []).push(b); });
+  allBets.filter(b0 => !isTrack(b0)).filter(b0 => hard ? String(b0.date || '') >= RESET.day : String(b0.placedAt || '') > since).forEach(b0 => { const b = { ...b0, result: resOf(b0) }; (by[b.uid] = by[b.uid] || []).push(b); });
   const carryOf = (uid) => hard ? (RESET.carry[uid] || 0) : 0;
   let rows = Object.keys({ ...by, ...players }).filter(uid => (by[uid] || []).length || carryOf(uid)).map(uid => {
     const list = by[uid] || []; const t = tally(list);
@@ -568,8 +571,8 @@ async function startCloud() {
   fa.onAuthStateChanged(auth, async (u) => {
     if (unsubMine) { unsubMine(); unsubMine = null; }
     user = u; cloudIds = new Map(); minesReady = false;
-    if (!u) { profile = null; mine = loadLocal(); minesReady = true; $('slip-note').textContent = 'Tap Place on Pinnacle or Place on bet365 on a card to track a bet (use Open on … to go to the game on the book), or add your own bet below. Saved on this device only. Sign in to save them to your account and join the standings. Bets from the card settle themselves when the game ends; mark custom bets Won, Lost or Push yourself.'; renderAcct(); renderMigrate(); renderAll(); return; }
-    $('slip-note').textContent = 'Tap Place on Pinnacle or Place on bet365 on a card to track a bet (use Open on … to go to the game on the book), or add your own bet below. Saved to your account, so they follow you to any device. Bets from the card settle themselves when the game ends; mark custom bets Won, Lost or Push yourself.';
+    if (!u) { profile = null; mine = loadLocal(); minesReady = true; $('slip-note').textContent = 'Tap Place on Pinnacle or Place on bet365 on a card to track a bet (use Open on … to go to the game on the book), or add your own bet below. Tap Tracking to follow a bet without betting it: it never counts in your profit or the standings. Saved on this device only. Sign in to save them to your account and join the standings. Bets from the card settle themselves when the game ends; mark custom bets Won, Lost or Push yourself.'; renderAcct(); renderMigrate(); renderAll(); return; }
+    $('slip-note').textContent = 'Tap Place on Pinnacle or Place on bet365 on a card to track a bet (use Open on … to go to the game on the book), or add your own bet below. Tap Tracking to follow a bet without betting it: it never counts in your profit or the standings. Saved to your account, so they follow you to any device. Bets from the card settle themselves when the game ends; mark custom bets Won, Lost or Push yourself.';
     mine = []; renderAll();
     try {
       const snap = await fs.getDoc(fs.doc(db, 'players', u.uid));
@@ -607,7 +610,9 @@ function tally(list) {
 function setPL(node, pl) { node.textContent = money(pl); node.className = 'num ' + (pl > 0 ? 'pos' : pl < 0 ? 'neg' : ''); }
 
 function renderMine() {
-  const t = tally(mine); $('m-rec').textContent = t.rec;
+  const t = tally(mine.filter(b => !isTrack(b))); $('m-rec').textContent = t.rec;
+  const watched = mine.filter(isTrack), tt = tally(watched);
+  $('m-trk-box').hidden = !watched.length; $('m-trk').textContent = tt.rec; $('m-trk-hint').textContent = `${money(tt.pl)} if you had bet them · ${tt.pend} pending`;
   const cs = getCustom(), hint = $('m-pl-hint');
   if (cs) { const c = customPL(cs, mine); setPL($('m-pl'), c.pl); $('m-pl-lab').textContent = 'My profit (custom stats)'; hint.hidden = false; hint.textContent = `Started $${cs.start.toFixed(2)} · $${cs.now.toFixed(2)} when saved · ${money(c.add)} from ${c.n} bet${c.n === 1 ? '' : 's'} since · balance about $${c.balance.toFixed(2)}`; }
   else { setPL($('m-pl'), t.pl); $('m-pl-lab').textContent = 'My profit'; hint.hidden = true; }
@@ -627,7 +632,7 @@ function renderMine() {
   const rows = shown.slice().sort((a, b) => ((b.result === 'Pending') - (a.result === 'Pending')) || String(b.placedAt).localeCompare(String(a.placedAt)));
   box.replaceChildren(...rows.map(b => {
     const row = el('div', 'row'), w = el('div', 'what');
-    w.append(el('div', '', b.bet), el('div', 'meta', [b.date, b.game, priceTxt(b.price), '$' + b.stake.toFixed(2), b.custom ? 'custom' : ''].filter(Boolean).join(' · ')));
+    w.append(el('div', '', b.bet), el('div', 'meta', [b.date, b.game, priceTxt(b.price), '$' + b.stake.toFixed(2), b.custom ? 'custom' : '', isTrack(b) ? 'tracking only' : ''].filter(Boolean).join(' · ')));
     const g = el('div', 'grade');
     const setRes = (res) => { save(mine.map(x => x.id === b.id ? { ...x, result: res } : x)); renderAll(); };
     if (b.result === 'Pending') {
@@ -637,8 +642,8 @@ function renderMine() {
     } else {
       const p = profitOf(b);
       const undo = el('button', 'x', 'Undo'); undo.addEventListener('click', () => setRes('Pending'));
-      g.append(el('span', 'res ' + (p > 0 ? 'pos' : p < 0 ? 'neg' : ''), (b.result === 'Push' ? 'Push ' : '') + money(p)), undo);
-      if (b.custom) { const rm = el('button', 'x', 'Remove'); rm.addEventListener('click', () => { save(mine.filter(x => x.id !== b.id)); renderAll(); }); g.append(rm); }
+      g.append(el('span', 'res ' + (p > 0 ? 'pos' : p < 0 ? 'neg' : ''), (b.result === 'Push' ? 'Push ' : '') + (isTrack(b) ? 'Would be ' : '') + money(p)), undo);
+      if (b.custom || isTrack(b)) { const rm = el('button', 'x', 'Remove'); rm.addEventListener('click', () => { save(mine.filter(x => x.id !== b.id)); renderAll(); }); g.append(rm); }
     }
     row.append(w, g); return row;
   }));
@@ -686,20 +691,21 @@ function renderBoard() {
     [['Agent 1', r.agent1], ['Agent 2', r.agent2], ['Agent 3', r.agent3], ...(r.agent4 ? [['Agent 4', r.agent4]] : []), ['Analysts', r.analysts]].forEach(([k, v]) => { const c = el('span', 'chip'); c.append(el('em', '', k), document.createTextNode(v || '—')); chips.append(c); });
     a.append(chips, el('p', 'obj', 'Strongest objection: ' + (r.objection || '—')));
     if (r.why) a.append(el('p', 'why', 'In short: ' + r.why));
-    const pl = placeRow(r, r.bet, r.game, mine.find(b => b.date === card.date && b.bet === r.bet && b.game === r.game));
+    const pl = placeRow(r, r.bet, r.game, b => b.date === card.date && b.bet === r.bet && b.game === r.game);
     pl.append(parBtn(r));
     a.append(pl); return a;
   }));
 }
 
 (() => { const s = document.getElementById('pin-site'); if (!s) return; try { s.value = localStorage.getItem('stribbot-pinsite') || 'ca'; } catch (e) {} s.addEventListener('change', () => { try { localStorage.setItem('stribbot-pinsite', s.value); } catch (e) {} }); })();
-function placeRow(r, betName, game, done) {
+function placeRow(r, betName, game, isMine) {
+const done = mine.find(b => isMine(b) && !isTrack(b)), watch = mine.find(b => isMine(b) && isTrack(b));
 const pl = el('div', 'place');
 const statBtn = () => { if (!r.stats_url) return null; const a = el('a', 'statbtn', 'Stat line'); a.href = r.stats_url; a.target = '_blank'; a.rel = 'noopener'; a.title = 'Open the stats behind this bet on NHL.com'; return a; };
 const pinUrl = () => { const raw = safeBookUrl((r.books || {}).pinnacle_url || r.pinnacle_url) || PIN_LEAGUE; return safeBookUrl(pinSite(raw)); };
 const pinExact = !!safeBookUrl((r.books || {}).pinnacle_url || r.pinnacle_url) && ((r.books || {}).pinnacle_url || r.pinnacle_url) !== PIN_LEAGUE;
 const pinBtn = () => extLink('statbtn openbtn pin', 'Open on Pinnacle', pinUrl, pinExact ? 'Open this game on Pinnacle (links only: you place the bet yourself)' : 'Open the NHL page on Pinnacle (this game\'s link was not found)');
-if (done) { const sp = el('span', 'placed'); sp.append(document.createTextNode('Tracking '), el('b', '', '$' + done.stake.toFixed(2)), document.createTextNode(`${priceOf(done.price).book ? ' on ' + priceOf(done.price).book : ''} · ${done.result === 'Pending' ? 'pending' : done.result.toLowerCase()}`)); pl.append(sp, copyBtn(() => stakeNum(done.stake), 'stake')); if (done.result === 'Pending') pl.append(pinBtn()); const sb0 = statBtn(); if (sb0) pl.append(sb0); return pl; }
+if (done) { const sp = el('span', 'placed'); sp.append(document.createTextNode('Placed '), el('b', '', '$' + done.stake.toFixed(2)), document.createTextNode(`${priceOf(done.price).book ? ' on ' + priceOf(done.price).book : ''} · ${done.result === 'Pending' ? 'pending' : done.result.toLowerCase()}`)); pl.append(sp, copyBtn(() => stakeNum(done.stake), 'stake')); if (done.result === 'Pending') pl.append(pinBtn()); const sb0 = statBtn(); if (sb0) pl.append(sb0); return pl; }
 const bk = r.books || {};
 const okey2 = 'stribbot-odds|' + card.date + '|' + betName + '|' + (game || '');
 let ov = {}; try { ov = JSON.parse(localStorage.getItem(okey2) || '{}') || {}; } catch (e) { ov = {}; }
@@ -718,11 +724,23 @@ opts.forEach(x => {
 const btn = el('button', 'bookbtn' + ((bk.best || 'pinnacle') === (x.k === 'PIN' ? 'pinnacle' : 'bet365') && x.o ? ' primary' : ''));
 btns[x.k] = btn; setBtn(x);
 btn.addEventListener('click', () => { const s = parseFloat(inp.value); if (!(s > 0)) { pays.textContent = 'Enter a stake above $0'; return; }
-save(mine.concat([{ id: newId(), date: card.date, game, bet: betName, price: x.o.price + '|' + x.k, decimal: Math.round(x.o.decimal * 1000) / 1000, stake: Math.round(s * 100) / 100, result: 'Pending', placedAt: new Date().toISOString() }]));
+save(mine.filter(b => !(isMine(b) && isTrack(b))).concat([{ id: newId(), date: card.date, game, bet: betName, price: x.o.price + '|' + x.k, decimal: Math.round(x.o.decimal * 1000) / 1000, stake: Math.round(s * 100) / 100, result: 'Pending', placedAt: new Date().toISOString() }]));
 renderAll(); });
 pl.append(btn);
 if (x.k === 'PIN') pl.append(pinBtn()); else if (bookUrl(x.k)) pl.append(extLink('statbtn openbtn', 'Open on ' + BOOKS[x.k], () => bookUrl(x.k), 'Open this game on ' + BOOKS[x.k] + ' without tracking a bet'));
 });
+const trk = el('button', 'trackbtn' + (watch ? ' on' : ''), watch ? '✓ Tracking' : 'Tracking'); trk.type = 'button';
+trk.setAttribute('aria-pressed', String(!!watch));
+trk.title = watch ? `Tracking only at ${priceTxt(watch.price)} for $${watch.stake.toFixed(2)}. Tap to stop.` : 'Follow this without betting. It never counts in your profit or the standings.';
+trk.disabled = !watch && !opts.some(x => x.o);
+trk.addEventListener('click', () => {
+  if (watch) { save(mine.filter(b => b.id !== watch.id)); renderAll(); return; }
+  const s = parseFloat(inp.value); if (!(s > 0)) { pays.textContent = 'Enter a stake above $0'; return; }
+  const want = bk.best === 'bet365' ? 'B365' : 'PIN', x = opts.find(q => q.k === want && q.o) || opts.find(q => q.o); if (!x) return;
+  save(mine.concat([{ id: newId(), date: card.date, game, bet: betName, price: x.o.price + '|T' + x.k, decimal: Math.round(x.o.decimal * 1000) / 1000, stake: Math.round(s * 100) / 100, result: 'Pending', placedAt: new Date().toISOString() }]));
+  renderAll();
+});
+pl.append(trk);
 const adj = el('button', 'adjbtn', 'Adjust odds'); adj.type = 'button'; adj.title = 'Change the odds for yourself only (saved on this device)';
 const box = el('div', 'adjbox'); box.hidden = true;
 const fields = {};
@@ -814,14 +832,17 @@ const upd = () => { const s = parseFloat(inp.value) || 0, o = own(); if (oi.valu
 inp.addEventListener('input', upd); oi.addEventListener('input', upd);
 const tags = legs.map(r => '#' + r.rank).join(' + ');
 let name = `My parlay ${tags}: ${legs.map(shortLeg).join(', ')}`; if (name.length > 120) name = `My parlay ${tags}`;
-const place = (k, dec) => { const s = parseFloat(inp.value); if (!(s > 0)) { pays.textContent = 'Enter a stake above $0'; return; }
+const place = (k, dec, track) => { const s = parseFloat(inp.value); if (!(s > 0)) { pays.textContent = 'Enter a stake above $0'; return; }
 const o = own(); if (oi.value.trim() && !o) { pays.textContent = 'Odds like -150, +120 or 2.4'; oi.focus(); return; }
 const d = o ? o.decimal : dec;
-save(mine.concat([{ id: newId(), date: card.date, game: [...new Set(games)].join(' / '), bet: name, price: (o ? o.price : toAm(d)) + '|' + k, decimal: Math.round(d * 1000) / 1000, stake: Math.round(s * 100) / 100, result: 'Pending', placedAt: new Date().toISOString() }]));
+save(mine.concat([{ id: newId(), date: card.date, game: [...new Set(games)].join(' / '), bet: name, price: (o ? o.price : toAm(d)) + '|' + (track ? 'T' : '') + k, decimal: Math.round(d * 1000) / 1000, stake: Math.round(s * 100) / 100, result: 'Pending', placedAt: new Date().toISOString() }]));
 psel = []; saveSel(); renderAll(); };
 pl.append(lab);
 [['PIN', dPin], ['B365', dB]].forEach(([k, d]) => { const b = el('button', 'bookbtn' + (k === 'PIN' ? ' primary' : '')); b.type = 'button'; b.replaceChildren(document.createTextNode('Place on ' + BOOKS[k]), el('b', '', d ? toAm(d) : '—')); b.disabled = !d && !oi.value.trim(); b.addEventListener('click', () => place(k, d)); oi.addEventListener('input', () => { b.disabled = !d && !oi.value.trim(); }); pl.append(b); });
-pl.append(ol, pays); box.append(pl, el('p', 'note', 'Tracked in the live tracker and settled automatically when every game ends (open the site after the games to settle it).')); upd();
+const trk = el('button', 'trackbtn', 'Tracking'); trk.type = 'button'; trk.title = 'Follow this parlay without betting. It never counts in your profit or the standings.';
+const syncTrk = () => { trk.disabled = !dPin && !dB && !oi.value.trim(); }; syncTrk(); oi.addEventListener('input', syncTrk);
+trk.addEventListener('click', () => (dPin || !dB ? place('PIN', dPin, true) : place('B365', dB, true)));
+pl.append(trk, ol, pays); box.append(pl, el('p', 'note', 'Tracked in the live tracker and settled automatically when every game ends (open the site after the games to settle it).')); upd();
 }
 
 // ---- Live tracker (ESPN public scoreboard; whenever a game is on, plus 7 PM - 1 AM ET) ----
@@ -956,7 +977,7 @@ const allFinal = it.legs.every(l => { const e = l.t && findEv(l.t); return e && 
 if (allFinal && it.b.result === 'Pending' && !autoDone.has(it.b.id) && ['win', 'lose', 'push'].includes(state)) settle.push([it.b.id, { win: 'Win', lose: 'Loss', push: 'Push' }[state]]);
 const row = el('div', 'row'), w = el('div', 'what');
 const o = priceOf(it.b.price), d = Number(it.b.decimal) || 1;
-w.append(el('div', '', (it.num != null ? `#${it.num} ` : '') + it.name), el('div', 'meta', [`$${it.b.stake.toFixed(2)}`, o.v + (o.book ? ' on ' + o.book : ''), state === 'win' ? 'pays ' + money(it.b.stake * (d - 1)) : 'to win ' + money(it.b.stake * (d - 1))].join(' · ')));
+w.append(el('div', '', (it.num != null ? `#${it.num} ` : '') + it.name), el('div', 'meta', [isTrack(it.b) ? 'Tracking only' : '', `$${it.b.stake.toFixed(2)}`, o.v + (o.book ? ' on ' + o.book : ''), state === 'win' ? 'pays ' + money(it.b.stake * (d - 1)) : 'to win ' + money(it.b.stake * (d - 1))].filter(Boolean).join(' · ')));
 const ul = el('ul', 'tlegs');
 legs.forEach(x => { const li = el('li', x.state); if (it.parlay) { li.append(el('b', '', x.bet + ': ')); } li.append(document.createTextNode(x.txt)); ul.append(li); });
 w.append(ul);
@@ -1001,7 +1022,7 @@ figs.append(f('Price', r.price), f('Needs', pct(r.breakeven)), f('Chance', pct(r
 if (r.note) a.append(el('p', 'obj', r.note));
 if (r.why) a.append(el('p', 'why', 'In short: ' + r.why));
 const label = 'Parlay: ' + (r.short || r.bet);
-const pl = placeRow(r, label, r.game, mine.find(b => b.date === card.date && b.bet === label));
+const pl = placeRow(r, label, r.game, b => b.date === card.date && b.bet === label);
 a.append(pl); return a;
 }));
 }
@@ -1013,7 +1034,7 @@ if (!card || !card.date) { box.replaceChildren(el('div', 'empty', 'No card poste
 const singles = new Map((card.bets || []).map(r => [r.bet + '|' + r.game, r.rank]));
 const pars = new Map((card.parlays || []).map(r => ['Parlay: ' + (r.short || r.bet), r.rank]));
 const by = {};
-allBets.filter(b => b.date === card.date).forEach(b => {
+allBets.filter(b => b.date === card.date && !isTrack(b)).forEach(b => {
 const s = singles.get(b.bet + '|' + b.game), p = pars.has(b.bet) ? pars.get(b.bet) : (String(b.bet).startsWith('My parlay #') ? 'own' : null);
 if (s == null && p == null) return;
 const o = by[b.uid] = by[b.uid] || { s: [], p: [], total: 0, ret: 0 };
