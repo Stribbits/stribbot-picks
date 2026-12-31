@@ -4148,5 +4148,25 @@
   "stake": 5,
   "result": "Loss",
   "verdict": "Risky"
+ },
+ {
+  "date": "2026-12-30",
+  "game": "EDM @ BOS",
+  "bet": "Evan Bouchard over 0.5 points",
+  "price": "-230",
+  "decimal": 1.435,
+  "stake": 5,
+  "result": "Win",
+  "verdict": "Iffy"
+ },
+ {
+  "date": "2026-12-30",
+  "game": "EDM @ BOS",
+  "bet": "Boston Bruins +1.5",
+  "price": "-209",
+  "decimal": 1.478,
+  "stake": 5,
+  "result": "Loss",
+  "verdict": "Iffy"
  }
 ]
