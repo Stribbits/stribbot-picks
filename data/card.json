@@ -6,8 +6,8 @@
  "ranking": "Pinnacle no-vig win chance",
  "plan_version": "v2 + confidence tiers",
  "status": "draft (6:30 PM re-check pending)",
- "note": "Draft (6:30 PM re-check pending). Original Agent 1 picks locked at 5:40 PM ET before any agent contact. COL@UTA (6:00 PM) was verified at ~5:40 PM: both goalies Confirmed (DFO + RotoWire), DFO lines and PP1 checked; it starts before the re-check. Watch at 6:30: Hintz linemates (Seguin returning per NHL.com/DFO lines but still on DFO IR list; Hyry GTD); Skinner and Korpisalo are Likely on DFO. PP-time API (api.nhle.com/stats) blocked from the browser (CORS), game-log PPP used instead. Ledger: only the 7 picked rows were written; the ledger collection is at 24,998 of 25,000 documents, so the other 393 priced rows could not be stored.",
- "updatedAt": "2026-12-31T22:20:17Z",
+ "note": "Draft (6:30 PM re-check pending). Original Agent 1 picks locked at 5:16 PM ET (22:16 UTC) before any agent contact. COL@UTA (6:00 PM) was verified at about 5:15 PM ET: both goalies Confirmed (DFO + RotoWire), DFO lines and PP1 checked; it starts before the re-check. Watch at 6:30: Hintz linemates (Seguin returning per NHL.com/DFO lines but still on DFO IR list; Hyry GTD); Skinner and Korpisalo are Likely on DFO. PP-time API (api.nhle.com/stats) blocked from the browser (CORS), game-log PPP used instead. Ledger: only the 7 picked rows were written; the ledger collection is at 24,998 of 25,000 documents, so the other 393 priced rows could not be stored.",
+ "updatedAt": "2026-12-31T22:22:46Z",
  "bets": [
   {
    "rank": 1,
@@ -46,7 +46,7 @@
     "pinnacle": -213,
     "bet365": -230,
     "best": "pinnacle",
-    "bet365_note": "bet365 game lines read 6:10 PM; worse than Pinnacle"
+    "bet365_note": "bet365 read 5:21 PM ET; worse than Pinnacle"
    },
    "track": {
     "type": "spread",
@@ -93,7 +93,7 @@
     "pinnacle": -211,
     "bet365": -230,
     "best": "pinnacle",
-    "bet365_note": "bet365 game lines read 6:10 PM; worse than Pinnacle"
+    "bet365_note": "bet365 read 5:21 PM ET; worse than Pinnacle"
    },
    "track": {
     "type": "spread",
@@ -138,9 +138,9 @@
    "status": "Pending",
    "books": {
     "pinnacle": -185,
-    "bet365": null,
+    "bet365": -140,
     "best": "pinnacle",
-    "bet365_note": "bet365 props not read this run"
+    "bet365_note": "FRIENDS NOTE: bet365 -140 beats Pinnacle fair (61.6% x 1.714 = 1.056); Steve still bets Pinnacle -185"
    },
    "track": {
     "type": "player",
@@ -189,7 +189,7 @@
     "pinnacle": -221,
     "bet365": -230,
     "best": "pinnacle",
-    "bet365_note": "bet365 game lines read 6:10 PM; worse than Pinnacle"
+    "bet365_note": "bet365 read 5:21 PM ET; worse than Pinnacle"
    },
    "track": {
     "type": "spread",
@@ -234,9 +234,9 @@
    "status": "Pending",
    "books": {
     "pinnacle": -195,
-    "bet365": null,
+    "bet365": -220,
     "best": "pinnacle",
-    "bet365_note": "bet365 props not read this run"
+    "bet365_note": "bet365 read 5:21 PM ET; worse than Pinnacle"
    },
    "track": {
     "type": "player",
@@ -283,9 +283,9 @@
    "status": "Pending",
    "books": {
     "pinnacle": -186,
-    "bet365": null,
+    "bet365": -190,
     "best": "pinnacle",
-    "bet365_note": "bet365 props not read this run"
+    "bet365_note": "bet365 read 5:21 PM ET; worse than Pinnacle"
    },
    "track": {
     "type": "player",
@@ -332,9 +332,9 @@
    "status": "Pending",
    "books": {
     "pinnacle": -185,
-    "bet365": null,
+    "bet365": -200,
     "best": "pinnacle",
-    "bet365_note": "bet365 props not read this run"
+    "bet365_note": "bet365 read 5:21 PM ET; worse than Pinnacle"
    },
    "track": {
     "type": "player",
@@ -400,7 +400,7 @@
  ],
  "parlay_note": "Parlays are tracked separately from singles. One parlay: the two joint-pick +1.5 legs (8 PM and 9 PM games).",
  "track_shelf": [
-  "bet365 friends flags: none on game lines (all bet365 +1.5s at -230, totals and MLs worse than Pinnacle no-vig x1.025); bet365 player-prop tabs not read this run.",
+  "bet365 friends flags (p_mkt x bet365 decimal >= 1.025, friends note only, not Steve's Pinnacle bet): Roope Hintz over 0.5 points -140 (Pinnacle -185, no-vig 61.6%, 1.056); Jonathan Huberdeau over 0.5 points +130 (Pinnacle +100, 46.1%, 1.061); Simon Nemec over 0.5 points +132 (Pinnacle +105, 45.1%, 1.045); Roope Hintz over 2.5 shots +185 (Pinnacle +140, 37.8%, 1.076; model DATA CHECK, lower). Game lines: none. bet365 assists tab not read.",
   "Cale Makar over 0.5 points -171 (59.96% no-vig, model 64.6%) - just under the Iffy line.",
   "Unders 6.5 picked by RotoWire: COL@UTA u6.5 +102 (48.1%), WPG@CGY u6.5 -118 (52.7%) - tracked, not carded.",
   "DATA CHECK rows: 50 (mostly COL@UTA totals/team totals and some props where the model disagrees by 8+ points)."
@@ -555,7 +555,7 @@
   "added": [],
   "swaps": [],
   "agent3_chat": "https://chatgpt.com/c/6b36d472-0ab4-83e8-b109-eb6f596311af (old chat 6b11ff43 full; new chat started)",
-  "note": "COL@UTA was not sent in the blind round because it starts at 6:00 PM, before the agents could reply."
+  "note": "COL@UTA was left out of the blind round because Agent 1 misread the clock (thought it was near 6 PM; it was about 5:15 PM). Its picks were shown to both agents in the reveal round, so no blind COL@UTA picks exist tonight. The reveal message said \"locked 5:40 PM\"; the true lock time is 22:16 UTC (5:16 PM ET)."
  },
  "pros": [
   {
