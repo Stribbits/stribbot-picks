@@ -126,6 +126,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 .tabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
 .stand td.picks { white-space: normal; }
 .pk { display: inline-block; font-family: var(--f-num); background: var(--chip); border-radius: 6px; padding: 1px 7px; margin: 2px 4px 2px 0; font-size: .85rem; white-space: nowrap; }
+.pk.cu { white-space: normal; overflow-wrap: anywhere; }
 /* Header sign-in (top right) */
 .hdr { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
 .hdr .brand { min-width: 0; flex: 1 1 320px; }
@@ -318,7 +319,7 @@ body.pip .tlegs { font-size: .76rem; }
 
 <section aria-labelledby="night-h">
 <h2 id="night-h">Tonight's bets</h2>
-<p class="note">What each signed-in player has placed from tonight's card. Numbers are card numbers from Tonight's top 10 and Top parlays, with the stake and book on each; "own" is a parlay a player built with Add to parlay.</p>
+<p class="note">What each signed-in player has bet tonight. Numbers are card numbers from Tonight's top 10 and Top parlays, with the stake and book on each; "own" is a parlay a player built with Add to parlay, and (Custom) is a bet a player added themselves.</p>
 <div class="stand" id="night"><div class="empty">Loading…</div></div>
 </section>
 
@@ -1086,18 +1087,19 @@ const singles = new Map((card.bets || []).map(r => [r.bet + '|' + r.game, r.rank
 const pars = new Map((card.parlays || []).map(r => ['Parlay: ' + (r.short || r.bet), r.rank]));
 const by = {};
 allBets.filter(b => b.date === card.date && !isTrack(b)).forEach(b => {
-const s = singles.get(b.bet + '|' + b.game), p = pars.has(b.bet) ? pars.get(b.bet) : (String(b.bet).startsWith('My parlay #') ? 'own' : null);
+const cu = !!b.custom, cuPar = cu && /\bparlay\b/i.test(b.bet);
+const s = cu ? (cuPar ? null : '(Custom)') : singles.get(b.bet + '|' + b.game), p = cu ? (cuPar ? '(Custom)' : null) : pars.has(b.bet) ? pars.get(b.bet) : (String(b.bet).startsWith('My parlay #') ? 'own' : null);
 if (s == null && p == null) return;
 const o = by[b.uid] = by[b.uid] || { s: [], p: [], total: 0, ret: 0 };
 const stake = Number(b.stake) || 0;
-(s != null ? o.s : o.p).push({ n: s != null ? s : p, stake });
+(s != null ? o.s : o.p).push({ n: s != null ? s : p, stake, cu, name: cu ? [b.bet, priceTxt(b.price)].filter(Boolean).join(' ') : '' });
 o.total += stake;
 o.ret += stake * (Number(b.decimal) || 0);
 });
 const uids = Object.keys(by);
-if (!uids.length) { box.replaceChildren(el('div', 'empty', 'No one has placed a bet from tonight\'s card yet.')); return; }
+if (!uids.length) { box.replaceChildren(el('div', 'empty', 'No one has placed a bet tonight yet.')); return; }
 const fmt = v => '$' + (Math.round(v * 100) % 100 ? v.toFixed(2) : String(Math.round(v)));
-const cell = list => { const td = el('td', 'picks'); if (!list.length) td.textContent = '—'; list.sort((a, b) => String(a.n).localeCompare(String(b.n), undefined, { numeric: true })).forEach(x => td.append(el('span', 'pk', `${x.n} (${fmt(x.stake)})`))); return td; };
+const cell = list => { const td = el('td', 'picks'); if (!list.length) td.textContent = '—'; list.sort((a, b) => (a.cu - b.cu) || String(a.n).localeCompare(String(b.n), undefined, { numeric: true })).forEach(x => td.append(el('span', x.cu ? 'pk cu' : 'pk', `${x.n}${x.name ? ' ' + x.name : ''} (${fmt(x.stake)})`))); return td; };
 const table = el('table'); const head = el('tr');
 [['Name', ''], ['Singles', ''], ['Parlays', ''], ['Stake total', 'r'], ['Return total', 'r']].forEach(([h, c]) => head.append(el('th', c, h)));
 const thead = el('thead'); thead.append(head); const tb = el('tbody');
