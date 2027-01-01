@@ -194,23 +194,38 @@ body.pip .tlegs { font-size: .76rem; }
 .gmteam .rec { font-size: .76rem; color: var(--muted); font-family: var(--f-num); }
 .gmteam .sc { font-family: var(--f-display); font-weight: 700; font-size: 2rem; line-height: 1; }
 .gmteam .ml { font-family: var(--f-num); font-size: .88rem; }
-.gmteam.lost .sc, .gmteam.lost .nm { color: var(--muted); }
+.gmtop b.fin { background: var(--chip); border-radius: 4px; padding: 2px 8px; text-transform: uppercase; font-size: .76rem; }
 .gmpl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 14px; border-top: 1px solid var(--line); margin-top: 6px; padding: 10px 14px; }
 .gmpl .label { grid-column: 1 / -1; }
-.gmcol { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
-.gmcol > b { font-size: .74rem; color: var(--muted); letter-spacing: .05em; }
-.gmp { display: flex; align-items: center; gap: 7px; font-size: .8rem; min-width: 0; }
-.gmp span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; flex: 1; }
-.gmp i { font-style: normal; font-family: var(--f-num); font-weight: 600; font-size: .76rem; white-space: nowrap; }
+.gmgoals { border-top: 1px solid var(--line); margin-top: 6px; padding: 10px 0 8px; display: flex; flex-direction: column; gap: 7px; }
+.gmgoals > .label, .gmgoals > .gmnone { padding: 0 14px; }
+.gmtrack { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 14px; padding: 0 14px; scrollbar-width: none; position: relative; }
+.gmtrack::-webkit-scrollbar { display: none; }
+.gmtrack:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.gmgoal { flex: 0 0 89%; box-sizing: border-box; scroll-snap-align: start; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 8px; padding: 9px 8px; min-width: 0; }
+.gmgoal:only-child { flex-basis: 100%; }
+.gmgoal img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; background: var(--chip); flex: none; }
+.gmgoal > div { flex: 1; min-width: 0; font-size: .73rem; line-height: 1.4; }
+.gmgoal .who { font-weight: 600; font-size: .84rem; }
+.gmgoal .who span { color: var(--muted); font-weight: 400; }
+.gmplay { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); display: grid; place-items: center; }
+.gmplay::before { content: ""; border-left: 8px solid #fff; border-top: 5px solid transparent; border-bottom: 5px solid transparent; margin-left: 2px; }
+.gmplay:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.gmnav { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.gmnav button { border: 0; background: none; color: var(--accent); font-size: 1.2rem; line-height: 1; padding: 2px 8px; }
+.gmnav button:disabled { color: var(--muted); }
+.gmdash { display: flex; gap: 4px; }
+.gmdash i { width: 14px; height: 2px; background: var(--line); }
+.gmdash i.on { background: var(--accent); }
 .gmlead { display: flex; align-items: center; gap: 9px; min-width: 0; }
 .gmlead img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; background: var(--chip); flex: none; }
 .gmlead div { min-width: 0; font-size: .84rem; line-height: 1.25; }
 .gmlead div div:first-child { font-weight: 600; }
 .gmlead div div:last-child { color: var(--muted); font-size: .78rem; }
 .gmnone { grid-column: 1 / -1; color: var(--muted); font-size: .8rem; }
-.gmlinks { display: flex; flex-wrap: wrap; gap: 4px 16px; border-top: 1px solid var(--line); padding: 9px 14px; font-size: .78rem; }
-.gmlinks a { color: var(--ink); text-decoration: none; }
-.gmlinks a:hover { text-decoration: underline; }
+.gmlinks { display: flex; gap: 8px; padding: 4px 14px 12px; font-size: .76rem; }
+.gmlinks a { flex: 1 1 0; text-align: center; white-space: nowrap; border: 1px solid var(--line); border-radius: 7px; padding: 6px 4px; color: var(--accent); font-weight: 600; text-decoration: none; }
+.gmlinks a:hover { border-color: var(--accent); }
 .gmlinks a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* Past bets toggle */
 .pasttog { align-self: flex-start; font-size: .85rem; color: var(--muted); }
@@ -1097,23 +1112,26 @@ tb.append(tr);
 table.append(thead, tb); box.replaceChildren(table);
 }
 
-const night = { date: '', events: [], pts: {}, at: 0, err: false, busy: false };
+const night = { date: '', events: [], info: {}, pos: {}, at: 0, err: false, busy: false };
 const nightDate = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(Date.now() - 6 * 3600000));
 const gmState = (e) => e.status.type.state === 'post' && !e.status.type.completed ? 'off' : e.status.type.state;
 const gmDue = (e) => gmState(e) === 'in' || (gmState(e) === 'pre' && Date.parse(e.date) <= Date.now() + 10 * 60000);
 const httpsUrl = (u) => /^https:\/\//.test(u || '') ? u : null;
-function gamePoints(plays) {
-const by = {};
-(plays || []).filter(p => p.scoringPlay && (p.period && p.period.displayValue) !== 'SO').forEach(p => {
-const tm = by[p.team && p.team.id] = by[p.team && p.team.id] || {};
-(p.participants || []).forEach(x => {
-if (x.type !== 'scorer' && x.type !== 'assister') return;
-const o = tm[x.athlete.id] = tm[x.athlete.id] || { name: x.athlete.shortName || x.athlete.displayName, full: x.athlete.displayName, g: 0, a: 0 };
-if (x.type === 'scorer') o.g++; else o.a++;
+function gameInfo(d) {
+const goals = (d.plays || []).filter(p => p.scoringPlay && (p.period && p.period.displayValue) !== 'SO').map(p => {
+const who = (p.participants || []).find(x => x.type === 'scorer');
+return { team: p.team && p.team.id, name: who ? who.athlete.displayName : 'Goal', img: who && who.athlete.headshot && who.athlete.headshot.href, n: who && who.ytdGoals,
+assists: (p.participants || []).filter(x => x.type === 'assister').map(x => x.athlete.shortName + (x.ytdAssists ? ' (' + x.ytdAssists + ')' : '')),
+away: p.awayScore, home: p.homeScore, per: (p.period && p.period.displayValue) || '', clock: ((p.clock && p.clock.displayValue) || '').padStart(5, '0'), clip: null };
 });
+const clips = (d.videos || []).filter(v => /\b(goal|scores|nets|buries)\b/i.test(v.headline || '') && !/\b(save|saves|robs|denies|assist|assists)\b/i.test(v.headline || '')).sort((x, y) => Date.parse(x.originalPublishDate) - Date.parse(y.originalPublishDate));
+new Set(goals.map(g => g.name)).forEach(name => {
+const gs = goals.filter(g => g.name === name), vs = clips.filter(v => normName(v.headline).startsWith(normName(name)));
+if (gs.length === vs.length) gs.forEach((g, i) => { g.clip = vs[i].links && vs[i].links.web && vs[i].links.web.href; });
 });
-Object.keys(by).forEach(k => { by[k] = Object.values(by[k]).sort((x, y) => (y.g + y.a) - (x.g + x.a) || y.g - x.g || x.name.localeCompare(y.name)); });
-return by;
+const sog = {};
+((d.boxscore && d.boxscore.teams) || []).forEach(t => { const x = (t.statistics || []).find(q => q.name === 'shotsTotal'); if (x) sog[t.team.id] = x.displayValue; });
+return { goals, sog };
 }
 async function pollGames() {
 if (night.busy) return;
@@ -1124,13 +1142,13 @@ try {
 const r = await fetch(ESPN + 'scoreboard?dates=' + date.replace(/-/g, ''));
 if (!r.ok) throw new Error('scoreboard ' + r.status);
 const evs = (await r.json()).events || [];
-if (date !== night.date) night.pts = {};
+if (date !== night.date) { night.info = {}; night.pos = {}; }
 night.date = date; night.events = evs; night.at = Date.now(); night.err = false;
 renderGames();
 await Promise.all(evs.map(async e => {
-const st = gmState(e), had = night.pts[e.id];
+const st = gmState(e), had = night.info[e.id];
 if ((st !== 'in' && st !== 'post') || (had && had.final)) return;
-try { const q = await fetch(ESPN + 'summary?event=' + e.id); if (!q.ok) return; night.pts[e.id] = { final: st === 'post', by: gamePoints((await q.json()).plays) }; } catch (err) {}
+try { const q = await fetch(ESPN + 'summary?event=' + e.id); if (!q.ok) return; night.info[e.id] = { final: st === 'post', ...gameInfo(await q.json()) }; } catch (err) {}
 }));
 } catch (e) { night.err = true; }
 night.busy = false;
@@ -1138,6 +1156,41 @@ renderGames();
 }
 function gmImg(src, alt) { const i = el('img'); i.alt = alt || ''; i.loading = 'lazy'; i.decoding = 'async'; i.addEventListener('error', () => { i.style.visibility = 'hidden'; }); if (httpsUrl(src)) i.src = src; else i.style.visibility = 'hidden'; return i; }
 const gmFace = (u) => { const m = /^https:\/\/a\.espncdn\.com(\/i\/headshots\/[\w\/.-]+)$/.exec(u || ''); return m ? 'https://a.espncdn.com/combiner/i?img=' + m[1] + '&w=116&h=84' : u; };
+function goalStrip(e, teams, goals, isLive) {
+const wrap = el('div', 'gmgoals'), track = el('div', 'gmtrack'), dash = el('div', 'gmdash');
+wrap.append(el('div', 'label', 'Goals'));
+track.tabIndex = 0; track.setAttribute('role', 'group'); track.setAttribute('aria-label', 'Goals, ' + e.name);
+goals.forEach(g => {
+const c = el('div', 'gmgoal'), t = el('div'), who = el('div', 'who', g.name), sc = el('div');
+if (g.n) who.append(el('span', '', ' (' + g.n + ')'));
+teams.forEach((tm, i) => { const mine = tm.team.id === g.team; sc.append(i ? ' - ' : '', el(mine ? 'b' : 'span', '', tm.team.abbreviation + ' ' + (tm.homeAway === 'home' ? g.home : g.away))); });
+sc.append(' (' + g.per + ' - ' + g.clock + ')');
+t.append(who, el('div', '', g.assists.length ? g.assists.join(', ') : 'Unassisted'), sc);
+c.append(gmImg(gmFace(g.img)), t);
+if (httpsUrl(g.clip)) { const v = el('a', 'gmplay'); v.href = g.clip; v.target = '_blank'; v.rel = 'noopener noreferrer'; v.title = 'Watch this goal'; v.setAttribute('aria-label', 'Watch the ' + g.name + ' goal'); c.append(v); }
+track.append(c); dash.append(el('i'));
+});
+wrap.append(track);
+const n = goals.length, old = night.pos[e.id];
+let at = old ? (isLive && old.i === old.n - 1 ? n - 1 : Math.min(old.i, n - 1)) : isLive ? n - 1 : 0;
+const prev = el('button', '', '\u2039'), next = el('button', '', '\u203a');
+prev.type = next.type = 'button'; prev.setAttribute('aria-label', 'Previous goal'); next.setAttribute('aria-label', 'Next goal');
+const mark = () => { [...dash.children].forEach((d, i) => d.classList.toggle('on', i === at)); prev.disabled = at === 0; next.disabled = at === n - 1; };
+const go = (i, behavior) => track.scrollTo({ left: track.children[i].offsetLeft - 14, behavior });
+const smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+const step = (d) => { const i = Math.max(0, Math.min(n - 1, at + d)); at = i; night.pos[e.id] = { i, n }; mark(); go(i, smooth); };
+prev.addEventListener('click', () => step(-1)); next.addEventListener('click', () => step(1));
+track.addEventListener('scrollend', () => {
+if (!track.isConnected) return;
+const end = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+const i = end ? n - 1 : [...track.children].reduce((b, c, k) => Math.abs(c.offsetLeft - 14 - track.scrollLeft) < Math.abs(track.children[b].offsetLeft - 14 - track.scrollLeft) ? k : b, 0);
+if (i !== at) { at = i; night.pos[e.id] = { i, n }; mark(); }
+});
+mark();
+if (n > 1) { const nav = el('div', 'gmnav'); nav.append(prev, dash, next); wrap.append(nav); }
+wrap.restore = () => { if (at) go(at, 'instant'); };
+return wrap;
+}
 function gameCard(e) {
 const c = e.competitions[0], st = gmState(e), light = /light/.test(getComputedStyle(document.documentElement).colorScheme);
 const teams = ['away', 'home'].map(k => c.competitors.find(x => x.homeAway === k)).filter(Boolean);
@@ -1146,15 +1199,17 @@ const a = el('article', 'gm' + (st === 'in' ? ' live' : ''));
 a.setAttribute('aria-label', e.name);
 const top = el('div', 'gmtop');
 const tbd = c.timeValid === false;
-top.append(el('b', '', st === 'pre' ? (tbd ? 'Time TBD' : new Date(e.date).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })) : e.status.type.shortDetail));
+top.append(el('b', st === 'post' ? 'fin' : '', st === 'pre' ? (tbd ? 'Time TBD' : new Date(e.date).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })) : e.status.type.shortDetail));
 const nets = [...new Set((c.broadcasts || []).flatMap(b => b.names || []))];
-const net = el('span', '', nets.join(', ')); net.title = nets.join(', '); top.append(net); a.append(top);
+if (st !== 'post') { const net = el('span', '', nets.join(', ')); net.title = nets.join(', '); top.append(net); }
+a.append(top);
+const info = scored ? night.info[e.id] : null;
 const ml = c.odds && c.odds[0] && c.odds[0].moneyline;
-teams.forEach((t, i) => {
-const other = teams[1 - i];
-const row = el('div', 'gmteam' + (st === 'post' && other && Number(t.score) < Number(other.score) ? ' lost' : ''));
+teams.forEach(t => {
+const row = el('div', 'gmteam');
 const w = el('div');
-w.append(el('div', 'nm', t.team.shortDisplayName || t.team.displayName), el('div', 'rec', ((t.records || []).find(r => r.type === 'ytd' || r.type === 'total') || (t.records || [])[0] || {}).summary || ''));
+const rec = ((t.records || []).find(r => r.type === 'ytd' || r.type === 'total') || (t.records || [])[0] || {}).summary || '';
+w.append(el('div', 'nm', t.team.shortDisplayName || t.team.displayName), el('div', 'rec', info && info.sog[t.team.id] ? 'SOG: ' + info.sog[t.team.id] : rec));
 row.append(gmImg(light ? t.team.logo : t.team.logoDark || t.team.logo, t.team.abbreviation), w);
 const line = ml && ml[t.homeAway], price = line && ((line.close && line.close.odds) || (line.open && line.open.odds));
 if (scored) row.append(el('div', 'sc', String(t.score)));
@@ -1163,18 +1218,8 @@ a.append(row);
 });
 const pl = el('div', 'gmpl');
 if (scored) {
-const got = night.pts[e.id];
-pl.append(el('div', 'label', 'Points tonight'));
-if (!got) pl.append(el('div', 'gmnone', 'Loading scorers…'));
-else if (!teams.some(t => (got.by[t.team.id] || []).length)) pl.append(el('div', 'gmnone', 'No goals yet'));
-else teams.forEach(t => {
-const col = el('div', 'gmcol'); col.append(el('b', '', t.team.abbreviation));
-const list = got.by[t.team.id] || [];
-if (!list.length) col.append(el('div', 'gmnone', 'None'));
-list.forEach(p => { const r = el('div', 'gmp'); const n = el('span', '', p.name); n.title = p.full; r.append(n, el('i', '', [p.g ? p.g + 'G' : '', p.a ? p.a + 'A' : ''].filter(Boolean).join(' '))); col.append(r); });
-pl.append(col);
-});
-a.append(pl);
+if (info && info.goals.length) a.append(goalStrip(e, teams, info.goals, st === 'in'));
+else { const g = el('div', 'gmgoals'); g.append(el('div', 'label', 'Goals'), el('div', 'gmnone', info ? 'No goals yet' : 'Loading goals\u2026')); a.append(g); }
 } else if (st === 'pre') {
 const leads = teams.map(t => { const g = (t.leaders || []).find(l => l.name === 'goals'); return g && g.leaders && g.leaders[0]; });
 if (leads.some(Boolean)) {
@@ -1188,8 +1233,8 @@ const link = (text, url) => { if (!httpsUrl(url)) return; const x = el('a', '', 
 const espn = (text) => (e.links || []).filter(l => l.text === text).map(l => l.href)[0];
 if (st === 'pre') { const tk = c.tickets && c.tickets[0] && c.tickets[0].links && c.tickets[0].links[0]; link('Tickets', tk && tk.href); }
 if (st === 'pre' || st === 'in') link('How to Watch', 'https://www.nhl.com/info/how-to-watch-and-stream-nhl-games');
-if (scored) link('Box Score', espn('Box Score'));
-if (st === 'post') link('Highlights', espn('Highlights'));
+if (st === 'in') link('Box Score', espn('Box Score'));
+if (st === 'post') { link('Recap', espn('Recap')); link('Highlights', espn('Highlights')); }
 link('Gamecast', espn('Gamecast'));
 if (links.childElementCount) a.append(links);
 return a;
@@ -1199,6 +1244,7 @@ const rank = { in: 0, pre: 1, post: 2, off: 3 };
 $('gms-note').textContent = night.err ? 'Scores could not be loaded; retrying.' : night.at ? 'Updated ' + new Date(night.at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : '';
 if (!night.events.length) { $('games').replaceChildren(el('div', 'empty', night.at ? 'No NHL games tonight.' : night.err ? 'Games are unavailable right now.' : 'Loading games…')); return; }
 $('games').replaceChildren(...night.events.slice().sort((x, y) => rank[gmState(x)] - rank[gmState(y)] || Date.parse(x.date) - Date.parse(y.date)).map(gameCard));
+$('games').querySelectorAll('.gmgoals').forEach(x => { if (x.restore) x.restore(); });
 }
 const renderAll = () => { renderMine(); renderBoard(); renderPBuild(); renderParlays(); renderNight(); renderTracker(); renderStandTools(standingsSince()); };
 renderAll();
