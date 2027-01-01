@@ -178,6 +178,40 @@ body.pip .tlegs { font-size: .76rem; }
 .tlegs li.lose { color: var(--bad); } .tlegs li.lose::before { content: "✗"; }
 .tlegs li.live { color: var(--ink); }
 .tlegs li b { font-weight: 600; color: var(--ink); }
+.gms { display: flex; flex-direction: column; gap: 8px; margin: 0 0 6px; }
+.gmshd { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.gmshd h3 { font-family: var(--f-display); font-weight: 700; font-size: 1.15rem; letter-spacing: .03em; text-transform: uppercase; margin: 0; }
+.gmgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 12px; align-items: start; }
+.gm { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; display: flex; flex-direction: column; min-width: 0; overflow: hidden; }
+.gm.live { border-color: var(--accent); }
+.gmtop { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 14px 4px; font-size: .82rem; }
+.gmtop b { font-weight: 600; white-space: nowrap; }
+.gm.live .gmtop b { color: var(--accent); }
+.gmtop span { color: var(--muted); font-size: .76rem; text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.gmteam { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 6px 14px; }
+.gmteam img { width: 40px; height: 40px; object-fit: contain; }
+.gmteam .nm { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gmteam .rec { font-size: .76rem; color: var(--muted); font-family: var(--f-num); }
+.gmteam .sc { font-family: var(--f-display); font-weight: 700; font-size: 2rem; line-height: 1; }
+.gmteam .ml { font-family: var(--f-num); font-size: .88rem; }
+.gmteam.lost .sc, .gmteam.lost .nm { color: var(--muted); }
+.gmpl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 14px; border-top: 1px solid var(--line); margin-top: 6px; padding: 10px 14px; }
+.gmpl .label { grid-column: 1 / -1; }
+.gmcol { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.gmcol > b { font-size: .74rem; color: var(--muted); letter-spacing: .05em; }
+.gmp { display: flex; align-items: center; gap: 7px; font-size: .8rem; min-width: 0; }
+.gmp span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; flex: 1; }
+.gmp i { font-style: normal; font-family: var(--f-num); font-weight: 600; font-size: .76rem; white-space: nowrap; }
+.gmlead { display: flex; align-items: center; gap: 9px; min-width: 0; }
+.gmlead img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; background: var(--chip); flex: none; }
+.gmlead div { min-width: 0; font-size: .84rem; line-height: 1.25; }
+.gmlead div div:first-child { font-weight: 600; }
+.gmlead div div:last-child { color: var(--muted); font-size: .78rem; }
+.gmnone { grid-column: 1 / -1; color: var(--muted); font-size: .8rem; }
+.gmlinks { display: flex; flex-wrap: wrap; gap: 4px 16px; border-top: 1px solid var(--line); padding: 9px 14px; font-size: .78rem; }
+.gmlinks a { color: var(--ink); text-decoration: none; }
+.gmlinks a:hover { text-decoration: underline; }
+.gmlinks a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* Past bets toggle */
 .pasttog { align-self: flex-start; font-size: .85rem; color: var(--muted); }
 .pasttog:hover { color: var(--ink); }
@@ -231,6 +265,8 @@ body.pip .tlegs { font-size: .76rem; }
 <section aria-labelledby="trk-h">
 <h2 id="trk-h">Live tracker</h2>
 <p class="note" id="trk-note">Your bets from tonight's card. Refreshed every minute while a game is on (and 7 PM to 1 AM ET).</p>
+<div class="gms"><div class="gmshd"><h3>Tonight's games</h3><span class="note" id="gms-note"></span></div>
+<div class="gmgrid" id="games"><div class="empty">Loading games…</div></div></div>
 <div class="trkbar"><button type="button" id="pip-btn">Pop out over games</button><span class="pipmsg" id="pip-msg" aria-live="polite"></span></div>
 <div class="slip" id="tracker"><div class="empty">No bets to track yet. Place a bet from the card below.</div></div>
 </section>
@@ -1061,10 +1097,115 @@ tb.append(tr);
 table.append(thead, tb); box.replaceChildren(table);
 }
 
+const night = { date: '', events: [], pts: {}, at: 0, err: false, busy: false };
+const nightDate = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(Date.now() - 6 * 3600000));
+const gmState = (e) => e.status.type.state === 'post' && !e.status.type.completed ? 'off' : e.status.type.state;
+const gmDue = (e) => gmState(e) === 'in' || (gmState(e) === 'pre' && Date.parse(e.date) <= Date.now() + 10 * 60000);
+const httpsUrl = (u) => /^https:\/\//.test(u || '') ? u : null;
+function gamePoints(plays) {
+const by = {};
+(plays || []).filter(p => p.scoringPlay && (p.period && p.period.displayValue) !== 'SO').forEach(p => {
+const tm = by[p.team && p.team.id] = by[p.team && p.team.id] || {};
+(p.participants || []).forEach(x => {
+if (x.type !== 'scorer' && x.type !== 'assister') return;
+const o = tm[x.athlete.id] = tm[x.athlete.id] || { name: x.athlete.shortName || x.athlete.displayName, full: x.athlete.displayName, g: 0, a: 0 };
+if (x.type === 'scorer') o.g++; else o.a++;
+});
+});
+Object.keys(by).forEach(k => { by[k] = Object.values(by[k]).sort((x, y) => (y.g + y.a) - (x.g + x.a) || y.g - x.g || x.name.localeCompare(y.name)); });
+return by;
+}
+async function pollGames() {
+if (night.busy) return;
+const date = nightDate();
+if (date === night.date && !night.err && !night.events.some(gmDue) && Date.now() - night.at < 10 * 60000) return;
+night.busy = true;
+try {
+const r = await fetch(ESPN + 'scoreboard?dates=' + date.replace(/-/g, ''));
+if (!r.ok) throw new Error('scoreboard ' + r.status);
+const evs = (await r.json()).events || [];
+if (date !== night.date) night.pts = {};
+night.date = date; night.events = evs; night.at = Date.now(); night.err = false;
+renderGames();
+await Promise.all(evs.map(async e => {
+const st = gmState(e), had = night.pts[e.id];
+if ((st !== 'in' && st !== 'post') || (had && had.final)) return;
+try { const q = await fetch(ESPN + 'summary?event=' + e.id); if (!q.ok) return; night.pts[e.id] = { final: st === 'post', by: gamePoints((await q.json()).plays) }; } catch (err) {}
+}));
+} catch (e) { night.err = true; }
+night.busy = false;
+renderGames();
+}
+function gmImg(src, alt) { const i = el('img'); i.alt = alt || ''; i.loading = 'lazy'; i.decoding = 'async'; i.addEventListener('error', () => { i.style.visibility = 'hidden'; }); if (httpsUrl(src)) i.src = src; else i.style.visibility = 'hidden'; return i; }
+const gmFace = (u) => { const m = /^https:\/\/a\.espncdn\.com(\/i\/headshots\/[\w\/.-]+)$/.exec(u || ''); return m ? 'https://a.espncdn.com/combiner/i?img=' + m[1] + '&w=116&h=84' : u; };
+function gameCard(e) {
+const c = e.competitions[0], st = gmState(e), light = /light/.test(getComputedStyle(document.documentElement).colorScheme);
+const teams = ['away', 'home'].map(k => c.competitors.find(x => x.homeAway === k)).filter(Boolean);
+const scored = st === 'in' || st === 'post';
+const a = el('article', 'gm' + (st === 'in' ? ' live' : ''));
+a.setAttribute('aria-label', e.name);
+const top = el('div', 'gmtop');
+const tbd = c.timeValid === false;
+top.append(el('b', '', st === 'pre' ? (tbd ? 'Time TBD' : new Date(e.date).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })) : e.status.type.shortDetail));
+const nets = [...new Set((c.broadcasts || []).flatMap(b => b.names || []))];
+const net = el('span', '', nets.join(', ')); net.title = nets.join(', '); top.append(net); a.append(top);
+const ml = c.odds && c.odds[0] && c.odds[0].moneyline;
+teams.forEach((t, i) => {
+const other = teams[1 - i];
+const row = el('div', 'gmteam' + (st === 'post' && other && Number(t.score) < Number(other.score) ? ' lost' : ''));
+const w = el('div');
+w.append(el('div', 'nm', t.team.shortDisplayName || t.team.displayName), el('div', 'rec', ((t.records || []).find(r => r.type === 'ytd' || r.type === 'total') || (t.records || [])[0] || {}).summary || ''));
+row.append(gmImg(light ? t.team.logo : t.team.logoDark || t.team.logo, t.team.abbreviation), w);
+const line = ml && ml[t.homeAway], price = line && ((line.close && line.close.odds) || (line.open && line.open.odds));
+if (scored) row.append(el('div', 'sc', String(t.score)));
+else if (st === 'pre' && price) { const o = el('div', 'ml', price); o.title = ((c.odds[0].provider && c.odds[0].provider.name) || 'Sportsbook') + ' moneyline'; row.append(o); }
+a.append(row);
+});
+const pl = el('div', 'gmpl');
+if (scored) {
+const got = night.pts[e.id];
+pl.append(el('div', 'label', 'Points tonight'));
+if (!got) pl.append(el('div', 'gmnone', 'Loading scorers…'));
+else if (!teams.some(t => (got.by[t.team.id] || []).length)) pl.append(el('div', 'gmnone', 'No goals yet'));
+else teams.forEach(t => {
+const col = el('div', 'gmcol'); col.append(el('b', '', t.team.abbreviation));
+const list = got.by[t.team.id] || [];
+if (!list.length) col.append(el('div', 'gmnone', 'None'));
+list.forEach(p => { const r = el('div', 'gmp'); const n = el('span', '', p.name); n.title = p.full; r.append(n, el('i', '', [p.g ? p.g + 'G' : '', p.a ? p.a + 'A' : ''].filter(Boolean).join(' '))); col.append(r); });
+pl.append(col);
+});
+a.append(pl);
+} else if (st === 'pre') {
+const leads = teams.map(t => { const g = (t.leaders || []).find(l => l.name === 'goals'); return g && g.leaders && g.leaders[0]; });
+if (leads.some(Boolean)) {
+pl.append(el('div', 'label', 'Team leaders'));
+leads.forEach(l => { const d = el('div', 'gmlead'); if (l) { const tx = el('div'); tx.append(el('div', '', l.athlete.displayName), el('div', '', l.displayValue + (Number(l.value) === 1 ? ' goal' : ' goals'))); d.append(gmImg(gmFace(l.athlete.headshot)), tx); } pl.append(d); });
+a.append(pl);
+}
+}
+const links = el('div', 'gmlinks');
+const link = (text, url) => { if (!httpsUrl(url)) return; const x = el('a', '', text); x.href = url; x.target = '_blank'; x.rel = 'noopener noreferrer'; links.append(x); };
+const espn = (text) => (e.links || []).filter(l => l.text === text).map(l => l.href)[0];
+if (st === 'pre') { const tk = c.tickets && c.tickets[0] && c.tickets[0].links && c.tickets[0].links[0]; link('Tickets', tk && tk.href); }
+if (st === 'pre' || st === 'in') link('How to Watch', 'https://www.nhl.com/info/how-to-watch-and-stream-nhl-games');
+if (scored) link('Box Score', espn('Box Score'));
+if (st === 'post') link('Highlights', espn('Highlights'));
+link('Gamecast', espn('Gamecast'));
+if (links.childElementCount) a.append(links);
+return a;
+}
+function renderGames() {
+const rank = { in: 0, pre: 1, post: 2, off: 3 };
+$('gms-note').textContent = night.err ? 'Scores could not be loaded; retrying.' : night.at ? 'Updated ' + new Date(night.at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : '';
+if (!night.events.length) { $('games').replaceChildren(el('div', 'empty', night.at ? 'No NHL games tonight.' : night.err ? 'Games are unavailable right now.' : 'Loading games…')); return; }
+$('games').replaceChildren(...night.events.slice().sort((x, y) => rank[gmState(x)] - rank[gmState(y)] || Date.parse(x.date) - Date.parse(y.date)).map(gameCard));
+}
 const renderAll = () => { renderMine(); renderBoard(); renderPBuild(); renderParlays(); renderNight(); renderTracker(); renderStandTools(standingsSince()); };
 renderAll();
 fetch('data/card.json?t=' + Date.now()).then(r => r.json()).catch(() => null).then(c => { card = c; psel = loadSel(); renderAll(); pollLive(); });
 setInterval(() => { if (inWindow()) pollLive(); }, 60000);
+pollGames();
+setInterval(pollGames, 60000);
 startCloud();
 </script>
 </body>
